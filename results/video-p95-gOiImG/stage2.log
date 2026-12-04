@@ -1,0 +1,176 @@
+Traceback (most recent call last):
+  File "<stdin>", line 5, in <module>
+AssertionError
+#0 building with "default" instance using docker driver
+
+#1 [scheduler internal] load build definition from Dockerfile
+#1 transferring dockerfile: 248B done
+#1 DONE 0.0s
+
+#2 [scheduler internal] load metadata for docker.m.daocloud.io/library/python:3.12-slim
+#2 DONE 0.0s
+
+#3 [scheduler internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [scheduler 1/4] FROM docker.m.daocloud.io/library/python:3.12-slim
+#4 DONE 0.0s
+
+#5 [scheduler internal] load build context
+#5 transferring context: 9.78kB done
+#5 DONE 0.0s
+
+#6 [scheduler 2/4] WORKDIR /app
+#6 CACHED
+
+#7 [scheduler 3/4] COPY . /app
+#7 DONE 0.0s
+
+#8 [scheduler 4/4] RUN pip install --disable-pip-version-check --no-cache-dir --find-links=/app -r requirements.txt
+#8 1.419 Looking in links: /app
+#8 2.249 Collecting redis==5.2.1 (from -r requirements.txt (line 1))
+#8 3.192   Downloading redis-5.2.1-py3-none-any.whl (261 kB)
+#8 6.954 Installing collected packages: redis
+#8 7.134 Successfully installed redis-5.2.1
+#8 7.135 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+#8 DONE 7.2s
+
+#9 [scheduler] exporting to image
+#9 exporting layers 0.1s done
+#9 writing image sha256:6cb0cd1e15206498d6356ba22bcc031b0544de1b0851f0167168f8175e83fb19 done
+#9 naming to docker.io/library/slo-omni-scheduler done
+#9 DONE 0.1s
+ Network slo-routing-test-1014300_default  Creating
+ Network slo-routing-test-1014300_default  Created
+ Volume "slo-routing-test-1014300_queue-data"  Creating
+ Volume "slo-routing-test-1014300_queue-data"  Created
+ Container slo-routing-test-1014300-llmd-1  Creating
+ Container slo-routing-test-1014300-redis-1  Creating
+ Container slo-routing-test-1014300-llmd-1  Created
+ Container slo-routing-test-1014300-epp-1  Creating
+ Container slo-routing-test-1014300-probe-a-1  Creating
+ Container slo-routing-test-1014300-redis-1  Created
+ Container slo-routing-test-1014300-probe-b-1  Creating
+ Container slo-routing-test-1014300-scheduler-1  Creating
+ Container slo-routing-test-1014300-probe-b-1  Created
+ Container slo-routing-test-1014300-probe-a-1  Created
+ Container slo-routing-test-1014300-epp-1  Created
+ Container slo-routing-test-1014300-scheduler-1  Created
+ Container slo-routing-test-1014300-dispatcher-1  Creating
+ Container slo-routing-test-1014300-dispatcher-2  Creating
+ Container slo-routing-test-1014300-apisix-1  Creating
+ Container slo-routing-test-1014300-dispatcher-2  Created
+ Container slo-routing-test-1014300-dispatcher-1  Created
+ Container slo-routing-test-1014300-apisix-1  Created
+ Container slo-routing-test-1014300-llmd-1  Starting
+ Container slo-routing-test-1014300-redis-1  Starting
+ Container slo-routing-test-1014300-redis-1  Started
+ Container slo-routing-test-1014300-redis-1  Waiting
+ Container slo-routing-test-1014300-llmd-1  Started
+ Container slo-routing-test-1014300-epp-1  Starting
+ Container slo-routing-test-1014300-probe-a-1  Starting
+ Container slo-routing-test-1014300-probe-b-1  Starting
+ Container slo-routing-test-1014300-probe-b-1  Started
+ Container slo-routing-test-1014300-probe-a-1  Started
+ Container slo-routing-test-1014300-epp-1  Started
+ Container slo-routing-test-1014300-redis-1  Healthy
+ Container slo-routing-test-1014300-scheduler-1  Starting
+ Container slo-routing-test-1014300-scheduler-1  Started
+ Container slo-routing-test-1014300-scheduler-1  Waiting
+ Container slo-routing-test-1014300-scheduler-1  Waiting
+ Container slo-routing-test-1014300-scheduler-1  Healthy
+ Container slo-routing-test-1014300-dispatcher-2  Starting
+ Container slo-routing-test-1014300-scheduler-1  Healthy
+ Container slo-routing-test-1014300-apisix-1  Starting
+ Container slo-routing-test-1014300-dispatcher-2  Started
+ Container slo-routing-test-1014300-dispatcher-1  Starting
+ Container slo-routing-test-1014300-apisix-1  Started
+ Container slo-routing-test-1014300-dispatcher-1  Started
+{
+  "all": {
+    "submitted": 17,
+    "accepted": 11,
+    "completed": 11,
+    "on_time": 11,
+    "all_rate": 0.6470588235294118,
+    "accepted_rate": 1.0,
+    "rejection_reasons": {
+      "queue_deadline_infeasible": 6
+    },
+    "waits": 11,
+    "queue_p50_ms": 7659,
+    "queue_p95_ms": 93467,
+    "max_queue_ms": 93467
+  },
+  "image-gpus": {
+    "submitted": 12,
+    "accepted": 6,
+    "completed": 6,
+    "on_time": 6,
+    "all_rate": 0.5,
+    "accepted_rate": 1.0,
+    "rejection_reasons": {
+      "queue_deadline_infeasible": 6
+    },
+    "waits": 6,
+    "queue_p50_ms": 3844.5,
+    "queue_p95_ms": 7665,
+    "max_queue_ms": 7665,
+    "peak_leases": 2
+  },
+  "video-gpus": {
+    "submitted": 5,
+    "accepted": 5,
+    "completed": 5,
+    "on_time": 5,
+    "all_rate": 1.0,
+    "accepted_rate": 1.0,
+    "rejection_reasons": {},
+    "waits": 5,
+    "queue_p50_ms": 46363,
+    "queue_p95_ms": 93467,
+    "max_queue_ms": 93467,
+    "peak_leases": 1
+  }
+}
+ Container slo-routing-test-1014300-probe-b-1  Stopping
+ Container slo-routing-test-1014300-probe-a-1  Stopping
+ Container slo-routing-test-1014300-dispatcher-2  Stopping
+ Container slo-routing-test-1014300-apisix-1  Stopping
+ Container slo-routing-test-1014300-dispatcher-1  Stopping
+ Container slo-routing-test-1014300-apisix-1  Stopped
+ Container slo-routing-test-1014300-apisix-1  Removing
+ Container slo-routing-test-1014300-apisix-1  Removed
+ Container slo-routing-test-1014300-probe-a-1  Stopped
+ Container slo-routing-test-1014300-probe-a-1  Removing
+ Container slo-routing-test-1014300-probe-b-1  Stopped
+ Container slo-routing-test-1014300-probe-b-1  Removing
+ Container slo-routing-test-1014300-probe-a-1  Removed
+ Container slo-routing-test-1014300-probe-b-1  Removed
+ Container slo-routing-test-1014300-dispatcher-1  Stopped
+ Container slo-routing-test-1014300-dispatcher-1  Removing
+ Container slo-routing-test-1014300-dispatcher-1  Removed
+ Container slo-routing-test-1014300-dispatcher-2  Stopped
+ Container slo-routing-test-1014300-dispatcher-2  Removing
+ Container slo-routing-test-1014300-dispatcher-2  Removed
+ Container slo-routing-test-1014300-epp-1  Stopping
+ Container slo-routing-test-1014300-scheduler-1  Stopping
+ Container slo-routing-test-1014300-epp-1  Stopped
+ Container slo-routing-test-1014300-epp-1  Removing
+ Container slo-routing-test-1014300-epp-1  Removed
+ Container slo-routing-test-1014300-llmd-1  Stopping
+ Container slo-routing-test-1014300-llmd-1  Stopped
+ Container slo-routing-test-1014300-llmd-1  Removing
+ Container slo-routing-test-1014300-llmd-1  Removed
+ Container slo-routing-test-1014300-scheduler-1  Stopped
+ Container slo-routing-test-1014300-scheduler-1  Removing
+ Container slo-routing-test-1014300-scheduler-1  Removed
+ Container slo-routing-test-1014300-redis-1  Stopping
+ Container slo-routing-test-1014300-redis-1  Stopped
+ Container slo-routing-test-1014300-redis-1  Removing
+ Container slo-routing-test-1014300-redis-1  Removed
+ Volume slo-routing-test-1014300_queue-data  Removing
+ Network slo-routing-test-1014300_default  Removing
+ Volume slo-routing-test-1014300_queue-data  Removed
+ Network slo-routing-test-1014300_default  Removed

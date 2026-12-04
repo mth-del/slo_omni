@@ -1,0 +1,221 @@
+{
+  "model": "Wan2.2-TI2V-5B-Diffusers",
+  "gpu_per_replica": 3,
+  "width": 640,
+  "height": 640,
+  "num_frames": 25,
+  "steps": 12,
+  "fps": 24,
+  "references": 0,
+  "batch_size": 1,
+  "warm": true,
+  "count": 20,
+  "rank": 19,
+  "min_ms": 23361.066284996923,
+  "median_ms": 23573.365923497477,
+  "p95_ms": 23823.114166007144,
+  "calibrated_ms": 23824,
+  "max_ms": 23853.31206599949,
+  "samples": [
+    {
+      "status": "done",
+      "media": "/root/mingtinghai/code/slo_omni/results/video-p95-gOiImG/samples/calibration-V0-91000/A_red_sailboat_on_a_clear_blue_lake_20261204-173637_090e6c37.mp4",
+      "id": "calibration-V0-91000",
+      "start": 165161.015338881,
+      "end": 165184.578301055,
+      "seed": 91000,
+      "replica": "V0",
+      "elapsed_ms": 23562.962174008135
+    },
+    {
+      "status": "done",
+      "media": "/root/mingtinghai/code/slo_omni/results/video-p95-gOiImG/samples/calibration-V0-91001/A_red_sailboat_on_a_clear_blue_lake_20261204-173700_ef8b225d.mp4",
+      "id": "calibration-V0-91001",
+      "start": 165184.719623078,
+      "end": 165208.31222645,
+      "seed": 91001,
+      "replica": "V0",
+      "elapsed_ms": 23592.603372002486
+    },
+    {
+      "status": "done",
+      "media": "/root/mingtinghai/code/slo_omni/results/video-p95-gOiImG/samples/calibration-V0-91002/A_red_sailboat_on_a_clear_blue_lake_20261204-173724_1e75755c.mp4",
+      "id": "calibration-V0-91002",
+      "start": 165208.413517983,
+      "end": 165232.001641384,
+      "seed": 91002,
+      "replica": "V0",
+      "elapsed_ms": 23588.123401015764
+    },
+    {
+      "status": "done",
+      "media": "/root/mingtinghai/code/slo_omni/results/video-p95-gOiImG/samples/calibration-V0-91003/A_red_sailboat_on_a_clear_blue_lake_20261204-173748_87ef77f3.mp4",
+      "id": "calibration-V0-91003",
+      "start": 165232.12265981,
+      "end": 165255.633943546,
+      "seed": 91003,
+      "replica": "V0",
+      "elapsed_ms": 23511.28373600659
+    },
+    {
+      "status": "done",
+      "media": "/root/mingtinghai/code/slo_omni/results/video-p95-gOiImG/samples/calibration-V0-91004/A_red_sailboat_on_a_clear_blue_lake_20261204-173811_3292412e.mp4",
+      "id": "calibration-V0-91004",
+      "start": 165255.77530105,
+      "end": 165279.346735588,
+      "seed": 91004,
+      "replica": "V0",
+      "elapsed_ms": 23571.43453802564
+    },
+    {
+      "status": "done",
+      "media": "/root/mingtinghai/code/slo_omni/results/video-p95-gOiImG/samples/calibration-V0-91005/A_red_sailboat_on_a_clear_blue_lake_20261204-173835_d179bea9.mp4",
+      "id": "calibration-V0-91005",
+      "start": 165279.467864055,
+      "end": 165303.07639538,
+      "seed": 91005,
+      "replica": "V0",
+      "elapsed_ms": 23608.531324978685
+    },
+    {
+      "status": "done",
+      "media": "/root/mingtinghai/code/slo_omni/results/video-p95-gOiImG/samples/calibration-V0-91006/A_red_sailboat_on_a_clear_blue_lake_20261204-173859_19810887.mp4",
+      "id": "calibration-V0-91006",
+      "start": 165303.217672446,
+      "end": 165326.775935527,
+      "seed": 91006,
+      "replica": "V0",
+      "elapsed_ms": 23558.2630810095
+    },
+    {
+      "status": "done",
+      "media": "/root/mingtinghai/code/slo_omni/results/video-p95-gOiImG/samples/calibration-V0-91007/A_red_sailboat_on_a_clear_blue_lake_20261204-173923_c9390cc2.mp4",
+      "id": "calibration-V0-91007",
+      "start": 165326.917327834,
+      "end": 165350.489075928,
+      "seed": 91007,
+      "replica": "V0",
+      "elapsed_ms": 23571.748093992937
+    },
+    {
+      "status": "done",
+      "media": "/root/mingtinghai/code/slo_omni/results/video-p95-gOiImG/samples/calibration-V0-91008/A_red_sailboat_on_a_clear_blue_lake_20261204-173946_258d3271.mp4",
+      "id": "calibration-V0-91008",
+      "start": 165350.610170041,
+      "end": 165374.16369766,
+      "seed": 91008,
+      "replica": "V0",
+      "elapsed_ms": 23553.52761899121
+    },
+    {
+      "status": "done",
+      "media": "/root/mingtinghai/code/slo_omni/results/video-p95-gOiImG/samples/calibration-V0-91009/A_red_sailboat_on_a_clear_blue_lake_20261204-174010_0ab730d6.mp4",
+      "id": "calibration-V0-91009",
+      "start": 165374.304993566,
+      "end": 165397.899332645,
+      "seed": 91009,
+      "replica": "V0",
+      "elapsed_ms": 23594.339078990743
+    },
+    {
+      "status": "done",
+      "media": "/root/mingtinghai/code/slo_omni/results/video-p95-gOiImG/samples/calibration-V1-91010/A_red_sailboat_on_a_clear_blue_lake_20261204-173637_8af39797.mp4",
+      "id": "calibration-V1-91010",
+      "start": 165161.025903168,
+      "end": 165184.776899001,
+      "seed": 91010,
+      "replica": "V1",
+      "elapsed_ms": 23750.99583301926
+    },
+    {
+      "status": "done",
+      "media": "/root/mingtinghai/code/slo_omni/results/video-p95-gOiImG/samples/calibration-V1-91011/A_red_sailboat_on_a_clear_blue_lake_20261204-173701_0a8f8ab8.mp4",
+      "id": "calibration-V1-91011",
+      "start": 165184.898084599,
+      "end": 165208.300775899,
+      "seed": 91011,
+      "replica": "V1",
+      "elapsed_ms": 23402.69129999797
+    },
+    {
+      "status": "done",
+      "media": "/root/mingtinghai/code/slo_omni/results/video-p95-gOiImG/samples/calibration-V1-91012/A_red_sailboat_on_a_clear_blue_lake_20261204-173724_53193e74.mp4",
+      "id": "calibration-V1-91012",
+      "start": 165208.442276917,
+      "end": 165232.295588983,
+      "seed": 91012,
+      "replica": "V1",
+      "elapsed_ms": 23853.31206599949
+    },
+    {
+      "status": "done",
+      "media": "/root/mingtinghai/code/slo_omni/results/video-p95-gOiImG/samples/calibration-V1-91013/A_red_sailboat_on_a_clear_blue_lake_20261204-173748_0ae8d21a.mp4",
+      "id": "calibration-V1-91013",
+      "start": 165232.436767844,
+      "end": 165256.011751597,
+      "seed": 91013,
+      "replica": "V1",
+      "elapsed_ms": 23574.983753002016
+    },
+    {
+      "status": "done",
+      "media": "/root/mingtinghai/code/slo_omni/results/video-p95-gOiImG/samples/calibration-V1-91014/A_red_sailboat_on_a_clear_blue_lake_20261204-173812_3c5e5642.mp4",
+      "id": "calibration-V1-91014",
+      "start": 165256.133131952,
+      "end": 165279.494198237,
+      "seed": 91014,
+      "replica": "V1",
+      "elapsed_ms": 23361.066284996923
+    },
+    {
+      "status": "done",
+      "media": "/root/mingtinghai/code/slo_omni/results/video-p95-gOiImG/samples/calibration-V1-91015/A_red_sailboat_on_a_clear_blue_lake_20261204-173835_cba90b95.mp4",
+      "id": "calibration-V1-91015",
+      "start": 165279.63534842,
+      "end": 165303.009540556,
+      "seed": 91015,
+      "replica": "V1",
+      "elapsed_ms": 23374.192135990597
+    },
+    {
+      "status": "done",
+      "media": "/root/mingtinghai/code/slo_omni/results/video-p95-gOiImG/samples/calibration-V1-91016/A_red_sailboat_on_a_clear_blue_lake_20261204-173859_fc6d8cba.mp4",
+      "id": "calibration-V1-91016",
+      "start": 165303.110637037,
+      "end": 165326.692728651,
+      "seed": 91016,
+      "replica": "V1",
+      "elapsed_ms": 23582.091613992816
+    },
+    {
+      "status": "done",
+      "media": "/root/mingtinghai/code/slo_omni/results/video-p95-gOiImG/samples/calibration-V1-91017/A_red_sailboat_on_a_clear_blue_lake_20261204-173923_15365724.mp4",
+      "id": "calibration-V1-91017",
+      "start": 165326.814036159,
+      "end": 165350.637150325,
+      "seed": 91017,
+      "replica": "V1",
+      "elapsed_ms": 23823.114166007144
+    },
+    {
+      "status": "done",
+      "media": "/root/mingtinghai/code/slo_omni/results/video-p95-gOiImG/samples/calibration-V1-91018/A_red_sailboat_on_a_clear_blue_lake_20261204-173946_8247676a.mp4",
+      "id": "calibration-V1-91018",
+      "start": 165350.778287388,
+      "end": 165374.492439453,
+      "seed": 91018,
+      "replica": "V1",
+      "elapsed_ms": 23714.15206498932
+    },
+    {
+      "status": "done",
+      "media": "/root/mingtinghai/code/slo_omni/results/video-p95-gOiImG/samples/calibration-V1-91019/A_red_sailboat_on_a_clear_blue_lake_20261204-174010_c1aefe30.mp4",
+      "id": "calibration-V1-91019",
+      "start": 165374.613514669,
+      "end": 165398.057548538,
+      "seed": 91019,
+      "replica": "V1",
+      "elapsed_ms": 23444.03386898921
+    }
+  ]
+}

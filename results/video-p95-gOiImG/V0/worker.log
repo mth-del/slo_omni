@@ -1,0 +1,834 @@
+/root/mingtinghai/code/sglang/python/sglang/multimodal_gen/runtime/entrypoints/post_training/weights_api.py:10: FastAPIDeprecationWarning: ORJSONResponse is deprecated, FastAPI now serializes data directly to JSON bytes via Pydantic when a return type or response model is set, which is faster and doesn't need a custom response class. Read more in the FastAPI docs: https://fastapi.tiangolo.com/advanced/custom-response/#orjson-or-response-model and https://fastapi.tiangolo.com/tutorial/response-model/
+  from sglang.srt.utils.json_response import orjson_response
+[12-04 17:31:15] Automatically enable dit_layerwise_offload for Wan2_2_TI2V_5B_Config for low memory and performance balance
+[93m[12-04 17:31:15] dit_layerwise_offload is enabled: [92mlower GPU memory usage[0;0m, but [91mmay reduce throughput or increase latency[0;0m. [1;36mIf you are using multi-GPU deployment and already have enough memory headroom, prefer keeping dit_layerwise_offload disabled.[0;0m Please tune this based on your memory headroom and performance target.[0;0m
+[12-04 17:31:15] server_args: {"model_path": "/root/mingtinghai/models/Wan2.2-TI2V-5B-Diffusers", "model_id": null, "backend": "auto", "attention_backend": "torch_sdpa", "attention_backend_config": {}, "cache_dit_config": null, "nccl_port": null, "trust_remote_code": false, "revision": null, "num_gpus": 3, "tp_size": 1, "sp_degree": 3, "ulysses_degree": 3, "ring_degree": 1, "dp_size": 1, "dp_degree": 1, "enable_cfg_parallel": false, "hsdp_replicate_dim": 1, "hsdp_shard_dim": 3, "dist_timeout": 3600, "pipeline_class_name": null, "lora_path": null, "lora_nickname": "default", "lora_scale": 1.0, "component_paths": {}, "transformer_weights_path": null, "lora_target_modules": null, "dit_cpu_offload": true, "dit_layerwise_offload": true, "dit_offload_prefetch_size": 0.0, "text_encoder_cpu_offload": true, "image_encoder_cpu_offload": true, "vae_cpu_offload": true, "use_fsdp_inference": false, "pin_cpu_memory": true, "comfyui_mode": false, "enable_torch_compile": false, "warmup": false, "warmup_resolutions": null, "warmup_steps": 1, "disable_autocast": false, "master_port": 36405, "host": "127.0.0.1", "port": 36400, "webui": false, "webui_port": 12312, "scheduler_port": 36410, "strict_ports": false, "output_path": "outputs/", "input_save_path": "inputs/uploads", "prompt_file_path": null, "model_paths": {}, "model_loaded": {"transformer": true, "vae": true, "video_vae": true, "audio_vae": true, "video_dit": true, "audio_dit": true, "dual_tower_bridge": true}, "boundary_ratio": null, "log_level": "info", "uvicorn_access_log_exclude_prefixes": []}
+[12-04 17:31:15] Local mode: True
+[12-04 17:31:15] Starting server...
+/root/mingtinghai/code/sglang/python/sglang/multimodal_gen/runtime/entrypoints/post_training/weights_api.py:10: FastAPIDeprecationWarning: ORJSONResponse is deprecated, FastAPI now serializes data directly to JSON bytes via Pydantic when a return type or response model is set, which is faster and doesn't need a custom response class. Read more in the FastAPI docs: https://fastapi.tiangolo.com/advanced/custom-response/#orjson-or-response-model and https://fastapi.tiangolo.com/tutorial/response-model/
+  from sglang.srt.utils.json_response import orjson_response
+[12-04 17:31:25] Scheduler bind at endpoint: tcp://127.0.0.1:36410
+/root/mingtinghai/code/sglang/python/sglang/multimodal_gen/runtime/entrypoints/post_training/weights_api.py:10: FastAPIDeprecationWarning: ORJSONResponse is deprecated, FastAPI now serializes data directly to JSON bytes via Pydantic when a return type or response model is set, which is faster and doesn't need a custom response class. Read more in the FastAPI docs: https://fastapi.tiangolo.com/advanced/custom-response/#orjson-or-response-model and https://fastapi.tiangolo.com/tutorial/response-model/
+  from sglang.srt.utils.json_response import orjson_response
+/root/mingtinghai/code/sglang/python/sglang/multimodal_gen/runtime/entrypoints/post_training/weights_api.py:10: FastAPIDeprecationWarning: ORJSONResponse is deprecated, FastAPI now serializes data directly to JSON bytes via Pydantic when a return type or response model is set, which is faster and doesn't need a custom response class. Read more in the FastAPI docs: https://fastapi.tiangolo.com/advanced/custom-response/#orjson-or-response-model and https://fastapi.tiangolo.com/tutorial/response-model/
+  from sglang.srt.utils.json_response import orjson_response
+[12-04 17:31:25] Initializing distributed environment with world_size=3, device=cuda:0, timeout=3600
+[12-04 17:31:25] Setting distributed timeout to 3600 seconds
+[12-04 17:31:26] Found nccl from library libnccl.so.2
+[12-04 17:31:26] sglang-diffusion is using nccl==2.27.5
+[12-04 17:31:29] Found nccl from library libnccl.so.2
+[12-04 17:31:29] sglang-diffusion is using nccl==2.27.5
+[12-04 17:31:30] No pipeline_class_name specified, using model_index.json
+Loading required modules:   0%|          | 0/5 [00:00<?, ?it/s][12-04 17:31:30] Diffusers version: 0.35.0.dev0
+[12-04 17:31:30] Using pipeline from model_index.json: WanPipeline
+[12-04 17:31:30] Loading pipeline modules...
+[12-04 17:31:30] Model already exists locally and is complete
+[12-04 17:31:30] Model path: /root/mingtinghai/models/Wan2.2-TI2V-5B-Diffusers
+[12-04 17:31:30] Diffusers version: 0.35.0.dev0
+[12-04 17:31:30] Loading pipeline modules from config: {'_class_name': 'WanPipeline', '_diffusers_version': '0.35.0.dev0', 'boundary_ratio': None, 'expand_timesteps': True, 'scheduler': ['diffusers', 'UniPCMultistepScheduler'], 'text_encoder': ['transformers', 'UMT5EncoderModel'], 'tokenizer': ['transformers', 'T5TokenizerFast'], 'transformer': ['diffusers', 'WanTransformer3DModel'], 'transformer_2': [None, None], 'vae': ['diffusers', 'AutoencoderKLWan']}
+[12-04 17:31:30] Loading required components: ['text_encoder', 'tokenizer', 'vae', 'transformer', 'scheduler']
+Loading required modules:   0%|          | 0/5 [00:00<?, ?it/s]Loading required modules:   0%|          | 0/5 [00:00<?, ?it/s][12-04 17:31:30] Loading text_encoder from /root/mingtinghai/models/Wan2.2-TI2V-5B-Diffusers/text_encoder. avail mem: 35.18 GB
+[12-04 17:31:30] [RunAI Streamer] Rank 0: CPU ring 6 x 2.0 GiB = 11.7 GiB for 10.6 GiB in 3 file(s)
+[12-04 17:31:31] [RunAI Streamer] Rank 1: CPU ring 6 x 2.0 GiB = 11.7 GiB for 10.6 GiB in 3 file(s)
+[12-04 17:31:32] [RunAI Streamer] Rank 2: CPU ring 6 x 2.0 GiB = 11.7 GiB for 10.6 GiB in 3 file(s)
+[12-04 17:32:11] [RunAI Streamer] Overall time to stream 10.6 GiB of all files to cpu: 41.91s, 258.6 MiB/s
+[12-04 17:33:18] [RunAI Streamer] Overall time to stream 10.6 GiB of all files to cpu: 108.04s, 100.3 MiB/s
+[12-04 17:33:19] [RunAI Streamer] Overall time to stream 10.6 GiB of all files to cpu: 109.06s, 99.4 MiB/s
+Loading required modules:  20%|██        | 1/5 [02:11<08:47, 131.98s/it]Loading required modules:  40%|████      | 2/5 [02:13<02:45, 55.26s/it] Loading required modules:  20%|██        | 1/5 [02:13<08:55, 133.79s/it]Loading required modules:  60%|██████    | 3/5 [02:13<01:00, 30.18s/it][12-04 17:33:44] [RunAI Streamer] Rank 2: CPU ring 18 x 1.1 GiB = 19.4 GiB for 18.6 GiB in 5 file(s)
+Loading required modules:  40%|████      | 2/5 [02:15<02:48, 56.01s/it] Loading required modules:  60%|██████    | 3/5 [02:16<01:01, 30.81s/it][12-04 17:33:46] Loaded text_encoder: FSDPUMT5EncoderModel (sgl-diffusion version). model size: 21.16 GB, consumed GPU mem: 0.53 GB, avail GPU mem: 34.65 GB
+Loading required modules:  20%|██        | 1/5 [02:16<09:05, 136.46s/it][12-04 17:33:46] Loading tokenizer from /root/mingtinghai/models/Wan2.2-TI2V-5B-Diffusers/tokenizer. avail mem: 34.65 GB
+[12-04 17:33:48] [RunAI Streamer] Rank 1: CPU ring 18 x 1.1 GiB = 19.4 GiB for 18.6 GiB in 5 file(s)
+[12-04 17:33:48] Loaded tokenizer: T5Tokenizer (sgl-diffusion version). model size: NA GB, consumed GPU mem: 0.00 GB, avail GPU mem: 34.65 GB
+Loading required modules:  40%|████      | 2/5 [02:18<02:51, 57.19s/it] [12-04 17:33:48] Loading vae from /root/mingtinghai/models/Wan2.2-TI2V-5B-Diffusers/vae. avail mem: 34.65 GB
+[12-04 17:33:48] Loaded vae: AutoencoderKLWan (sgl-diffusion version). model size: 2.63 GB, consumed GPU mem: 0.00 GB, avail GPU mem: 34.65 GB
+Loading required modules:  60%|██████    | 3/5 [02:18<01:02, 31.20s/it][12-04 17:33:48] Loading transformer from /root/mingtinghai/models/Wan2.2-TI2V-5B-Diffusers/transformer. avail mem: 34.65 GB
+[12-04 17:33:48] Loading WanTransformer3DModel from 5 safetensors file(s) , param_dtype: torch.bfloat16
+[12-04 17:33:48] Using Torch SDPA backend
+[12-04 17:33:48] Using Torch SDPA backend
+[12-04 17:33:51] [RunAI Streamer] Rank 0: CPU ring 18 x 1.1 GiB = 19.4 GiB for 18.6 GiB in 5 file(s)
+[12-04 17:34:52] [RunAI Streamer] Overall time to stream 18.6 GiB of all files to cpu: 64.45s, 295.9 MiB/s
+[12-04 17:34:57] Loaded model with 5.00B parameters
+[12-04 17:34:57] Loaded transformer: WanTransformer3DModel (sgl-diffusion version). model size: 9.31 GB, consumed GPU mem: 0.00 GB, avail GPU mem: 34.65 GB
+Loading required modules:  80%|████████  | 4/5 [03:26<00:45, 45.95s/it][12-04 17:34:57] Loading scheduler from /root/mingtinghai/models/Wan2.2-TI2V-5B-Diffusers/scheduler. avail mem: 34.65 GB
+[12-04 17:34:57] Loaded scheduler: UniPCMultistepScheduler (sgl-diffusion version). model size: NA GB, consumed GPU mem: 0.00 GB, avail GPU mem: 34.65 GB
+Loading required modules: 100%|██████████| 5/5 [03:27<00:00, 41.40s/it]
+[12-04 17:34:57] Creating pipeline stages...
+[12-04 17:34:57] Using Torch SDPA backend
+[12-04 17:34:57] Pipeline instantiated
+[12-04 17:35:01] LayerwiseOffloadManager initialized with num prefetched layer: 1, total num layers: 30
+[12-04 17:35:01] Enabled layerwise offload for WanTransformer3DModel on modules: ['blocks']
+[12-04 17:35:01] Worker 0: Initialized device, model, and distributed environment.
+[12-04 17:35:01] Worker 0: Scheduler loop started.
+[12-04 17:35:19] [RunAI Streamer] Overall time to stream 18.6 GiB of all files to cpu: 95.43s, 199.9 MiB/s
+Loading required modules:  80%|████████  | 4/5 [03:52<00:57, 57.26s/it]Loading required modules: 100%|██████████| 5/5 [03:52<00:00, 46.53s/it]
+[12-04 17:35:23] [RunAI Streamer] Overall time to stream 18.6 GiB of all files to cpu: 97.09s, 196.4 MiB/s
+Loading required modules:  80%|████████  | 4/5 [03:57<00:58, 58.60s/it]Loading required modules: 100%|██████████| 5/5 [03:57<00:00, 47.48s/it]
+[12-04 17:35:31] Diffusers version: 0.35.0.dev0
+[93m[12-04 17:35:31] Unsupported resolution: 640x640, output quality may suffer. Supported resolutions: 1280x704, 704x1280[0;0m
+[12-04 17:35:31] Sequence dimension shard is enabled, disabling frame adjustment for better performance
+[12-04 17:35:31] Adjusting number of frames from 25 to 25 based on model
+[12-04 17:35:31] Processing prompt 1/1: <redacted, len=26>
+[12-04 17:35:31] Sampling params:
+                       width: 640
+                      height: 640
+                  num_frames: 25
+                         fps: 24
+                      prompt: <redacted, len=26>
+                  neg_prompt: <redacted, len=137>
+                        seed: 68000
+                 infer_steps: 12
+      num_outputs_per_prompt: 1
+              guidance_scale: 5.0
+     embedded_guidance_scale: 6.0
+                    n_tokens: None
+                  flow_shift: 5.0
+                  image_path: None
+                 save_output: True
+            output_file_path: /root/mingtinghai/code/slo_omni/results/video-p95-gOiImG/V0/warmup-0/A_sailboat_on_a_quiet_lake_20261204-173531_6d06e138.mp4
+        
+[12-04 17:35:31] Running pipeline stages: ['InputValidationStage', 'TextEncodingStage', 'LatentPreparationStage', 'TimestepPreparationStage', 'DenoisingStage', 'DecodingStage']
+[12-04 17:35:31] [InputValidationStage] started...
+[12-04 17:35:31] [InputValidationStage] finished in 0.0001 seconds
+[12-04 17:35:31] [TextEncodingStage] started...
+[12-04 17:35:35] [TextEncodingStage] finished in 3.8280 seconds
+[12-04 17:35:35] [LatentPreparationStage] started...
+[12-04 17:35:35] [LatentPreparationStage] finished in 0.0009 seconds
+[12-04 17:35:35] [TimestepPreparationStage] started...
+[12-04 17:35:35] [TimestepPreparationStage] finished in 0.0005 seconds
+[12-04 17:35:35] [DenoisingStage] started...
+  0%|          | 0/12 [00:00<?, ?it/s]/root/mingtinghai/code/sglang/python/sglang/multimodal_gen/runtime/models/dits/wanvideo.py:547: UserWarning: FlashInfer not available, using Triton fallback for RoPE
+  query, key = apply_flashinfer_rope_qk_inplace(
+/root/mingtinghai/code/sglang/python/sglang/multimodal_gen/runtime/models/dits/wanvideo.py:547: UserWarning: FlashInfer not available, using Triton fallback for RoPE
+  query, key = apply_flashinfer_rope_qk_inplace(
+/root/mingtinghai/code/sglang/python/sglang/multimodal_gen/runtime/models/dits/wanvideo.py:547: UserWarning: FlashInfer not available, using Triton fallback for RoPE
+  query, key = apply_flashinfer_rope_qk_inplace(
+  8%|▊         | 1/12 [00:04<00:51,  4.65s/it] 17%|█▋        | 2/12 [00:05<00:24,  2.43s/it] 25%|██▌       | 3/12 [00:07<00:18,  2.01s/it] 33%|███▎      | 4/12 [00:08<00:14,  1.81s/it] 42%|████▏     | 5/12 [00:10<00:11,  1.69s/it] 50%|█████     | 6/12 [00:11<00:09,  1.62s/it] 58%|█████▊    | 7/12 [00:13<00:07,  1.58s/it] 67%|██████▋   | 8/12 [00:14<00:06,  1.55s/it] 75%|███████▌  | 9/12 [00:15<00:04,  1.53s/it] 83%|████████▎ | 10/12 [00:17<00:03,  1.52s/it] 92%|█████████▏| 11/12 [00:18<00:01,  1.51s/it]100%|██████████| 12/12 [00:20<00:00,  1.50s/it]100%|██████████| 12/12 [00:20<00:00,  1.70s/it]
+[12-04 17:35:56] [DenoisingStage] average time per step: 1.7044 seconds
+[12-04 17:35:56] [DenoisingStage] finished in 20.4552 seconds
+[12-04 17:35:56] [DecodingStage] started...
+[12-04 17:35:59] [DecodingStage] finished in 3.3738 seconds
+[12-04 17:35:59] Output saved to [1;36m/root/mingtinghai/code/slo_omni/results/video-p95-gOiImG/V0/warmup-0/A_sailboat_on_a_quiet_lake_20261204-173531_6d06e138.mp4[0;0m
+[12-04 17:35:59] Pixel data generated successfully in [92m27.94[0;0m seconds
+[12-04 17:35:59] Completed batch processing. Generated 1 outputs in [92m27.94[0;0m seconds
+[93m[12-04 17:35:59] Unsupported resolution: 640x640, output quality may suffer. Supported resolutions: 1280x704, 704x1280[0;0m
+[12-04 17:35:59] Sequence dimension shard is enabled, disabling frame adjustment for better performance
+[12-04 17:35:59] Adjusting number of frames from 49 to 49 based on model
+[12-04 17:35:59] Processing prompt 1/1: <redacted, len=26>
+[12-04 17:35:59] Sampling params:
+                       width: 640
+                      height: 640
+                  num_frames: 49
+                         fps: 24
+                      prompt: <redacted, len=26>
+                  neg_prompt: <redacted, len=137>
+                        seed: 68001
+                 infer_steps: 20
+      num_outputs_per_prompt: 1
+              guidance_scale: 5.0
+     embedded_guidance_scale: 6.0
+                    n_tokens: None
+                  flow_shift: 5.0
+                  image_path: None
+                 save_output: True
+            output_file_path: /root/mingtinghai/code/slo_omni/results/video-p95-gOiImG/V0/warmup-1/A_sailboat_on_a_quiet_lake_20261204-173559_2308e459.mp4
+        
+[12-04 17:35:59] Running pipeline stages: ['InputValidationStage', 'TextEncodingStage', 'LatentPreparationStage', 'TimestepPreparationStage', 'DenoisingStage', 'DecodingStage']
+[12-04 17:35:59] [InputValidationStage] started...
+[12-04 17:35:59] [InputValidationStage] finished in 0.0001 seconds
+[12-04 17:35:59] [TextEncodingStage] started...
+[12-04 17:36:03] [TextEncodingStage] finished in 3.8035 seconds
+[12-04 17:36:03] [LatentPreparationStage] started...
+[12-04 17:36:03] [LatentPreparationStage] finished in 0.0002 seconds
+[12-04 17:36:03] [TimestepPreparationStage] started...
+[12-04 17:36:03] [TimestepPreparationStage] finished in 0.0004 seconds
+[12-04 17:36:03] [DenoisingStage] started...
+  0%|          | 0/20 [00:00<?, ?it/s]  5%|▌         | 1/20 [00:00<00:16,  1.15it/s] 10%|█         | 2/20 [00:02<00:22,  1.25s/it] 15%|█▌        | 3/20 [00:03<00:23,  1.36s/it] 20%|██        | 4/20 [00:05<00:22,  1.41s/it] 25%|██▌       | 5/20 [00:06<00:21,  1.44s/it] 30%|███       | 6/20 [00:08<00:20,  1.46s/it] 35%|███▌      | 7/20 [00:09<00:19,  1.47s/it] 40%|████      | 8/20 [00:11<00:17,  1.47s/it] 45%|████▌     | 9/20 [00:12<00:16,  1.48s/it] 50%|█████     | 10/20 [00:14<00:14,  1.48s/it] 55%|█████▌    | 11/20 [00:15<00:13,  1.49s/it] 60%|██████    | 12/20 [00:17<00:11,  1.49s/it] 65%|██████▌   | 13/20 [00:18<00:10,  1.49s/it] 70%|███████   | 14/20 [00:20<00:08,  1.49s/it] 75%|███████▌  | 15/20 [00:21<00:07,  1.49s/it] 80%|████████  | 16/20 [00:23<00:05,  1.49s/it] 85%|████████▌ | 17/20 [00:24<00:04,  1.49s/it] 90%|█████████ | 18/20 [00:26<00:02,  1.49s/it] 95%|█████████▌| 19/20 [00:27<00:01,  1.49s/it]100%|██████████| 20/20 [00:29<00:00,  1.49s/it]100%|██████████| 20/20 [00:29<00:00,  1.46s/it]
+[12-04 17:36:32] [DenoisingStage] average time per step: 1.4602 seconds
+[12-04 17:36:32] [DenoisingStage] finished in 29.2077 seconds
+[12-04 17:36:32] [DecodingStage] started...
+[12-04 17:36:35] [DecodingStage] finished in 2.4978 seconds
+[12-04 17:36:36] Output saved to [1;36m/root/mingtinghai/code/slo_omni/results/video-p95-gOiImG/V0/warmup-1/A_sailboat_on_a_quiet_lake_20261204-173559_2308e459.mp4[0;0m
+[12-04 17:36:36] Pixel data generated successfully in [92m36.57[0;0m seconds
+[12-04 17:36:36] Completed batch processing. Generated 1 outputs in [92m36.57[0;0m seconds
+[93m[12-04 17:36:37] Unsupported resolution: 640x640, output quality may suffer. Supported resolutions: 1280x704, 704x1280[0;0m
+[12-04 17:36:37] Sequence dimension shard is enabled, disabling frame adjustment for better performance
+[12-04 17:36:37] Adjusting number of frames from 25 to 25 based on model
+[12-04 17:36:37] Processing prompt 1/1: <redacted, len=35>
+[12-04 17:36:37] Sampling params:
+                       width: 640
+                      height: 640
+                  num_frames: 25
+                         fps: 24
+                      prompt: <redacted, len=35>
+                  neg_prompt: <redacted, len=137>
+                        seed: 91000
+                 infer_steps: 12
+      num_outputs_per_prompt: 1
+              guidance_scale: 5.0
+     embedded_guidance_scale: 6.0
+                    n_tokens: None
+                  flow_shift: 5.0
+                  image_path: None
+                 save_output: True
+            output_file_path: /root/mingtinghai/code/slo_omni/results/video-p95-gOiImG/samples/calibration-V0-91000/A_red_sailboat_on_a_clear_blue_lake_20261204-173637_090e6c37.mp4
+        
+[12-04 17:36:37] Running pipeline stages: ['InputValidationStage', 'TextEncodingStage', 'LatentPreparationStage', 'TimestepPreparationStage', 'DenoisingStage', 'DecodingStage']
+[12-04 17:36:37] [InputValidationStage] started...
+[12-04 17:36:37] [InputValidationStage] finished in 0.0001 seconds
+[12-04 17:36:37] [TextEncodingStage] started...
+[12-04 17:36:40] [TextEncodingStage] finished in 3.6709 seconds
+[12-04 17:36:40] [LatentPreparationStage] started...
+[12-04 17:36:40] [LatentPreparationStage] finished in 0.0002 seconds
+[12-04 17:36:40] [TimestepPreparationStage] started...
+[12-04 17:36:40] [TimestepPreparationStage] finished in 0.0004 seconds
+[12-04 17:36:40] [DenoisingStage] started...
+  0%|          | 0/12 [00:00<?, ?it/s]  8%|▊         | 1/12 [00:00<00:10,  1.04it/s] 17%|█▋        | 2/12 [00:02<00:12,  1.28s/it] 25%|██▌       | 3/12 [00:03<00:12,  1.38s/it] 33%|███▎      | 4/12 [00:05<00:11,  1.42s/it] 42%|████▏     | 5/12 [00:06<00:10,  1.45s/it] 50%|█████     | 6/12 [00:08<00:08,  1.46s/it] 58%|█████▊    | 7/12 [00:09<00:07,  1.47s/it] 67%|██████▋   | 8/12 [00:11<00:05,  1.48s/it] 75%|███████▌  | 9/12 [00:12<00:04,  1.48s/it] 83%|████████▎ | 10/12 [00:14<00:02,  1.48s/it] 92%|█████████▏| 11/12 [00:15<00:01,  1.49s/it]100%|██████████| 12/12 [00:17<00:00,  1.49s/it]100%|██████████| 12/12 [00:17<00:00,  1.45s/it]
+[12-04 17:36:58] [DenoisingStage] average time per step: 1.4479 seconds
+[12-04 17:36:58] [DenoisingStage] finished in 17.3784 seconds
+[12-04 17:36:58] [DecodingStage] started...
+[12-04 17:36:59] [DecodingStage] finished in 1.5731 seconds
+[12-04 17:37:00] Output saved to [1;36m/root/mingtinghai/code/slo_omni/results/video-p95-gOiImG/samples/calibration-V0-91000/A_red_sailboat_on_a_clear_blue_lake_20261204-173637_090e6c37.mp4[0;0m
+[12-04 17:37:00] Pixel data generated successfully in [92m23.56[0;0m seconds
+[12-04 17:37:00] Completed batch processing. Generated 1 outputs in [92m23.56[0;0m seconds
+[93m[12-04 17:37:00] Unsupported resolution: 640x640, output quality may suffer. Supported resolutions: 1280x704, 704x1280[0;0m
+[12-04 17:37:00] Sequence dimension shard is enabled, disabling frame adjustment for better performance
+[12-04 17:37:00] Adjusting number of frames from 25 to 25 based on model
+[12-04 17:37:00] Processing prompt 1/1: <redacted, len=35>
+[12-04 17:37:00] Sampling params:
+                       width: 640
+                      height: 640
+                  num_frames: 25
+                         fps: 24
+                      prompt: <redacted, len=35>
+                  neg_prompt: <redacted, len=137>
+                        seed: 91001
+                 infer_steps: 12
+      num_outputs_per_prompt: 1
+              guidance_scale: 5.0
+     embedded_guidance_scale: 6.0
+                    n_tokens: None
+                  flow_shift: 5.0
+                  image_path: None
+                 save_output: True
+            output_file_path: /root/mingtinghai/code/slo_omni/results/video-p95-gOiImG/samples/calibration-V0-91001/A_red_sailboat_on_a_clear_blue_lake_20261204-173700_ef8b225d.mp4
+        
+[12-04 17:37:00] Running pipeline stages: ['InputValidationStage', 'TextEncodingStage', 'LatentPreparationStage', 'TimestepPreparationStage', 'DenoisingStage', 'DecodingStage']
+[12-04 17:37:00] [InputValidationStage] started...
+[12-04 17:37:00] [InputValidationStage] finished in 0.0001 seconds
+[12-04 17:37:00] [TextEncodingStage] started...
+[12-04 17:37:04] [TextEncodingStage] finished in 3.8372 seconds
+[12-04 17:37:04] [LatentPreparationStage] started...
+[12-04 17:37:04] [LatentPreparationStage] finished in 0.0002 seconds
+[12-04 17:37:04] [TimestepPreparationStage] started...
+[12-04 17:37:04] [TimestepPreparationStage] finished in 0.0004 seconds
+[12-04 17:37:04] [DenoisingStage] started...
+  0%|          | 0/12 [00:00<?, ?it/s]  8%|▊         | 1/12 [00:00<00:09,  1.17it/s] 17%|█▋        | 2/12 [00:02<00:12,  1.24s/it] 25%|██▌       | 3/12 [00:03<00:12,  1.36s/it] 33%|███▎      | 4/12 [00:05<00:11,  1.41s/it] 42%|████▏     | 5/12 [00:06<00:10,  1.44s/it] 50%|█████     | 6/12 [00:08<00:08,  1.46s/it] 58%|█████▊    | 7/12 [00:09<00:07,  1.47s/it] 67%|██████▋   | 8/12 [00:11<00:05,  1.47s/it] 75%|███████▌  | 9/12 [00:12<00:04,  1.48s/it] 83%|████████▎ | 10/12 [00:14<00:02,  1.48s/it] 92%|█████████▏| 11/12 [00:15<00:01,  1.49s/it]100%|██████████| 12/12 [00:17<00:00,  1.49s/it]100%|██████████| 12/12 [00:17<00:00,  1.44s/it]
+[12-04 17:37:22] [DenoisingStage] average time per step: 1.4389 seconds
+[12-04 17:37:22] [DenoisingStage] finished in 17.2694 seconds
+[12-04 17:37:22] [DecodingStage] started...
+[12-04 17:37:23] [DecodingStage] finished in 1.5718 seconds
+[12-04 17:37:24] Output saved to [1;36m/root/mingtinghai/code/slo_omni/results/video-p95-gOiImG/samples/calibration-V0-91001/A_red_sailboat_on_a_clear_blue_lake_20261204-173700_ef8b225d.mp4[0;0m
+[12-04 17:37:24] Pixel data generated successfully in [92m23.59[0;0m seconds
+[12-04 17:37:24] Completed batch processing. Generated 1 outputs in [92m23.59[0;0m seconds
+[93m[12-04 17:37:24] Unsupported resolution: 640x640, output quality may suffer. Supported resolutions: 1280x704, 704x1280[0;0m
+[12-04 17:37:24] Sequence dimension shard is enabled, disabling frame adjustment for better performance
+[12-04 17:37:24] Adjusting number of frames from 25 to 25 based on model
+[12-04 17:37:24] Processing prompt 1/1: <redacted, len=35>
+[12-04 17:37:24] Sampling params:
+                       width: 640
+                      height: 640
+                  num_frames: 25
+                         fps: 24
+                      prompt: <redacted, len=35>
+                  neg_prompt: <redacted, len=137>
+                        seed: 91002
+                 infer_steps: 12
+      num_outputs_per_prompt: 1
+              guidance_scale: 5.0
+     embedded_guidance_scale: 6.0
+                    n_tokens: None
+                  flow_shift: 5.0
+                  image_path: None
+                 save_output: True
+            output_file_path: /root/mingtinghai/code/slo_omni/results/video-p95-gOiImG/samples/calibration-V0-91002/A_red_sailboat_on_a_clear_blue_lake_20261204-173724_1e75755c.mp4
+        
+[12-04 17:37:24] Running pipeline stages: ['InputValidationStage', 'TextEncodingStage', 'LatentPreparationStage', 'TimestepPreparationStage', 'DenoisingStage', 'DecodingStage']
+[12-04 17:37:24] [InputValidationStage] started...
+[12-04 17:37:24] [InputValidationStage] finished in 0.0001 seconds
+[12-04 17:37:24] [TextEncodingStage] started...
+[12-04 17:37:28] [TextEncodingStage] finished in 3.8014 seconds
+[12-04 17:37:28] [LatentPreparationStage] started...
+[12-04 17:37:28] [LatentPreparationStage] finished in 0.0002 seconds
+[12-04 17:37:28] [TimestepPreparationStage] started...
+[12-04 17:37:28] [TimestepPreparationStage] finished in 0.0004 seconds
+[12-04 17:37:28] [DenoisingStage] started...
+  0%|          | 0/12 [00:00<?, ?it/s]  8%|▊         | 1/12 [00:00<00:09,  1.17it/s] 17%|█▋        | 2/12 [00:02<00:12,  1.24s/it] 25%|██▌       | 3/12 [00:03<00:12,  1.36s/it] 33%|███▎      | 4/12 [00:05<00:11,  1.41s/it] 42%|████▏     | 5/12 [00:06<00:10,  1.44s/it] 50%|█████     | 6/12 [00:08<00:08,  1.46s/it] 58%|█████▊    | 7/12 [00:09<00:07,  1.47s/it] 67%|██████▋   | 8/12 [00:11<00:05,  1.47s/it] 75%|███████▌  | 9/12 [00:12<00:04,  1.48s/it] 83%|████████▎ | 10/12 [00:14<00:02,  1.48s/it] 92%|█████████▏| 11/12 [00:15<00:01,  1.49s/it]100%|██████████| 12/12 [00:17<00:00,  1.49s/it]100%|██████████| 12/12 [00:17<00:00,  1.44s/it]
+[12-04 17:37:45] [DenoisingStage] average time per step: 1.4392 seconds
+[12-04 17:37:45] [DenoisingStage] finished in 17.2729 seconds
+[12-04 17:37:45] [DecodingStage] started...
+[12-04 17:37:47] [DecodingStage] finished in 1.5728 seconds
+[12-04 17:37:48] Output saved to [1;36m/root/mingtinghai/code/slo_omni/results/video-p95-gOiImG/samples/calibration-V0-91002/A_red_sailboat_on_a_clear_blue_lake_20261204-173724_1e75755c.mp4[0;0m
+[12-04 17:37:48] Pixel data generated successfully in [92m23.59[0;0m seconds
+[12-04 17:37:48] Completed batch processing. Generated 1 outputs in [92m23.59[0;0m seconds
+[93m[12-04 17:37:48] Unsupported resolution: 640x640, output quality may suffer. Supported resolutions: 1280x704, 704x1280[0;0m
+[12-04 17:37:48] Sequence dimension shard is enabled, disabling frame adjustment for better performance
+[12-04 17:37:48] Adjusting number of frames from 25 to 25 based on model
+[12-04 17:37:48] Processing prompt 1/1: <redacted, len=35>
+[12-04 17:37:48] Sampling params:
+                       width: 640
+                      height: 640
+                  num_frames: 25
+                         fps: 24
+                      prompt: <redacted, len=35>
+                  neg_prompt: <redacted, len=137>
+                        seed: 91003
+                 infer_steps: 12
+      num_outputs_per_prompt: 1
+              guidance_scale: 5.0
+     embedded_guidance_scale: 6.0
+                    n_tokens: None
+                  flow_shift: 5.0
+                  image_path: None
+                 save_output: True
+            output_file_path: /root/mingtinghai/code/slo_omni/results/video-p95-gOiImG/samples/calibration-V0-91003/A_red_sailboat_on_a_clear_blue_lake_20261204-173748_87ef77f3.mp4
+        
+[12-04 17:37:48] Running pipeline stages: ['InputValidationStage', 'TextEncodingStage', 'LatentPreparationStage', 'TimestepPreparationStage', 'DenoisingStage', 'DecodingStage']
+[12-04 17:37:48] [InputValidationStage] started...
+[12-04 17:37:48] [InputValidationStage] finished in 0.0001 seconds
+[12-04 17:37:48] [TextEncodingStage] started...
+[12-04 17:37:51] [TextEncodingStage] finished in 3.6508 seconds
+[12-04 17:37:51] [LatentPreparationStage] started...
+[12-04 17:37:51] [LatentPreparationStage] finished in 0.0002 seconds
+[12-04 17:37:51] [TimestepPreparationStage] started...
+[12-04 17:37:51] [TimestepPreparationStage] finished in 0.0004 seconds
+[12-04 17:37:51] [DenoisingStage] started...
+  0%|          | 0/12 [00:00<?, ?it/s]  8%|▊         | 1/12 [00:00<00:10,  1.05it/s] 17%|█▋        | 2/12 [00:02<00:12,  1.28s/it] 25%|██▌       | 3/12 [00:03<00:12,  1.38s/it] 33%|███▎      | 4/12 [00:05<00:11,  1.42s/it] 42%|████▏     | 5/12 [00:06<00:10,  1.45s/it] 50%|█████     | 6/12 [00:08<00:08,  1.46s/it] 58%|█████▊    | 7/12 [00:09<00:07,  1.47s/it] 67%|██████▋   | 8/12 [00:11<00:05,  1.48s/it] 75%|███████▌  | 9/12 [00:12<00:04,  1.48s/it] 83%|████████▎ | 10/12 [00:14<00:02,  1.48s/it] 92%|█████████▏| 11/12 [00:15<00:01,  1.49s/it]100%|██████████| 12/12 [00:17<00:00,  1.49s/it]100%|██████████| 12/12 [00:17<00:00,  1.45s/it]
+[12-04 17:38:09] [DenoisingStage] average time per step: 1.4472 seconds
+[12-04 17:38:09] [DenoisingStage] finished in 17.3691 seconds
+[12-04 17:38:09] [DecodingStage] started...
+[12-04 17:38:10] [DecodingStage] finished in 1.5725 seconds
+[12-04 17:38:11] Output saved to [1;36m/root/mingtinghai/code/slo_omni/results/video-p95-gOiImG/samples/calibration-V0-91003/A_red_sailboat_on_a_clear_blue_lake_20261204-173748_87ef77f3.mp4[0;0m
+[12-04 17:38:11] Pixel data generated successfully in [92m23.51[0;0m seconds
+[12-04 17:38:11] Completed batch processing. Generated 1 outputs in [92m23.51[0;0m seconds
+[93m[12-04 17:38:11] Unsupported resolution: 640x640, output quality may suffer. Supported resolutions: 1280x704, 704x1280[0;0m
+[12-04 17:38:11] Sequence dimension shard is enabled, disabling frame adjustment for better performance
+[12-04 17:38:11] Adjusting number of frames from 25 to 25 based on model
+[12-04 17:38:11] Processing prompt 1/1: <redacted, len=35>
+[12-04 17:38:11] Sampling params:
+                       width: 640
+                      height: 640
+                  num_frames: 25
+                         fps: 24
+                      prompt: <redacted, len=35>
+                  neg_prompt: <redacted, len=137>
+                        seed: 91004
+                 infer_steps: 12
+      num_outputs_per_prompt: 1
+              guidance_scale: 5.0
+     embedded_guidance_scale: 6.0
+                    n_tokens: None
+                  flow_shift: 5.0
+                  image_path: None
+                 save_output: True
+            output_file_path: /root/mingtinghai/code/slo_omni/results/video-p95-gOiImG/samples/calibration-V0-91004/A_red_sailboat_on_a_clear_blue_lake_20261204-173811_3292412e.mp4
+        
+[12-04 17:38:11] Running pipeline stages: ['InputValidationStage', 'TextEncodingStage', 'LatentPreparationStage', 'TimestepPreparationStage', 'DenoisingStage', 'DecodingStage']
+[12-04 17:38:11] [InputValidationStage] started...
+[12-04 17:38:11] [InputValidationStage] finished in 0.0001 seconds
+[12-04 17:38:11] [TextEncodingStage] started...
+[12-04 17:38:15] [TextEncodingStage] finished in 3.7679 seconds
+[12-04 17:38:15] [LatentPreparationStage] started...
+[12-04 17:38:15] [LatentPreparationStage] finished in 0.0002 seconds
+[12-04 17:38:15] [TimestepPreparationStage] started...
+[12-04 17:38:15] [TimestepPreparationStage] finished in 0.0004 seconds
+[12-04 17:38:15] [DenoisingStage] started...
+  0%|          | 0/12 [00:00<?, ?it/s]  8%|▊         | 1/12 [00:00<00:09,  1.14it/s] 17%|█▋        | 2/12 [00:02<00:12,  1.25s/it] 25%|██▌       | 3/12 [00:03<00:12,  1.36s/it] 33%|███▎      | 4/12 [00:05<00:11,  1.41s/it] 42%|████▏     | 5/12 [00:06<00:10,  1.44s/it] 50%|█████     | 6/12 [00:08<00:08,  1.46s/it] 58%|█████▊    | 7/12 [00:09<00:07,  1.47s/it] 67%|██████▋   | 8/12 [00:11<00:05,  1.48s/it] 75%|███████▌  | 9/12 [00:12<00:04,  1.48s/it] 83%|████████▎ | 10/12 [00:14<00:02,  1.48s/it] 92%|█████████▏| 11/12 [00:15<00:01,  1.49s/it]100%|██████████| 12/12 [00:17<00:00,  1.49s/it]100%|██████████| 12/12 [00:17<00:00,  1.44s/it]
+[12-04 17:38:33] [DenoisingStage] average time per step: 1.4409 seconds
+[12-04 17:38:33] [DenoisingStage] finished in 17.2934 seconds
+[12-04 17:38:33] [DecodingStage] started...
+[12-04 17:38:34] [DecodingStage] finished in 1.5710 seconds
+[12-04 17:38:35] Output saved to [1;36m/root/mingtinghai/code/slo_omni/results/video-p95-gOiImG/samples/calibration-V0-91004/A_red_sailboat_on_a_clear_blue_lake_20261204-173811_3292412e.mp4[0;0m
+[12-04 17:38:35] Pixel data generated successfully in [92m23.57[0;0m seconds
+[12-04 17:38:35] Completed batch processing. Generated 1 outputs in [92m23.57[0;0m seconds
+[93m[12-04 17:38:35] Unsupported resolution: 640x640, output quality may suffer. Supported resolutions: 1280x704, 704x1280[0;0m
+[12-04 17:38:35] Sequence dimension shard is enabled, disabling frame adjustment for better performance
+[12-04 17:38:35] Adjusting number of frames from 25 to 25 based on model
+[12-04 17:38:35] Processing prompt 1/1: <redacted, len=35>
+[12-04 17:38:35] Sampling params:
+                       width: 640
+                      height: 640
+                  num_frames: 25
+                         fps: 24
+                      prompt: <redacted, len=35>
+                  neg_prompt: <redacted, len=137>
+                        seed: 91005
+                 infer_steps: 12
+      num_outputs_per_prompt: 1
+              guidance_scale: 5.0
+     embedded_guidance_scale: 6.0
+                    n_tokens: None
+                  flow_shift: 5.0
+                  image_path: None
+                 save_output: True
+            output_file_path: /root/mingtinghai/code/slo_omni/results/video-p95-gOiImG/samples/calibration-V0-91005/A_red_sailboat_on_a_clear_blue_lake_20261204-173835_d179bea9.mp4
+        
+[12-04 17:38:35] Running pipeline stages: ['InputValidationStage', 'TextEncodingStage', 'LatentPreparationStage', 'TimestepPreparationStage', 'DenoisingStage', 'DecodingStage']
+[12-04 17:38:35] [InputValidationStage] started...
+[12-04 17:38:35] [InputValidationStage] finished in 0.0001 seconds
+[12-04 17:38:35] [TextEncodingStage] started...
+[12-04 17:38:39] [TextEncodingStage] finished in 3.8535 seconds
+[12-04 17:38:39] [LatentPreparationStage] started...
+[12-04 17:38:39] [LatentPreparationStage] finished in 0.0002 seconds
+[12-04 17:38:39] [TimestepPreparationStage] started...
+[12-04 17:38:39] [TimestepPreparationStage] finished in 0.0004 seconds
+[12-04 17:38:39] [DenoisingStage] started...
+  0%|          | 0/12 [00:00<?, ?it/s]  8%|▊         | 1/12 [00:00<00:09,  1.17it/s] 17%|█▋        | 2/12 [00:02<00:12,  1.24s/it] 25%|██▌       | 3/12 [00:03<00:12,  1.36s/it] 33%|███▎      | 4/12 [00:05<00:11,  1.41s/it] 42%|████▏     | 5/12 [00:06<00:10,  1.44s/it] 50%|█████     | 6/12 [00:08<00:08,  1.46s/it] 58%|█████▊    | 7/12 [00:09<00:07,  1.47s/it] 67%|██████▋   | 8/12 [00:11<00:05,  1.48s/it] 75%|███████▌  | 9/12 [00:12<00:04,  1.48s/it] 83%|████████▎ | 10/12 [00:14<00:02,  1.48s/it] 92%|█████████▏| 11/12 [00:15<00:01,  1.48s/it]100%|██████████| 12/12 [00:17<00:00,  1.48s/it]100%|██████████| 12/12 [00:17<00:00,  1.44s/it]
+[12-04 17:38:56] [DenoisingStage] average time per step: 1.4389 seconds
+[12-04 17:38:56] [DenoisingStage] finished in 17.2693 seconds
+[12-04 17:38:56] [DecodingStage] started...
+[12-04 17:38:58] [DecodingStage] finished in 1.5718 seconds
+[12-04 17:38:59] Output saved to [1;36m/root/mingtinghai/code/slo_omni/results/video-p95-gOiImG/samples/calibration-V0-91005/A_red_sailboat_on_a_clear_blue_lake_20261204-173835_d179bea9.mp4[0;0m
+[12-04 17:38:59] Pixel data generated successfully in [92m23.61[0;0m seconds
+[12-04 17:38:59] Completed batch processing. Generated 1 outputs in [92m23.61[0;0m seconds
+[93m[12-04 17:38:59] Unsupported resolution: 640x640, output quality may suffer. Supported resolutions: 1280x704, 704x1280[0;0m
+[12-04 17:38:59] Sequence dimension shard is enabled, disabling frame adjustment for better performance
+[12-04 17:38:59] Adjusting number of frames from 25 to 25 based on model
+[12-04 17:38:59] Processing prompt 1/1: <redacted, len=35>
+[12-04 17:38:59] Sampling params:
+                       width: 640
+                      height: 640
+                  num_frames: 25
+                         fps: 24
+                      prompt: <redacted, len=35>
+                  neg_prompt: <redacted, len=137>
+                        seed: 91006
+                 infer_steps: 12
+      num_outputs_per_prompt: 1
+              guidance_scale: 5.0
+     embedded_guidance_scale: 6.0
+                    n_tokens: None
+                  flow_shift: 5.0
+                  image_path: None
+                 save_output: True
+            output_file_path: /root/mingtinghai/code/slo_omni/results/video-p95-gOiImG/samples/calibration-V0-91006/A_red_sailboat_on_a_clear_blue_lake_20261204-173859_19810887.mp4
+        
+[12-04 17:38:59] Running pipeline stages: ['InputValidationStage', 'TextEncodingStage', 'LatentPreparationStage', 'TimestepPreparationStage', 'DenoisingStage', 'DecodingStage']
+[12-04 17:38:59] [InputValidationStage] started...
+[12-04 17:38:59] [InputValidationStage] finished in 0.0001 seconds
+[12-04 17:38:59] [TextEncodingStage] started...
+[12-04 17:39:03] [TextEncodingStage] finished in 3.7558 seconds
+[12-04 17:39:03] [LatentPreparationStage] started...
+[12-04 17:39:03] [LatentPreparationStage] finished in 0.0002 seconds
+[12-04 17:39:03] [TimestepPreparationStage] started...
+[12-04 17:39:03] [TimestepPreparationStage] finished in 0.0004 seconds
+[12-04 17:39:03] [DenoisingStage] started...
+  0%|          | 0/12 [00:00<?, ?it/s]  8%|▊         | 1/12 [00:00<00:09,  1.14it/s] 17%|█▋        | 2/12 [00:02<00:12,  1.25s/it] 25%|██▌       | 3/12 [00:03<00:12,  1.36s/it] 33%|███▎      | 4/12 [00:05<00:11,  1.41s/it] 42%|████▏     | 5/12 [00:06<00:10,  1.44s/it] 50%|█████     | 6/12 [00:08<00:08,  1.46s/it] 58%|█████▊    | 7/12 [00:09<00:07,  1.47s/it] 67%|██████▋   | 8/12 [00:11<00:05,  1.48s/it] 75%|███████▌  | 9/12 [00:12<00:04,  1.48s/it] 83%|████████▎ | 10/12 [00:14<00:02,  1.48s/it] 92%|█████████▏| 11/12 [00:15<00:01,  1.49s/it]100%|██████████| 12/12 [00:17<00:00,  1.49s/it]100%|██████████| 12/12 [00:17<00:00,  1.44s/it]
+[12-04 17:39:20] [DenoisingStage] average time per step: 1.4409 seconds
+[12-04 17:39:20] [DenoisingStage] finished in 17.2934 seconds
+[12-04 17:39:20] [DecodingStage] started...
+[12-04 17:39:22] [DecodingStage] finished in 1.5719 seconds
+[12-04 17:39:22] Output saved to [1;36m/root/mingtinghai/code/slo_omni/results/video-p95-gOiImG/samples/calibration-V0-91006/A_red_sailboat_on_a_clear_blue_lake_20261204-173859_19810887.mp4[0;0m
+[12-04 17:39:22] Pixel data generated successfully in [92m23.56[0;0m seconds
+[12-04 17:39:22] Completed batch processing. Generated 1 outputs in [92m23.56[0;0m seconds
+[93m[12-04 17:39:23] Unsupported resolution: 640x640, output quality may suffer. Supported resolutions: 1280x704, 704x1280[0;0m
+[12-04 17:39:23] Sequence dimension shard is enabled, disabling frame adjustment for better performance
+[12-04 17:39:23] Adjusting number of frames from 25 to 25 based on model
+[12-04 17:39:23] Processing prompt 1/1: <redacted, len=35>
+[12-04 17:39:23] Sampling params:
+                       width: 640
+                      height: 640
+                  num_frames: 25
+                         fps: 24
+                      prompt: <redacted, len=35>
+                  neg_prompt: <redacted, len=137>
+                        seed: 91007
+                 infer_steps: 12
+      num_outputs_per_prompt: 1
+              guidance_scale: 5.0
+     embedded_guidance_scale: 6.0
+                    n_tokens: None
+                  flow_shift: 5.0
+                  image_path: None
+                 save_output: True
+            output_file_path: /root/mingtinghai/code/slo_omni/results/video-p95-gOiImG/samples/calibration-V0-91007/A_red_sailboat_on_a_clear_blue_lake_20261204-173923_c9390cc2.mp4
+        
+[12-04 17:39:23] Running pipeline stages: ['InputValidationStage', 'TextEncodingStage', 'LatentPreparationStage', 'TimestepPreparationStage', 'DenoisingStage', 'DecodingStage']
+[12-04 17:39:23] [InputValidationStage] started...
+[12-04 17:39:23] [InputValidationStage] finished in 0.0001 seconds
+[12-04 17:39:23] [TextEncodingStage] started...
+[12-04 17:39:26] [TextEncodingStage] finished in 3.7741 seconds
+[12-04 17:39:26] [LatentPreparationStage] started...
+[12-04 17:39:26] [LatentPreparationStage] finished in 0.0002 seconds
+[12-04 17:39:26] [TimestepPreparationStage] started...
+[12-04 17:39:26] [TimestepPreparationStage] finished in 0.0004 seconds
+[12-04 17:39:26] [DenoisingStage] started...
+  0%|          | 0/12 [00:00<?, ?it/s]  8%|▊         | 1/12 [00:00<00:09,  1.14it/s] 17%|█▋        | 2/12 [00:02<00:12,  1.25s/it] 25%|██▌       | 3/12 [00:03<00:12,  1.36s/it] 33%|███▎      | 4/12 [00:05<00:11,  1.41s/it] 42%|████▏     | 5/12 [00:06<00:10,  1.44s/it] 50%|█████     | 6/12 [00:08<00:08,  1.46s/it] 58%|█████▊    | 7/12 [00:09<00:07,  1.47s/it] 67%|██████▋   | 8/12 [00:11<00:05,  1.48s/it] 75%|███████▌  | 9/12 [00:12<00:04,  1.48s/it] 83%|████████▎ | 10/12 [00:14<00:02,  1.48s/it] 92%|█████████▏| 11/12 [00:15<00:01,  1.49s/it]100%|██████████| 12/12 [00:17<00:00,  1.49s/it]100%|██████████| 12/12 [00:17<00:00,  1.44s/it]
+[12-04 17:39:44] [DenoisingStage] average time per step: 1.4410 seconds
+[12-04 17:39:44] [DenoisingStage] finished in 17.2954 seconds
+[12-04 17:39:44] [DecodingStage] started...
+[12-04 17:39:45] [DecodingStage] finished in 1.5695 seconds
+[12-04 17:39:46] Output saved to [1;36m/root/mingtinghai/code/slo_omni/results/video-p95-gOiImG/samples/calibration-V0-91007/A_red_sailboat_on_a_clear_blue_lake_20261204-173923_c9390cc2.mp4[0;0m
+[12-04 17:39:46] Pixel data generated successfully in [92m23.57[0;0m seconds
+[12-04 17:39:46] Completed batch processing. Generated 1 outputs in [92m23.57[0;0m seconds
+[93m[12-04 17:39:46] Unsupported resolution: 640x640, output quality may suffer. Supported resolutions: 1280x704, 704x1280[0;0m
+[12-04 17:39:46] Sequence dimension shard is enabled, disabling frame adjustment for better performance
+[12-04 17:39:46] Adjusting number of frames from 25 to 25 based on model
+[12-04 17:39:46] Processing prompt 1/1: <redacted, len=35>
+[12-04 17:39:46] Sampling params:
+                       width: 640
+                      height: 640
+                  num_frames: 25
+                         fps: 24
+                      prompt: <redacted, len=35>
+                  neg_prompt: <redacted, len=137>
+                        seed: 91008
+                 infer_steps: 12
+      num_outputs_per_prompt: 1
+              guidance_scale: 5.0
+     embedded_guidance_scale: 6.0
+                    n_tokens: None
+                  flow_shift: 5.0
+                  image_path: None
+                 save_output: True
+            output_file_path: /root/mingtinghai/code/slo_omni/results/video-p95-gOiImG/samples/calibration-V0-91008/A_red_sailboat_on_a_clear_blue_lake_20261204-173946_258d3271.mp4
+        
+[12-04 17:39:46] Running pipeline stages: ['InputValidationStage', 'TextEncodingStage', 'LatentPreparationStage', 'TimestepPreparationStage', 'DenoisingStage', 'DecodingStage']
+[12-04 17:39:46] [InputValidationStage] started...
+[12-04 17:39:46] [InputValidationStage] finished in 0.0001 seconds
+[12-04 17:39:46] [TextEncodingStage] started...
+[12-04 17:39:50] [TextEncodingStage] finished in 3.7313 seconds
+[12-04 17:39:50] [LatentPreparationStage] started...
+[12-04 17:39:50] [LatentPreparationStage] finished in 0.0002 seconds
+[12-04 17:39:50] [TimestepPreparationStage] started...
+[12-04 17:39:50] [TimestepPreparationStage] finished in 0.0004 seconds
+[12-04 17:39:50] [DenoisingStage] started...
+  0%|          | 0/12 [00:00<?, ?it/s]  8%|▊         | 1/12 [00:00<00:09,  1.15it/s] 17%|█▋        | 2/12 [00:02<00:12,  1.25s/it] 25%|██▌       | 3/12 [00:03<00:12,  1.36s/it] 33%|███▎      | 4/12 [00:05<00:11,  1.41s/it] 42%|████▏     | 5/12 [00:06<00:10,  1.44s/it] 50%|█████     | 6/12 [00:08<00:08,  1.46s/it] 58%|█████▊    | 7/12 [00:09<00:07,  1.47s/it] 67%|██████▋   | 8/12 [00:11<00:05,  1.47s/it] 75%|███████▌  | 9/12 [00:12<00:04,  1.48s/it] 83%|████████▎ | 10/12 [00:14<00:02,  1.48s/it] 92%|█████████▏| 11/12 [00:15<00:01,  1.49s/it]100%|██████████| 12/12 [00:17<00:00,  1.49s/it]100%|██████████| 12/12 [00:17<00:00,  1.44s/it]
+[12-04 17:40:07] [DenoisingStage] average time per step: 1.4408 seconds
+[12-04 17:40:07] [DenoisingStage] finished in 17.2926 seconds
+[12-04 17:40:07] [DecodingStage] started...
+[12-04 17:40:09] [DecodingStage] finished in 1.5687 seconds
+[12-04 17:40:10] Output saved to [1;36m/root/mingtinghai/code/slo_omni/results/video-p95-gOiImG/samples/calibration-V0-91008/A_red_sailboat_on_a_clear_blue_lake_20261204-173946_258d3271.mp4[0;0m
+[12-04 17:40:10] Pixel data generated successfully in [92m23.55[0;0m seconds
+[12-04 17:40:10] Completed batch processing. Generated 1 outputs in [92m23.55[0;0m seconds
+[93m[12-04 17:40:10] Unsupported resolution: 640x640, output quality may suffer. Supported resolutions: 1280x704, 704x1280[0;0m
+[12-04 17:40:10] Sequence dimension shard is enabled, disabling frame adjustment for better performance
+[12-04 17:40:10] Adjusting number of frames from 25 to 25 based on model
+[12-04 17:40:10] Processing prompt 1/1: <redacted, len=35>
+[12-04 17:40:10] Sampling params:
+                       width: 640
+                      height: 640
+                  num_frames: 25
+                         fps: 24
+                      prompt: <redacted, len=35>
+                  neg_prompt: <redacted, len=137>
+                        seed: 91009
+                 infer_steps: 12
+      num_outputs_per_prompt: 1
+              guidance_scale: 5.0
+     embedded_guidance_scale: 6.0
+                    n_tokens: None
+                  flow_shift: 5.0
+                  image_path: None
+                 save_output: True
+            output_file_path: /root/mingtinghai/code/slo_omni/results/video-p95-gOiImG/samples/calibration-V0-91009/A_red_sailboat_on_a_clear_blue_lake_20261204-174010_0ab730d6.mp4
+        
+[12-04 17:40:10] Running pipeline stages: ['InputValidationStage', 'TextEncodingStage', 'LatentPreparationStage', 'TimestepPreparationStage', 'DenoisingStage', 'DecodingStage']
+[12-04 17:40:10] [InputValidationStage] started...
+[12-04 17:40:10] [InputValidationStage] finished in 0.0001 seconds
+[12-04 17:40:10] [TextEncodingStage] started...
+[12-04 17:40:14] [TextEncodingStage] finished in 3.7822 seconds
+[12-04 17:40:14] [LatentPreparationStage] started...
+[12-04 17:40:14] [LatentPreparationStage] finished in 0.0002 seconds
+[12-04 17:40:14] [TimestepPreparationStage] started...
+[12-04 17:40:14] [TimestepPreparationStage] finished in 0.0004 seconds
+[12-04 17:40:14] [DenoisingStage] started...
+  0%|          | 0/12 [00:00<?, ?it/s]  8%|▊         | 1/12 [00:00<00:09,  1.14it/s] 17%|█▋        | 2/12 [00:02<00:12,  1.25s/it] 25%|██▌       | 3/12 [00:03<00:12,  1.36s/it] 33%|███▎      | 4/12 [00:05<00:11,  1.41s/it] 42%|████▏     | 5/12 [00:06<00:10,  1.44s/it] 50%|█████     | 6/12 [00:08<00:08,  1.46s/it] 58%|█████▊    | 7/12 [00:09<00:07,  1.47s/it] 67%|██████▋   | 8/12 [00:11<00:05,  1.48s/it] 75%|███████▌  | 9/12 [00:12<00:04,  1.48s/it] 83%|████████▎ | 10/12 [00:14<00:02,  1.48s/it] 92%|█████████▏| 11/12 [00:15<00:01,  1.49s/it]100%|██████████| 12/12 [00:17<00:00,  1.48s/it]100%|██████████| 12/12 [00:17<00:00,  1.44s/it]
+[12-04 17:40:31] [DenoisingStage] average time per step: 1.4407 seconds
+[12-04 17:40:31] [DenoisingStage] finished in 17.2913 seconds
+[12-04 17:40:31] [DecodingStage] started...
+[12-04 17:40:33] [DecodingStage] finished in 1.5733 seconds
+[12-04 17:40:34] Output saved to [1;36m/root/mingtinghai/code/slo_omni/results/video-p95-gOiImG/samples/calibration-V0-91009/A_red_sailboat_on_a_clear_blue_lake_20261204-174010_0ab730d6.mp4[0;0m
+[12-04 17:40:34] Pixel data generated successfully in [92m23.59[0;0m seconds
+[12-04 17:40:34] Completed batch processing. Generated 1 outputs in [92m23.59[0;0m seconds
+[93m[12-04 17:40:47] Unsupported resolution: 640x640, output quality may suffer. Supported resolutions: 1280x704, 704x1280[0;0m
+[12-04 17:40:47] Sequence dimension shard is enabled, disabling frame adjustment for better performance
+[12-04 17:40:47] Adjusting number of frames from 25 to 25 based on model
+[12-04 17:40:47] Processing prompt 1/1: <redacted, len=35>
+[12-04 17:40:47] Sampling params:
+                       width: 640
+                      height: 640
+                  num_frames: 25
+                         fps: 24
+                      prompt: <redacted, len=35>
+                  neg_prompt: <redacted, len=137>
+                        seed: 77016
+                 infer_steps: 12
+      num_outputs_per_prompt: 1
+              guidance_scale: 5.0
+     embedded_guidance_scale: 6.0
+                    n_tokens: None
+                  flow_shift: 5.0
+                  image_path: None
+                 save_output: True
+            output_file_path: /root/mingtinghai/code/slo_omni/results/video-p95-gOiImG/media/f8f87cffae9141b393ea5794416eb74f/A_red_sailboat_on_a_clear_blue_lake_20261204-174047_3865968c.mp4
+        
+[12-04 17:40:47] Running pipeline stages: ['InputValidationStage', 'TextEncodingStage', 'LatentPreparationStage', 'TimestepPreparationStage', 'DenoisingStage', 'DecodingStage']
+[12-04 17:40:47] [InputValidationStage] started...
+[12-04 17:40:47] [InputValidationStage] finished in 0.0001 seconds
+[12-04 17:40:47] [TextEncodingStage] started...
+[12-04 17:40:55] [TextEncodingStage] finished in 8.5823 seconds
+[12-04 17:40:55] [LatentPreparationStage] started...
+[12-04 17:40:55] [LatentPreparationStage] finished in 0.0002 seconds
+[12-04 17:40:55] [TimestepPreparationStage] started...
+[12-04 17:40:55] [TimestepPreparationStage] finished in 0.0004 seconds
+[12-04 17:40:55] [DenoisingStage] started...
+  0%|          | 0/12 [00:00<?, ?it/s]  8%|▊         | 1/12 [00:00<00:10,  1.09it/s] 17%|█▋        | 2/12 [00:02<00:12,  1.27s/it] 25%|██▌       | 3/12 [00:03<00:12,  1.37s/it] 33%|███▎      | 4/12 [00:05<00:11,  1.42s/it] 42%|████▏     | 5/12 [00:06<00:10,  1.45s/it] 50%|█████     | 6/12 [00:08<00:08,  1.46s/it] 58%|█████▊    | 7/12 [00:09<00:07,  1.47s/it] 67%|██████▋   | 8/12 [00:11<00:05,  1.48s/it] 75%|███████▌  | 9/12 [00:12<00:04,  1.48s/it] 83%|████████▎ | 10/12 [00:14<00:02,  1.49s/it] 92%|█████████▏| 11/12 [00:15<00:01,  1.49s/it]100%|██████████| 12/12 [00:17<00:00,  1.49s/it]100%|██████████| 12/12 [00:17<00:00,  1.45s/it]
+[12-04 17:41:13] [DenoisingStage] average time per step: 1.4470 seconds
+[12-04 17:41:13] [DenoisingStage] finished in 17.3673 seconds
+[12-04 17:41:13] [DecodingStage] started...
+[12-04 17:41:14] [DecodingStage] finished in 1.5713 seconds
+[12-04 17:41:15] Output saved to [1;36m/root/mingtinghai/code/slo_omni/results/video-p95-gOiImG/media/f8f87cffae9141b393ea5794416eb74f/A_red_sailboat_on_a_clear_blue_lake_20261204-174047_3865968c.mp4[0;0m
+[12-04 17:41:15] Pixel data generated successfully in [92m28.47[0;0m seconds
+[12-04 17:41:15] Completed batch processing. Generated 1 outputs in [92m28.47[0;0m seconds
+[93m[12-04 17:41:15] Unsupported resolution: 640x640, output quality may suffer. Supported resolutions: 1280x704, 704x1280[0;0m
+[12-04 17:41:15] Sequence dimension shard is enabled, disabling frame adjustment for better performance
+[12-04 17:41:15] Adjusting number of frames from 25 to 25 based on model
+[12-04 17:41:15] Processing prompt 1/1: <redacted, len=35>
+[12-04 17:41:15] Sampling params:
+                       width: 640
+                      height: 640
+                  num_frames: 25
+                         fps: 24
+                      prompt: <redacted, len=35>
+                  neg_prompt: <redacted, len=137>
+                        seed: 77015
+                 infer_steps: 12
+      num_outputs_per_prompt: 1
+              guidance_scale: 5.0
+     embedded_guidance_scale: 6.0
+                    n_tokens: None
+                  flow_shift: 5.0
+                  image_path: None
+                 save_output: True
+            output_file_path: /root/mingtinghai/code/slo_omni/results/video-p95-gOiImG/media/fade355c1fc34622a5a2f6f691d55382/A_red_sailboat_on_a_clear_blue_lake_20261204-174115_14ab568a.mp4
+        
+[12-04 17:41:15] Running pipeline stages: ['InputValidationStage', 'TextEncodingStage', 'LatentPreparationStage', 'TimestepPreparationStage', 'DenoisingStage', 'DecodingStage']
+[12-04 17:41:15] [InputValidationStage] started...
+[12-04 17:41:15] [InputValidationStage] finished in 0.0001 seconds
+[12-04 17:41:15] [TextEncodingStage] started...
+[12-04 17:41:19] [TextEncodingStage] finished in 3.6864 seconds
+[12-04 17:41:19] [LatentPreparationStage] started...
+[12-04 17:41:19] [LatentPreparationStage] finished in 0.0002 seconds
+[12-04 17:41:19] [TimestepPreparationStage] started...
+[12-04 17:41:19] [TimestepPreparationStage] finished in 0.0004 seconds
+[12-04 17:41:19] [DenoisingStage] started...
+  0%|          | 0/12 [00:00<?, ?it/s]  8%|▊         | 1/12 [00:00<00:09,  1.17it/s] 17%|█▋        | 2/12 [00:02<00:12,  1.24s/it] 25%|██▌       | 3/12 [00:03<00:12,  1.36s/it] 33%|███▎      | 4/12 [00:05<00:11,  1.41s/it] 42%|████▏     | 5/12 [00:06<00:10,  1.44s/it] 50%|█████     | 6/12 [00:08<00:08,  1.46s/it] 58%|█████▊    | 7/12 [00:09<00:07,  1.47s/it] 67%|██████▋   | 8/12 [00:11<00:05,  1.48s/it] 75%|███████▌  | 9/12 [00:12<00:04,  1.48s/it] 83%|████████▎ | 10/12 [00:14<00:02,  1.49s/it] 92%|█████████▏| 11/12 [00:15<00:01,  1.49s/it]100%|██████████| 12/12 [00:17<00:00,  1.49s/it]100%|██████████| 12/12 [00:17<00:00,  1.44s/it]
+[12-04 17:41:36] [DenoisingStage] average time per step: 1.4420 seconds
+[12-04 17:41:36] [DenoisingStage] finished in 17.3072 seconds
+[12-04 17:41:36] [DecodingStage] started...
+[12-04 17:41:38] [DecodingStage] finished in 1.5740 seconds
+[12-04 17:41:39] Output saved to [1;36m/root/mingtinghai/code/slo_omni/results/video-p95-gOiImG/media/fade355c1fc34622a5a2f6f691d55382/A_red_sailboat_on_a_clear_blue_lake_20261204-174115_14ab568a.mp4[0;0m
+[12-04 17:41:39] Pixel data generated successfully in [92m23.52[0;0m seconds
+[12-04 17:41:39] Completed batch processing. Generated 1 outputs in [92m23.52[0;0m seconds
+[93m[12-04 17:42:37] Unsupported resolution: 640x640, output quality may suffer. Supported resolutions: 1280x704, 704x1280[0;0m
+[12-04 17:42:37] Sequence dimension shard is enabled, disabling frame adjustment for better performance
+[12-04 17:42:37] Adjusting number of frames from 25 to 25 based on model
+[12-04 17:42:37] Processing prompt 1/1: <redacted, len=35>
+[12-04 17:42:38] Sampling params:
+                       width: 640
+                      height: 640
+                  num_frames: 25
+                         fps: 24
+                      prompt: <redacted, len=35>
+                  neg_prompt: <redacted, len=137>
+                        seed: 77016
+                 infer_steps: 12
+      num_outputs_per_prompt: 1
+              guidance_scale: 5.0
+     embedded_guidance_scale: 6.0
+                    n_tokens: None
+                  flow_shift: 5.0
+                  image_path: None
+                 save_output: True
+            output_file_path: /root/mingtinghai/code/slo_omni/results/video-p95-gOiImG/media/2714b283c6c24a5b8b27e8b0ebb3279b/A_red_sailboat_on_a_clear_blue_lake_20261204-174237_b75d1719.mp4
+        
+[12-04 17:42:38] Running pipeline stages: ['InputValidationStage', 'TextEncodingStage', 'LatentPreparationStage', 'TimestepPreparationStage', 'DenoisingStage', 'DecodingStage']
+[12-04 17:42:38] [InputValidationStage] started...
+[12-04 17:42:38] [InputValidationStage] finished in 0.0001 seconds
+[12-04 17:42:38] [TextEncodingStage] started...
+[12-04 17:42:41] [TextEncodingStage] finished in 3.7126 seconds
+[12-04 17:42:41] [LatentPreparationStage] started...
+[12-04 17:42:41] [LatentPreparationStage] finished in 0.0002 seconds
+[12-04 17:42:41] [TimestepPreparationStage] started...
+[12-04 17:42:41] [TimestepPreparationStage] finished in 0.0004 seconds
+[12-04 17:42:41] [DenoisingStage] started...
+  0%|          | 0/12 [00:00<?, ?it/s]  8%|▊         | 1/12 [00:00<00:10,  1.08it/s] 17%|█▋        | 2/12 [00:02<00:12,  1.27s/it] 25%|██▌       | 3/12 [00:03<00:12,  1.37s/it] 33%|███▎      | 4/12 [00:05<00:11,  1.42s/it] 42%|████▏     | 5/12 [00:06<00:10,  1.45s/it] 50%|█████     | 6/12 [00:08<00:08,  1.46s/it] 58%|█████▊    | 7/12 [00:09<00:07,  1.47s/it] 67%|██████▋   | 8/12 [00:11<00:05,  1.48s/it] 75%|███████▌  | 9/12 [00:12<00:04,  1.48s/it] 83%|████████▎ | 10/12 [00:14<00:02,  1.49s/it] 92%|█████████▏| 11/12 [00:15<00:01,  1.49s/it]100%|██████████| 12/12 [00:17<00:00,  1.49s/it]100%|██████████| 12/12 [00:17<00:00,  1.45s/it]
+[12-04 17:42:59] [DenoisingStage] average time per step: 1.4476 seconds
+[12-04 17:42:59] [DenoisingStage] finished in 17.3741 seconds
+[12-04 17:42:59] [DecodingStage] started...
+[12-04 17:43:00] [DecodingStage] finished in 1.5753 seconds
+[12-04 17:43:01] Output saved to [1;36m/root/mingtinghai/code/slo_omni/results/video-p95-gOiImG/media/2714b283c6c24a5b8b27e8b0ebb3279b/A_red_sailboat_on_a_clear_blue_lake_20261204-174237_b75d1719.mp4[0;0m
+[12-04 17:43:01] Pixel data generated successfully in [92m23.74[0;0m seconds
+[12-04 17:43:01] Completed batch processing. Generated 1 outputs in [92m23.74[0;0m seconds
+[93m[12-04 17:43:01] Unsupported resolution: 640x640, output quality may suffer. Supported resolutions: 1280x704, 704x1280[0;0m
+[12-04 17:43:01] Sequence dimension shard is enabled, disabling frame adjustment for better performance
+[12-04 17:43:01] Adjusting number of frames from 25 to 25 based on model
+[12-04 17:43:01] Processing prompt 1/1: <redacted, len=35>
+[12-04 17:43:01] Sampling params:
+                       width: 640
+                      height: 640
+                  num_frames: 25
+                         fps: 24
+                      prompt: <redacted, len=35>
+                  neg_prompt: <redacted, len=137>
+                        seed: 77015
+                 infer_steps: 12
+      num_outputs_per_prompt: 1
+              guidance_scale: 5.0
+     embedded_guidance_scale: 6.0
+                    n_tokens: None
+                  flow_shift: 5.0
+                  image_path: None
+                 save_output: True
+            output_file_path: /root/mingtinghai/code/slo_omni/results/video-p95-gOiImG/media/15157ac420744a69af4216fdd6ec9b6b/A_red_sailboat_on_a_clear_blue_lake_20261204-174301_e2293269.mp4
+        
+[12-04 17:43:01] Running pipeline stages: ['InputValidationStage', 'TextEncodingStage', 'LatentPreparationStage', 'TimestepPreparationStage', 'DenoisingStage', 'DecodingStage']
+[12-04 17:43:01] [InputValidationStage] started...
+[12-04 17:43:01] [InputValidationStage] finished in 0.0001 seconds
+[12-04 17:43:01] [TextEncodingStage] started...
+[12-04 17:43:05] [TextEncodingStage] finished in 3.6728 seconds
+[12-04 17:43:05] [LatentPreparationStage] started...
+[12-04 17:43:05] [LatentPreparationStage] finished in 0.0002 seconds
+[12-04 17:43:05] [TimestepPreparationStage] started...
+[12-04 17:43:05] [TimestepPreparationStage] finished in 0.0004 seconds
+[12-04 17:43:05] [DenoisingStage] started...
+  0%|          | 0/12 [00:00<?, ?it/s]  8%|▊         | 1/12 [00:00<00:09,  1.17it/s] 17%|█▋        | 2/12 [00:02<00:12,  1.24s/it] 25%|██▌       | 3/12 [00:03<00:12,  1.36s/it] 33%|███▎      | 4/12 [00:05<00:11,  1.41s/it] 42%|████▏     | 5/12 [00:06<00:10,  1.44s/it] 50%|█████     | 6/12 [00:08<00:08,  1.46s/it] 58%|█████▊    | 7/12 [00:09<00:07,  1.47s/it] 67%|██████▋   | 8/12 [00:11<00:05,  1.48s/it] 75%|███████▌  | 9/12 [00:12<00:04,  1.48s/it] 83%|████████▎ | 10/12 [00:14<00:02,  1.49s/it] 92%|█████████▏| 11/12 [00:15<00:01,  1.49s/it]100%|██████████| 12/12 [00:17<00:00,  1.49s/it]100%|██████████| 12/12 [00:17<00:00,  1.44s/it]
+[12-04 17:43:22] [DenoisingStage] average time per step: 1.4419 seconds
+[12-04 17:43:22] [DenoisingStage] finished in 17.3063 seconds
+[12-04 17:43:22] [DecodingStage] started...
+[12-04 17:43:24] [DecodingStage] finished in 1.5707 seconds
+[12-04 17:43:25] Output saved to [1;36m/root/mingtinghai/code/slo_omni/results/video-p95-gOiImG/media/15157ac420744a69af4216fdd6ec9b6b/A_red_sailboat_on_a_clear_blue_lake_20261204-174301_e2293269.mp4[0;0m
+[12-04 17:43:25] Pixel data generated successfully in [92m23.49[0;0m seconds
+[12-04 17:43:25] Completed batch processing. Generated 1 outputs in [92m23.49[0;0m seconds
+[93m[12-04 17:43:25] Unsupported resolution: 640x640, output quality may suffer. Supported resolutions: 1280x704, 704x1280[0;0m
+[12-04 17:43:25] Sequence dimension shard is enabled, disabling frame adjustment for better performance
+[12-04 17:43:25] Adjusting number of frames from 25 to 25 based on model
+[12-04 17:43:25] Processing prompt 1/1: <redacted, len=35>
+[12-04 17:43:25] Sampling params:
+                       width: 640
+                      height: 640
+                  num_frames: 25
+                         fps: 24
+                      prompt: <redacted, len=35>
+                  neg_prompt: <redacted, len=137>
+                        seed: 77012
+                 infer_steps: 12
+      num_outputs_per_prompt: 1
+              guidance_scale: 5.0
+     embedded_guidance_scale: 6.0
+                    n_tokens: None
+                  flow_shift: 5.0
+                  image_path: None
+                 save_output: True
+            output_file_path: /root/mingtinghai/code/slo_omni/results/video-p95-gOiImG/media/1b89df7bdc044149a227abaeef3cf57c/A_red_sailboat_on_a_clear_blue_lake_20261204-174325_7cc09353.mp4
+        
+[12-04 17:43:25] Running pipeline stages: ['InputValidationStage', 'TextEncodingStage', 'LatentPreparationStage', 'TimestepPreparationStage', 'DenoisingStage', 'DecodingStage']
+[12-04 17:43:25] [InputValidationStage] started...
+[12-04 17:43:25] [InputValidationStage] finished in 0.0001 seconds
+[12-04 17:43:25] [TextEncodingStage] started...
+[12-04 17:43:28] [TextEncodingStage] finished in 3.6576 seconds
+[12-04 17:43:28] [LatentPreparationStage] started...
+[12-04 17:43:28] [LatentPreparationStage] finished in 0.0002 seconds
+[12-04 17:43:28] [TimestepPreparationStage] started...
+[12-04 17:43:28] [TimestepPreparationStage] finished in 0.0004 seconds
+[12-04 17:43:28] [DenoisingStage] started...
+  0%|          | 0/12 [00:00<?, ?it/s]  8%|▊         | 1/12 [00:00<00:09,  1.17it/s] 17%|█▋        | 2/12 [00:02<00:12,  1.24s/it] 25%|██▌       | 3/12 [00:03<00:12,  1.36s/it] 33%|███▎      | 4/12 [00:05<00:11,  1.41s/it] 42%|████▏     | 5/12 [00:06<00:10,  1.44s/it] 50%|█████     | 6/12 [00:08<00:08,  1.46s/it] 58%|█████▊    | 7/12 [00:09<00:07,  1.47s/it] 67%|██████▋   | 8/12 [00:11<00:05,  1.48s/it] 75%|███████▌  | 9/12 [00:12<00:04,  1.48s/it] 83%|████████▎ | 10/12 [00:14<00:02,  1.49s/it] 92%|█████████▏| 11/12 [00:15<00:01,  1.49s/it]100%|██████████| 12/12 [00:17<00:00,  1.49s/it]100%|██████████| 12/12 [00:17<00:00,  1.44s/it]
+[12-04 17:43:46] [DenoisingStage] average time per step: 1.4417 seconds
+[12-04 17:43:46] [DenoisingStage] finished in 17.3035 seconds
+[12-04 17:43:46] [DecodingStage] started...
+[12-04 17:43:47] [DecodingStage] finished in 1.5707 seconds
+[12-04 17:43:48] Output saved to [1;36m/root/mingtinghai/code/slo_omni/results/video-p95-gOiImG/media/1b89df7bdc044149a227abaeef3cf57c/A_red_sailboat_on_a_clear_blue_lake_20261204-174325_7cc09353.mp4[0;0m
+[12-04 17:43:48] Pixel data generated successfully in [92m23.43[0;0m seconds
+[12-04 17:43:48] Completed batch processing. Generated 1 outputs in [92m23.43[0;0m seconds
+[93m[12-04 17:43:48] Unsupported resolution: 640x640, output quality may suffer. Supported resolutions: 1280x704, 704x1280[0;0m
+[12-04 17:43:48] Sequence dimension shard is enabled, disabling frame adjustment for better performance
+[12-04 17:43:48] Adjusting number of frames from 25 to 25 based on model
+[12-04 17:43:48] Processing prompt 1/1: <redacted, len=35>
+[12-04 17:43:48] Sampling params:
+                       width: 640
+                      height: 640
+                  num_frames: 25
+                         fps: 24
+                      prompt: <redacted, len=35>
+                  neg_prompt: <redacted, len=137>
+                        seed: 77014
+                 infer_steps: 12
+      num_outputs_per_prompt: 1
+              guidance_scale: 5.0
+     embedded_guidance_scale: 6.0
+                    n_tokens: None
+                  flow_shift: 5.0
+                  image_path: None
+                 save_output: True
+            output_file_path: /root/mingtinghai/code/slo_omni/results/video-p95-gOiImG/media/31b5c44858fa46e8b09770e938d62768/A_red_sailboat_on_a_clear_blue_lake_20261204-174348_e3252530.mp4
+        
+[12-04 17:43:48] Running pipeline stages: ['InputValidationStage', 'TextEncodingStage', 'LatentPreparationStage', 'TimestepPreparationStage', 'DenoisingStage', 'DecodingStage']
+[12-04 17:43:48] [InputValidationStage] started...
+[12-04 17:43:48] [InputValidationStage] finished in 0.0001 seconds
+[12-04 17:43:48] [TextEncodingStage] started...
+[12-04 17:43:52] [TextEncodingStage] finished in 3.6894 seconds
+[12-04 17:43:52] [LatentPreparationStage] started...
+[12-04 17:43:52] [LatentPreparationStage] finished in 0.0002 seconds
+[12-04 17:43:52] [TimestepPreparationStage] started...
+[12-04 17:43:52] [TimestepPreparationStage] finished in 0.0005 seconds
+[12-04 17:43:52] [DenoisingStage] started...
+  0%|          | 0/12 [00:00<?, ?it/s]  8%|▊         | 1/12 [00:00<00:09,  1.17it/s] 17%|█▋        | 2/12 [00:02<00:12,  1.24s/it] 25%|██▌       | 3/12 [00:03<00:12,  1.36s/it] 33%|███▎      | 4/12 [00:05<00:11,  1.41s/it] 42%|████▏     | 5/12 [00:06<00:10,  1.44s/it] 50%|█████     | 6/12 [00:08<00:08,  1.46s/it] 58%|█████▊    | 7/12 [00:09<00:07,  1.47s/it] 67%|██████▋   | 8/12 [00:11<00:05,  1.48s/it] 75%|███████▌  | 9/12 [00:12<00:04,  1.48s/it] 83%|████████▎ | 10/12 [00:14<00:02,  1.49s/it] 92%|█████████▏| 11/12 [00:15<00:01,  1.49s/it]100%|██████████| 12/12 [00:17<00:00,  1.49s/it]100%|██████████| 12/12 [00:17<00:00,  1.44s/it]
+[12-04 17:44:09] [DenoisingStage] average time per step: 1.4420 seconds
+[12-04 17:44:09] [DenoisingStage] finished in 17.3069 seconds
+[12-04 17:44:09] [DecodingStage] started...
+[12-04 17:44:11] [DecodingStage] finished in 1.5714 seconds
+[12-04 17:44:12] Output saved to [1;36m/root/mingtinghai/code/slo_omni/results/video-p95-gOiImG/media/31b5c44858fa46e8b09770e938d62768/A_red_sailboat_on_a_clear_blue_lake_20261204-174348_e3252530.mp4[0;0m
+[12-04 17:44:12] Pixel data generated successfully in [92m23.50[0;0m seconds
+[12-04 17:44:12] Completed batch processing. Generated 1 outputs in [92m23.50[0;0m seconds
+[93m[12-04 17:44:12] Unsupported resolution: 640x640, output quality may suffer. Supported resolutions: 1280x704, 704x1280[0;0m
+[12-04 17:44:12] Sequence dimension shard is enabled, disabling frame adjustment for better performance
+[12-04 17:44:12] Adjusting number of frames from 25 to 25 based on model
+[12-04 17:44:12] Processing prompt 1/1: <redacted, len=35>
+[12-04 17:44:12] Sampling params:
+                       width: 640
+                      height: 640
+                  num_frames: 25
+                         fps: 24
+                      prompt: <redacted, len=35>
+                  neg_prompt: <redacted, len=137>
+                        seed: 77013
+                 infer_steps: 12
+      num_outputs_per_prompt: 1
+              guidance_scale: 5.0
+     embedded_guidance_scale: 6.0
+                    n_tokens: None
+                  flow_shift: 5.0
+                  image_path: None
+                 save_output: True
+            output_file_path: /root/mingtinghai/code/slo_omni/results/video-p95-gOiImG/media/707ae067db474f539941a5b68e3d7761/A_red_sailboat_on_a_clear_blue_lake_20261204-174412_b6dffb09.mp4
+        
+[12-04 17:44:12] Running pipeline stages: ['InputValidationStage', 'TextEncodingStage', 'LatentPreparationStage', 'TimestepPreparationStage', 'DenoisingStage', 'DecodingStage']
+[12-04 17:44:12] [InputValidationStage] started...
+[12-04 17:44:12] [InputValidationStage] finished in 0.0001 seconds
+[12-04 17:44:12] [TextEncodingStage] started...
+[12-04 17:44:16] [TextEncodingStage] finished in 3.7174 seconds
+[12-04 17:44:16] [LatentPreparationStage] started...
+[12-04 17:44:16] [LatentPreparationStage] finished in 0.0002 seconds
+[12-04 17:44:16] [TimestepPreparationStage] started...
+[12-04 17:44:16] [TimestepPreparationStage] finished in 0.0005 seconds
+[12-04 17:44:16] [DenoisingStage] started...
+  0%|          | 0/12 [00:00<?, ?it/s]  8%|▊         | 1/12 [00:00<00:09,  1.17it/s] 17%|█▋        | 2/12 [00:02<00:12,  1.24s/it] 25%|██▌       | 3/12 [00:03<00:12,  1.36s/it] 33%|███▎      | 4/12 [00:05<00:11,  1.41s/it] 42%|████▏     | 5/12 [00:06<00:10,  1.44s/it] 50%|█████     | 6/12 [00:08<00:08,  1.46s/it] 58%|█████▊    | 7/12 [00:09<00:07,  1.47s/it] 67%|██████▋   | 8/12 [00:11<00:05,  1.48s/it] 75%|███████▌  | 9/12 [00:12<00:04,  1.48s/it] 83%|████████▎ | 10/12 [00:14<00:02,  1.49s/it] 92%|█████████▏| 11/12 [00:15<00:01,  1.49s/it]100%|██████████| 12/12 [00:17<00:00,  1.49s/it]100%|██████████| 12/12 [00:17<00:00,  1.44s/it]
+[12-04 17:44:33] [DenoisingStage] average time per step: 1.4421 seconds
+[12-04 17:44:33] [DenoisingStage] finished in 17.3080 seconds
+[12-04 17:44:33] [DecodingStage] started...
+[12-04 17:44:35] [DecodingStage] finished in 1.5719 seconds
+[12-04 17:44:35] Output saved to [1;36m/root/mingtinghai/code/slo_omni/results/video-p95-gOiImG/media/707ae067db474f539941a5b68e3d7761/A_red_sailboat_on_a_clear_blue_lake_20261204-174412_b6dffb09.mp4[0;0m
+[12-04 17:44:35] Pixel data generated successfully in [92m23.52[0;0m seconds
+[12-04 17:44:35] Completed batch processing. Generated 1 outputs in [92m23.52[0;0m seconds
+[12-04 17:44:42] Worker 0: Shutdown complete.
+[93m[12-04 17:44:47] Local worker sglang-diffusionWorker-0 did not terminate gracefully, forcing.[0;0m

@@ -1,0 +1,234 @@
+/root/mingtinghai/code/sglang/python/sglang/multimodal_gen/runtime/entrypoints/post_training/weights_api.py:10: FastAPIDeprecationWarning: ORJSONResponse is deprecated, FastAPI now serializes data directly to JSON bytes via Pydantic when a return type or response model is set, which is faster and doesn't need a custom response class. Read more in the FastAPI docs: https://fastapi.tiangolo.com/advanced/custom-response/#orjson-or-response-model and https://fastapi.tiangolo.com/tutorial/response-model/
+  from sglang.srt.utils.json_response import orjson_response
+[12-04 14:31:03] Automatically enable dit_layerwise_offload for Wan2_2_TI2V_5B_Config for low memory and performance balance
+[93m[12-04 14:31:03] dit_layerwise_offload is enabled: [92mlower GPU memory usage[0;0m, but [91mmay reduce throughput or increase latency[0;0m. [1;36mIf you are using multi-GPU deployment and already have enough memory headroom, prefer keeping dit_layerwise_offload disabled.[0;0m Please tune this based on your memory headroom and performance target.[0;0m
+[12-04 14:31:03] server_args: {"model_path": "/root/mingtinghai/models/Wan2.2-TI2V-5B-Diffusers", "model_id": null, "backend": "auto", "attention_backend": "torch_sdpa", "attention_backend_config": {}, "cache_dit_config": null, "nccl_port": null, "trust_remote_code": false, "revision": null, "num_gpus": 3, "tp_size": 1, "sp_degree": 3, "ulysses_degree": 3, "ring_degree": 1, "dp_size": 1, "dp_degree": 1, "enable_cfg_parallel": false, "hsdp_replicate_dim": 1, "hsdp_shard_dim": 3, "dist_timeout": 3600, "pipeline_class_name": null, "lora_path": null, "lora_nickname": "default", "lora_scale": 1.0, "component_paths": {}, "transformer_weights_path": null, "lora_target_modules": null, "dit_cpu_offload": true, "dit_layerwise_offload": true, "dit_offload_prefetch_size": 0.0, "text_encoder_cpu_offload": true, "image_encoder_cpu_offload": true, "vae_cpu_offload": true, "use_fsdp_inference": false, "pin_cpu_memory": true, "comfyui_mode": false, "enable_torch_compile": false, "warmup": false, "warmup_resolutions": null, "warmup_steps": 1, "disable_autocast": false, "master_port": 36405, "host": "127.0.0.1", "port": 36400, "webui": false, "webui_port": 12312, "scheduler_port": 36410, "strict_ports": false, "output_path": "outputs/", "input_save_path": "inputs/uploads", "prompt_file_path": null, "model_paths": {}, "model_loaded": {"transformer": true, "vae": true, "video_vae": true, "audio_vae": true, "video_dit": true, "audio_dit": true, "dual_tower_bridge": true}, "boundary_ratio": null, "log_level": "info", "uvicorn_access_log_exclude_prefixes": []}
+[12-04 14:31:03] Local mode: True
+[12-04 14:31:03] Starting server...
+/root/mingtinghai/code/sglang/python/sglang/multimodal_gen/runtime/entrypoints/post_training/weights_api.py:10: FastAPIDeprecationWarning: ORJSONResponse is deprecated, FastAPI now serializes data directly to JSON bytes via Pydantic when a return type or response model is set, which is faster and doesn't need a custom response class. Read more in the FastAPI docs: https://fastapi.tiangolo.com/advanced/custom-response/#orjson-or-response-model and https://fastapi.tiangolo.com/tutorial/response-model/
+  from sglang.srt.utils.json_response import orjson_response
+[12-04 14:31:12] Scheduler bind at endpoint: tcp://127.0.0.1:36410
+[12-04 14:31:13] Initializing distributed environment with world_size=3, device=cuda:0, timeout=3600
+[12-04 14:31:13] Setting distributed timeout to 3600 seconds
+/root/mingtinghai/code/sglang/python/sglang/multimodal_gen/runtime/entrypoints/post_training/weights_api.py:10: FastAPIDeprecationWarning: ORJSONResponse is deprecated, FastAPI now serializes data directly to JSON bytes via Pydantic when a return type or response model is set, which is faster and doesn't need a custom response class. Read more in the FastAPI docs: https://fastapi.tiangolo.com/advanced/custom-response/#orjson-or-response-model and https://fastapi.tiangolo.com/tutorial/response-model/
+  from sglang.srt.utils.json_response import orjson_response
+/root/mingtinghai/code/sglang/python/sglang/multimodal_gen/runtime/entrypoints/post_training/weights_api.py:10: FastAPIDeprecationWarning: ORJSONResponse is deprecated, FastAPI now serializes data directly to JSON bytes via Pydantic when a return type or response model is set, which is faster and doesn't need a custom response class. Read more in the FastAPI docs: https://fastapi.tiangolo.com/advanced/custom-response/#orjson-or-response-model and https://fastapi.tiangolo.com/tutorial/response-model/
+  from sglang.srt.utils.json_response import orjson_response
+[12-04 14:31:14] Found nccl from library libnccl.so.2
+[12-04 14:31:14] sglang-diffusion is using nccl==2.27.5
+[12-04 14:31:16] Found nccl from library libnccl.so.2
+[12-04 14:31:16] sglang-diffusion is using nccl==2.27.5
+[12-04 14:31:17] No pipeline_class_name specified, using model_index.json
+Loading required modules:   0%|          | 0/5 [00:00<?, ?it/s]Loading required modules:   0%|          | 0/5 [00:00<?, ?it/s][12-04 14:31:17] Diffusers version: 0.35.0.dev0
+[12-04 14:31:17] Using pipeline from model_index.json: WanPipeline
+[12-04 14:31:17] Loading pipeline modules...
+[12-04 14:31:17] Model already exists locally and is complete
+[12-04 14:31:17] Model path: /root/mingtinghai/models/Wan2.2-TI2V-5B-Diffusers
+[12-04 14:31:17] Diffusers version: 0.35.0.dev0
+[12-04 14:31:17] Loading pipeline modules from config: {'_class_name': 'WanPipeline', '_diffusers_version': '0.35.0.dev0', 'boundary_ratio': None, 'expand_timesteps': True, 'scheduler': ['diffusers', 'UniPCMultistepScheduler'], 'text_encoder': ['transformers', 'UMT5EncoderModel'], 'tokenizer': ['transformers', 'T5TokenizerFast'], 'transformer': ['diffusers', 'WanTransformer3DModel'], 'transformer_2': [None, None], 'vae': ['diffusers', 'AutoencoderKLWan']}
+[12-04 14:31:17] Loading required components: ['text_encoder', 'tokenizer', 'vae', 'transformer', 'scheduler']
+Loading required modules:   0%|          | 0/5 [00:00<?, ?it/s][12-04 14:31:17] Loading text_encoder from /root/mingtinghai/models/Wan2.2-TI2V-5B-Diffusers/text_encoder. avail mem: 35.18 GB
+[12-04 14:31:18] [RunAI Streamer] Rank 0: CPU ring 6 x 2.0 GiB = 11.7 GiB for 10.6 GiB in 3 file(s)
+[12-04 14:31:18] [RunAI Streamer] Rank 2: CPU ring 6 x 2.0 GiB = 11.7 GiB for 10.6 GiB in 3 file(s)
+[12-04 14:31:18] [RunAI Streamer] Rank 1: CPU ring 6 x 2.0 GiB = 11.7 GiB for 10.6 GiB in 3 file(s)
+[12-04 14:31:42] [RunAI Streamer] Overall time to stream 10.6 GiB of all files to cpu: 24.41s, 443.8 MiB/s
+[12-04 14:31:51] [RunAI Streamer] Overall time to stream 10.6 GiB of all files to cpu: 33.33s, 325.1 MiB/s
+[12-04 14:32:01] [RunAI Streamer] Overall time to stream 10.6 GiB of all files to cpu: 43.06s, 251.6 MiB/s
+Loading required modules:  20%|██        | 1/5 [00:58<03:55, 58.99s/it]Loading required modules:  20%|██        | 1/5 [01:00<04:03, 60.87s/it]Loading required modules:  40%|████      | 2/5 [01:00<01:16, 25.44s/it][12-04 14:32:19] Loaded text_encoder: FSDPUMT5EncoderModel (sgl-diffusion version). model size: 21.16 GB, consumed GPU mem: 0.53 GB, avail GPU mem: 34.65 GB
+Loading required modules:  20%|██        | 1/5 [01:02<04:08, 62.17s/it][12-04 14:32:19] Loading tokenizer from /root/mingtinghai/models/Wan2.2-TI2V-5B-Diffusers/tokenizer. avail mem: 34.65 GB
+Loading required modules:  40%|████      | 2/5 [01:02<01:17, 25.95s/it][12-04 14:32:21] Loaded tokenizer: T5Tokenizer (sgl-diffusion version). model size: NA GB, consumed GPU mem: 0.00 GB, avail GPU mem: 34.65 GB
+Loading required modules:  40%|████      | 2/5 [01:03<01:19, 26.59s/it][12-04 14:32:21] Loading vae from /root/mingtinghai/models/Wan2.2-TI2V-5B-Diffusers/vae. avail mem: 34.65 GB
+Loading required modules:  60%|██████    | 3/5 [01:37<01:00, 30.03s/it][12-04 14:32:54] [RunAI Streamer] Rank 1: CPU ring 18 x 1.1 GiB = 19.4 GiB for 18.6 GiB in 5 file(s)
+[12-04 14:32:55] Loaded vae: AutoencoderKLWan (sgl-diffusion version). model size: 2.63 GB, consumed GPU mem: 0.00 GB, avail GPU mem: 34.65 GB
+Loading required modules:  60%|██████    | 3/5 [01:37<00:59, 29.78s/it][12-04 14:32:55] Loading transformer from /root/mingtinghai/models/Wan2.2-TI2V-5B-Diffusers/transformer. avail mem: 34.65 GB
+[12-04 14:32:55] Loading WanTransformer3DModel from 5 safetensors file(s) , param_dtype: torch.bfloat16
+Loading required modules:  60%|██████    | 3/5 [01:37<01:01, 30.50s/it][12-04 14:32:55] Using Torch SDPA backend
+[12-04 14:32:55] Using Torch SDPA backend
+[12-04 14:32:55] [RunAI Streamer] Rank 2: CPU ring 18 x 1.1 GiB = 19.4 GiB for 18.6 GiB in 5 file(s)
+[12-04 14:32:55] [RunAI Streamer] Rank 0: CPU ring 18 x 1.1 GiB = 19.4 GiB for 18.6 GiB in 5 file(s)
+[12-04 14:33:41] [RunAI Streamer] Overall time to stream 18.6 GiB of all files to cpu: 46.68s, 408.6 MiB/s
+[12-04 14:33:43] [RunAI Streamer] Overall time to stream 18.6 GiB of all files to cpu: 48.71s, 391.6 MiB/s
+[12-04 14:33:45] Loaded model with 5.00B parameters
+[12-04 14:33:46] Loaded transformer: WanTransformer3DModel (sgl-diffusion version). model size: 9.31 GB, consumed GPU mem: 0.00 GB, avail GPU mem: 34.65 GB
+Loading required modules:  80%|████████  | 4/5 [02:28<00:38, 38.22s/it][12-04 14:33:46] Loading scheduler from /root/mingtinghai/models/Wan2.2-TI2V-5B-Diffusers/scheduler. avail mem: 34.65 GB
+Loading required modules:  80%|████████  | 4/5 [02:29<00:39, 39.11s/it][12-04 14:33:48] Loaded scheduler: UniPCMultistepScheduler (sgl-diffusion version). model size: NA GB, consumed GPU mem: 0.00 GB, avail GPU mem: 34.65 GB
+Loading required modules: 100%|██████████| 5/5 [02:30<00:00, 25.24s/it]Loading required modules: 100%|██████████| 5/5 [02:30<00:00, 25.09s/it]Loading required modules: 100%|██████████| 5/5 [02:30<00:00, 30.09s/it]
+Loading required modules: 100%|██████████| 5/5 [02:30<00:00, 30.08s/it]
+[12-04 14:33:48] Creating pipeline stages...
+[12-04 14:33:48] Using Torch SDPA backend
+[12-04 14:33:48] Pipeline instantiated
+[12-04 14:33:48] [RunAI Streamer] Overall time to stream 18.6 GiB of all files to cpu: 54.03s, 353.0 MiB/s
+Loading required modules:  80%|████████  | 4/5 [02:34<00:40, 40.92s/it]Loading required modules: 100%|██████████| 5/5 [02:34<00:00, 30.97s/it]
+[12-04 14:33:52] LayerwiseOffloadManager initialized with num prefetched layer: 1, total num layers: 30
+[12-04 14:33:52] Enabled layerwise offload for WanTransformer3DModel on modules: ['blocks']
+[12-04 14:33:52] Worker 0: Initialized device, model, and distributed environment.
+[12-04 14:33:52] Worker 0: Scheduler loop started.
+[12-04 14:33:56] Diffusers version: 0.35.0.dev0
+[93m[12-04 14:33:56] Unsupported resolution: 640x640, output quality may suffer. Supported resolutions: 1280x704, 704x1280[0;0m
+[12-04 14:33:56] Sequence dimension shard is enabled, disabling frame adjustment for better performance
+[12-04 14:33:56] Adjusting number of frames from 25 to 25 based on model
+[12-04 14:33:56] Processing prompt 1/1: <redacted, len=26>
+[12-04 14:33:56] Sampling params:
+                       width: 640
+                      height: 640
+                  num_frames: 25
+                         fps: 24
+                      prompt: <redacted, len=26>
+                  neg_prompt: <redacted, len=137>
+                        seed: 68000
+                 infer_steps: 12
+      num_outputs_per_prompt: 1
+              guidance_scale: 5.0
+     embedded_guidance_scale: 6.0
+                    n_tokens: None
+                  flow_shift: 5.0
+                  image_path: None
+                 save_output: True
+            output_file_path: /root/mingtinghai/code/slo_omni/results/gpu-slots-2nLf6H/V0/warmup-0/A_sailboat_on_a_quiet_lake_20261204-143356_ced64ae2.mp4
+        
+[12-04 14:33:56] Running pipeline stages: ['InputValidationStage', 'TextEncodingStage', 'LatentPreparationStage', 'TimestepPreparationStage', 'DenoisingStage', 'DecodingStage']
+[12-04 14:33:56] [InputValidationStage] started...
+[12-04 14:33:56] [InputValidationStage] finished in 0.0001 seconds
+[12-04 14:33:56] [TextEncodingStage] started...
+/root/mingtinghai/code/sglang/python/sglang/multimodal_gen/runtime/models/dits/wanvideo.py:547: UserWarning: FlashInfer not available, using Triton fallback for RoPE
+  query, key = apply_flashinfer_rope_qk_inplace(
+[12-04 14:34:00] [TextEncodingStage] finished in 3.7720 seconds
+[12-04 14:34:00] [LatentPreparationStage] started...
+[12-04 14:34:00] [LatentPreparationStage] finished in 0.0009 seconds
+[12-04 14:34:00] [TimestepPreparationStage] started...
+[12-04 14:34:00] [TimestepPreparationStage] finished in 0.0006 seconds
+[12-04 14:34:00] [DenoisingStage] started...
+  0%|          | 0/12 [00:00<?, ?it/s]/root/mingtinghai/code/sglang/python/sglang/multimodal_gen/runtime/models/dits/wanvideo.py:547: UserWarning: FlashInfer not available, using Triton fallback for RoPE
+  query, key = apply_flashinfer_rope_qk_inplace(
+/root/mingtinghai/code/sglang/python/sglang/multimodal_gen/runtime/models/dits/wanvideo.py:547: UserWarning: FlashInfer not available, using Triton fallback for RoPE
+  query, key = apply_flashinfer_rope_qk_inplace(
+  8%|▊         | 1/12 [00:04<00:49,  4.46s/it] 17%|█▋        | 2/12 [00:05<00:23,  2.35s/it] 25%|██▌       | 3/12 [00:06<00:17,  1.96s/it] 33%|███▎      | 4/12 [00:08<00:14,  1.78s/it] 42%|████▏     | 5/12 [00:09<00:11,  1.68s/it] 50%|█████     | 6/12 [00:11<00:09,  1.62s/it] 58%|█████▊    | 7/12 [00:12<00:07,  1.58s/it] 67%|██████▋   | 8/12 [00:14<00:06,  1.55s/it] 75%|███████▌  | 9/12 [00:15<00:04,  1.53s/it] 83%|████████▎ | 10/12 [00:17<00:03,  1.52s/it] 92%|█████████▏| 11/12 [00:18<00:01,  1.51s/it]100%|██████████| 12/12 [00:20<00:00,  1.51s/it]100%|██████████| 12/12 [00:20<00:00,  1.69s/it]
+[12-04 14:34:20] [DenoisingStage] average time per step: 1.6909 seconds
+[12-04 14:34:20] [DenoisingStage] finished in 20.2932 seconds
+[12-04 14:34:20] [DecodingStage] started...
+[12-04 14:34:23] [DecodingStage] finished in 3.0748 seconds
+[12-04 14:34:23] Output saved to [1;36m/root/mingtinghai/code/slo_omni/results/gpu-slots-2nLf6H/V0/warmup-0/A_sailboat_on_a_quiet_lake_20261204-143356_ced64ae2.mp4[0;0m
+[12-04 14:34:23] Pixel data generated successfully in [92m27.47[0;0m seconds
+[12-04 14:34:23] Completed batch processing. Generated 1 outputs in [92m27.47[0;0m seconds
+[93m[12-04 14:34:23] Unsupported resolution: 640x640, output quality may suffer. Supported resolutions: 1280x704, 704x1280[0;0m
+[12-04 14:34:23] Sequence dimension shard is enabled, disabling frame adjustment for better performance
+[12-04 14:34:23] Adjusting number of frames from 49 to 49 based on model
+[12-04 14:34:23] Processing prompt 1/1: <redacted, len=26>
+[12-04 14:34:23] Sampling params:
+                       width: 640
+                      height: 640
+                  num_frames: 49
+                         fps: 24
+                      prompt: <redacted, len=26>
+                  neg_prompt: <redacted, len=137>
+                        seed: 68001
+                 infer_steps: 20
+      num_outputs_per_prompt: 1
+              guidance_scale: 5.0
+     embedded_guidance_scale: 6.0
+                    n_tokens: None
+                  flow_shift: 5.0
+                  image_path: None
+                 save_output: True
+            output_file_path: /root/mingtinghai/code/slo_omni/results/gpu-slots-2nLf6H/V0/warmup-1/A_sailboat_on_a_quiet_lake_20261204-143423_2954489d.mp4
+        
+[12-04 14:34:24] Running pipeline stages: ['InputValidationStage', 'TextEncodingStage', 'LatentPreparationStage', 'TimestepPreparationStage', 'DenoisingStage', 'DecodingStage']
+[12-04 14:34:24] [InputValidationStage] started...
+[12-04 14:34:24] [InputValidationStage] finished in 0.0001 seconds
+[12-04 14:34:24] [TextEncodingStage] started...
+[12-04 14:34:27] [TextEncodingStage] finished in 3.6813 seconds
+[12-04 14:34:27] [LatentPreparationStage] started...
+[12-04 14:34:27] [LatentPreparationStage] finished in 0.0002 seconds
+[12-04 14:34:27] [TimestepPreparationStage] started...
+[12-04 14:34:27] [TimestepPreparationStage] finished in 0.0004 seconds
+[12-04 14:34:27] [DenoisingStage] started...
+  0%|          | 0/20 [00:00<?, ?it/s]  5%|▌         | 1/20 [00:00<00:16,  1.17it/s] 10%|█         | 2/20 [00:02<00:22,  1.25s/it] 15%|█▌        | 3/20 [00:03<00:23,  1.36s/it] 20%|██        | 4/20 [00:05<00:22,  1.42s/it] 25%|██▌       | 5/20 [00:06<00:21,  1.45s/it] 30%|███       | 6/20 [00:08<00:20,  1.47s/it] 35%|███▌      | 7/20 [00:09<00:19,  1.48s/it] 40%|████      | 8/20 [00:11<00:17,  1.48s/it] 45%|████▌     | 9/20 [00:12<00:16,  1.49s/it] 50%|█████     | 10/20 [00:14<00:14,  1.49s/it] 55%|█████▌    | 11/20 [00:15<00:13,  1.50s/it] 60%|██████    | 12/20 [00:17<00:11,  1.50s/it] 65%|██████▌   | 13/20 [00:18<00:10,  1.50s/it] 70%|███████   | 14/20 [00:20<00:08,  1.50s/it] 75%|███████▌  | 15/20 [00:21<00:07,  1.50s/it] 80%|████████  | 16/20 [00:23<00:06,  1.50s/it] 85%|████████▌ | 17/20 [00:24<00:04,  1.50s/it] 90%|█████████ | 18/20 [00:26<00:02,  1.50s/it] 95%|█████████▌| 19/20 [00:27<00:01,  1.50s/it]100%|██████████| 20/20 [00:29<00:00,  1.50s/it]100%|██████████| 20/20 [00:29<00:00,  1.47s/it]
+[12-04 14:34:57] [DenoisingStage] average time per step: 1.4691 seconds
+[12-04 14:34:57] [DenoisingStage] finished in 29.3858 seconds
+[12-04 14:34:57] [DecodingStage] started...
+[12-04 14:34:59] [DecodingStage] finished in 2.4486 seconds
+[12-04 14:35:01] Output saved to [1;36m/root/mingtinghai/code/slo_omni/results/gpu-slots-2nLf6H/V0/warmup-1/A_sailboat_on_a_quiet_lake_20261204-143423_2954489d.mp4[0;0m
+[12-04 14:35:01] Pixel data generated successfully in [92m37.24[0;0m seconds
+[12-04 14:35:01] Completed batch processing. Generated 1 outputs in [92m37.24[0;0m seconds
+[93m[12-04 14:35:14] Unsupported resolution: 640x640, output quality may suffer. Supported resolutions: 1280x704, 704x1280[0;0m
+[12-04 14:35:14] Sequence dimension shard is enabled, disabling frame adjustment for better performance
+[12-04 14:35:14] Adjusting number of frames from 25 to 25 based on model
+[12-04 14:35:14] Processing prompt 1/1: <redacted, len=35>
+[12-04 14:35:14] Sampling params:
+                       width: 640
+                      height: 640
+                  num_frames: 25
+                         fps: 24
+                      prompt: <redacted, len=35>
+                  neg_prompt: <redacted, len=137>
+                        seed: 1193240380
+                 infer_steps: 12
+      num_outputs_per_prompt: 1
+              guidance_scale: 5.0
+     embedded_guidance_scale: 6.0
+                    n_tokens: None
+                  flow_shift: 5.0
+                  image_path: None
+                 save_output: True
+            output_file_path: /root/mingtinghai/code/slo_omni/results/gpu-slots-2nLf6H/media/c71f673b70104518a66c6579d313e685/A_red_sailboat_on_a_clear_blue_lake_20261204-143514_87ecb842.mp4
+        
+[12-04 14:35:14] Running pipeline stages: ['InputValidationStage', 'TextEncodingStage', 'LatentPreparationStage', 'TimestepPreparationStage', 'DenoisingStage', 'DecodingStage']
+[12-04 14:35:14] [InputValidationStage] started...
+[12-04 14:35:14] [InputValidationStage] finished in 0.0001 seconds
+[12-04 14:35:14] [TextEncodingStage] started...
+[12-04 14:35:18] [TextEncodingStage] finished in 3.6458 seconds
+[12-04 14:35:18] [LatentPreparationStage] started...
+[12-04 14:35:18] [LatentPreparationStage] finished in 0.0002 seconds
+[12-04 14:35:18] [TimestepPreparationStage] started...
+[12-04 14:35:18] [TimestepPreparationStage] finished in 0.0004 seconds
+[12-04 14:35:18] [DenoisingStage] started...
+  0%|          | 0/12 [00:00<?, ?it/s]  8%|▊         | 1/12 [00:00<00:09,  1.11it/s] 17%|█▋        | 2/12 [00:02<00:12,  1.26s/it] 25%|██▌       | 3/12 [00:03<00:12,  1.37s/it] 33%|███▎      | 4/12 [00:05<00:11,  1.42s/it] 42%|████▏     | 5/12 [00:06<00:10,  1.45s/it] 50%|█████     | 6/12 [00:08<00:08,  1.46s/it] 58%|█████▊    | 7/12 [00:09<00:07,  1.47s/it] 67%|██████▋   | 8/12 [00:11<00:05,  1.48s/it] 75%|███████▌  | 9/12 [00:12<00:04,  1.49s/it] 83%|████████▎ | 10/12 [00:14<00:02,  1.49s/it] 92%|█████████▏| 11/12 [00:15<00:01,  1.49s/it]100%|██████████| 12/12 [00:17<00:00,  1.49s/it]100%|██████████| 12/12 [00:17<00:00,  1.45s/it]
+[12-04 14:35:35] [DenoisingStage] average time per step: 1.4486 seconds
+[12-04 14:35:35] [DenoisingStage] finished in 17.3876 seconds
+[12-04 14:35:35] [DecodingStage] started...
+[12-04 14:35:37] [DecodingStage] finished in 1.5702 seconds
+[12-04 14:35:38] Output saved to [1;36m/root/mingtinghai/code/slo_omni/results/gpu-slots-2nLf6H/media/c71f673b70104518a66c6579d313e685/A_red_sailboat_on_a_clear_blue_lake_20261204-143514_87ecb842.mp4[0;0m
+[12-04 14:35:39] Pixel data generated successfully in [92m24.18[0;0m seconds
+[12-04 14:35:39] Completed batch processing. Generated 1 outputs in [92m24.18[0;0m seconds
+[93m[12-04 14:35:39] Unsupported resolution: 640x640, output quality may suffer. Supported resolutions: 1280x704, 704x1280[0;0m
+[12-04 14:35:39] Sequence dimension shard is enabled, disabling frame adjustment for better performance
+[12-04 14:35:39] Adjusting number of frames from 25 to 25 based on model
+[12-04 14:35:39] Processing prompt 1/1: <redacted, len=35>
+[12-04 14:35:39] Sampling params:
+                       width: 640
+                      height: 640
+                  num_frames: 25
+                         fps: 24
+                      prompt: <redacted, len=35>
+                  neg_prompt: <redacted, len=137>
+                        seed: 167633468
+                 infer_steps: 12
+      num_outputs_per_prompt: 1
+              guidance_scale: 5.0
+     embedded_guidance_scale: 6.0
+                    n_tokens: None
+                  flow_shift: 5.0
+                  image_path: None
+                 save_output: True
+            output_file_path: /root/mingtinghai/code/slo_omni/results/gpu-slots-2nLf6H/media/89fde23befd5457892dd0adba81270cc/A_red_sailboat_on_a_clear_blue_lake_20261204-143539_405f6d05.mp4
+        
+[12-04 14:35:39] Running pipeline stages: ['InputValidationStage', 'TextEncodingStage', 'LatentPreparationStage', 'TimestepPreparationStage', 'DenoisingStage', 'DecodingStage']
+[12-04 14:35:39] [InputValidationStage] started...
+[12-04 14:35:39] [InputValidationStage] finished in 0.0001 seconds
+[12-04 14:35:39] [TextEncodingStage] started...
+[12-04 14:35:42] [TextEncodingStage] finished in 3.7506 seconds
+[12-04 14:35:42] [LatentPreparationStage] started...
+[12-04 14:35:42] [LatentPreparationStage] finished in 0.0002 seconds
+[12-04 14:35:42] [TimestepPreparationStage] started...
+[12-04 14:35:42] [TimestepPreparationStage] finished in 0.0004 seconds
+[12-04 14:35:42] [DenoisingStage] started...
+  0%|          | 0/12 [00:00<?, ?it/s]  8%|▊         | 1/12 [00:00<00:09,  1.17it/s] 17%|█▋        | 2/12 [00:02<00:12,  1.25s/it] 25%|██▌       | 3/12 [00:03<00:12,  1.36s/it] 33%|███▎      | 4/12 [00:05<00:11,  1.41s/it] 42%|████▏     | 5/12 [00:06<00:10,  1.44s/it] 50%|█████     | 6/12 [00:08<00:08,  1.46s/it] 58%|█████▊    | 7/12 [00:09<00:07,  1.47s/it] 67%|██████▋   | 8/12 [00:11<00:05,  1.48s/it] 75%|███████▌  | 9/12 [00:12<00:04,  1.49s/it] 83%|████████▎ | 10/12 [00:14<00:02,  1.49s/it] 92%|█████████▏| 11/12 [00:15<00:01,  1.49s/it]100%|██████████| 12/12 [00:17<00:00,  1.49s/it]100%|██████████| 12/12 [00:17<00:00,  1.44s/it]
+[12-04 14:36:00] [DenoisingStage] average time per step: 1.4444 seconds
+[12-04 14:36:00] [DenoisingStage] finished in 17.3361 seconds
+[12-04 14:36:00] [DecodingStage] started...
+[12-04 14:36:01] [DecodingStage] finished in 1.5726 seconds
+[12-04 14:36:03] Output saved to [1;36m/root/mingtinghai/code/slo_omni/results/gpu-slots-2nLf6H/media/89fde23befd5457892dd0adba81270cc/A_red_sailboat_on_a_clear_blue_lake_20261204-143539_405f6d05.mp4[0;0m
+[12-04 14:36:03] Pixel data generated successfully in [92m24.19[0;0m seconds
+[12-04 14:36:03] Completed batch processing. Generated 1 outputs in [92m24.19[0;0m seconds
+[12-04 14:36:38] Worker 0: Shutdown complete.
+[93m[12-04 14:36:43] Local worker sglang-diffusionWorker-0 did not terminate gracefully, forcing.[0;0m

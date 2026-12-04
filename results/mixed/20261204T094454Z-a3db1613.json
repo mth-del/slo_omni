@@ -1,0 +1,142 @@
+{
+  "run_id": "a3db1613745a4f6bbdd392247e5c312e",
+  "started_utc": "2026-12-04T09:44:54.672067+00:00",
+  "base_url": "http://127.0.0.1:9080",
+  "workers": 7,
+  "passed": true,
+  "summary": {
+    "submitted": 7,
+    "accepted_202": 7,
+    "verified": 7,
+    "cancelled": 7,
+    "redis_verified": true,
+    "verified_by_type": {
+      "T2I": 3,
+      "T2VA": 2,
+      "FL2VA": 1,
+      "Ref2VA": 1
+    },
+    "verified_by_urgency": {
+      "normal": 1,
+      "relaxed": 5,
+      "urgent": 1
+    },
+    "verified_by_service_class": {
+      "standard": 5,
+      "batch": 2
+    },
+    "accepted_submit_latency_ms": {
+      "min": 3.69,
+      "median": 4.05,
+      "max": 5.62
+    }
+  },
+  "tasks": [
+    {
+      "case": "portrait",
+      "task_type": "T2I",
+      "budget_ms": 7200,
+      "verified": true,
+      "http_status": 202,
+      "submit_latency_ms": 4.34,
+      "task_id": "6d20c19e06f1451ba58ba263807ca286",
+      "request_id": "f3b78b14-15fb-46a4-8abc-f88873e3d8b9",
+      "execution_pool": "image",
+      "service_class": "standard",
+      "urgency": "normal",
+      "estimated_runtime_ms": 4000,
+      "cancelled": true
+    },
+    {
+      "case": "poster",
+      "task_type": "T2I",
+      "budget_ms": 45000,
+      "verified": true,
+      "http_status": 202,
+      "submit_latency_ms": 4.89,
+      "task_id": "d2c5a53858d247cba96b278d9f468411",
+      "request_id": "265f735a-46c9-40ff-9760-f2c0aeeec6f1",
+      "execution_pool": "image",
+      "service_class": "batch",
+      "urgency": "relaxed",
+      "estimated_runtime_ms": 8000,
+      "cancelled": true
+    },
+    {
+      "case": "thumbnail",
+      "task_type": "T2I",
+      "budget_ms": 30000,
+      "verified": true,
+      "http_status": 202,
+      "submit_latency_ms": 3.69,
+      "task_id": "33c47a6b45b34d609f03f636b0b2aa50",
+      "request_id": "7801193e-c785-423e-b661-3c7aa501e7ce",
+      "execution_pool": "image",
+      "service_class": "standard",
+      "urgency": "relaxed",
+      "estimated_runtime_ms": 4000,
+      "cancelled": true
+    },
+    {
+      "case": "ocean",
+      "task_type": "T2VA",
+      "budget_ms": 29780,
+      "verified": true,
+      "http_status": 202,
+      "submit_latency_ms": 4.05,
+      "task_id": "67a34030db0f4ee7aad94bd196804d34",
+      "request_id": "352c370e-f1d8-4d52-a6da-28deb52e4522",
+      "execution_pool": "video",
+      "service_class": "standard",
+      "urgency": "urgent",
+      "estimated_runtime_ms": 23824,
+      "cancelled": true
+    },
+    {
+      "case": "sky",
+      "task_type": "T2VA",
+      "budget_ms": 800000,
+      "verified": true,
+      "http_status": 202,
+      "submit_latency_ms": 5.62,
+      "task_id": "402f00972c6640c982cbb6030c193ac9",
+      "request_id": "4c7c9af9-45c3-47b8-9621-0ccdb5d79ec1",
+      "execution_pool": "video",
+      "service_class": "batch",
+      "urgency": "relaxed",
+      "estimated_runtime_ms": 117600,
+      "cancelled": true
+    },
+    {
+      "case": "sunrise",
+      "task_type": "FL2VA",
+      "budget_ms": 475000,
+      "verified": true,
+      "http_status": 202,
+      "submit_latency_ms": 3.96,
+      "task_id": "2c924c7fc6444f18a426cd6cadac2752",
+      "request_id": "ccb6afe8-54df-4369-b266-11f64b677e4d",
+      "execution_pool": "first-last-video",
+      "service_class": "standard",
+      "urgency": "relaxed",
+      "estimated_runtime_ms": 88000,
+      "cancelled": true
+    },
+    {
+      "case": "sailboat",
+      "task_type": "Ref2VA",
+      "budget_ms": 510000,
+      "verified": true,
+      "http_status": 202,
+      "submit_latency_ms": 3.93,
+      "task_id": "ae7862463cd14be6996fde3f3cf00af7",
+      "request_id": "58b67fe5-5c77-459e-995c-6f266bef5297",
+      "execution_pool": "reference-video",
+      "service_class": "standard",
+      "urgency": "relaxed",
+      "estimated_runtime_ms": 105000,
+      "cancelled": true
+    }
+  ],
+  "errors": []
+}

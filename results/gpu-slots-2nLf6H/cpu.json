@@ -1,0 +1,641 @@
+{
+  "backend": "delayed CPU probes",
+  "dispatchers": 2,
+  "summary": {
+    "all": {
+      "submitted": 18,
+      "accepted": 12,
+      "completed": 12,
+      "on_time": 12,
+      "all_rate": 0.6666666666666666,
+      "accepted_rate": 1.0,
+      "rejection_reasons": {
+        "queue_deadline_infeasible": 6
+      },
+      "waits": 12,
+      "queue_p50_ms": 1572.0,
+      "queue_p95_ms": 5188,
+      "max_queue_ms": 5188
+    },
+    "image-gpus": {
+      "submitted": 12,
+      "accepted": 6,
+      "completed": 6,
+      "on_time": 6,
+      "all_rate": 0.5,
+      "accepted_rate": 1.0,
+      "rejection_reasons": {
+        "queue_deadline_infeasible": 6
+      },
+      "waits": 6,
+      "queue_p50_ms": 1077.5,
+      "queue_p95_ms": 2113,
+      "max_queue_ms": 2113,
+      "peak_leases": 2
+    },
+    "video-gpus": {
+      "submitted": 6,
+      "accepted": 6,
+      "completed": 6,
+      "on_time": 6,
+      "all_rate": 1.0,
+      "accepted_rate": 1.0,
+      "rejection_reasons": {},
+      "waits": 6,
+      "queue_p50_ms": 2075.5,
+      "queue_p95_ms": 5188,
+      "max_queue_ms": 5188,
+      "peak_leases": 1
+    }
+  },
+  "tasks": [
+    {
+      "kind": "T2I",
+      "group": "image-gpus",
+      "http": 202,
+      "record": {
+        "started_at_ms": 1796366042263,
+        "execution_profile": "A800x1",
+        "ingress_time_ms": 1796366041181,
+        "execution_pool": "image",
+        "estimated_group_memory_mib": 26733,
+        "predicted_start_ms": 1796366045587,
+        "predicted_queue_ms": 4400,
+        "safety_margin_ms": 400,
+        "task_type": "T2I",
+        "approved_slo_ms": 15000,
+        "estimated_runtime_ms": 4000,
+        "last_started_ms": 1796366042263,
+        "enqueued_at_ms": 1796366041187,
+        "state": "completed",
+        "latest_start_ms": 1796366051781,
+        "finished_at_ms": 1796366043285,
+        "attempt": 1,
+        "estimate_source": "warm A800 benchmark, rounded max, run-20261202-104029",
+        "queue_wait_ms": 1076,
+        "urgency": "relaxed",
+        "resource_group": "image-gpus",
+        "deadline_ms": 1796366056181,
+        "model": "Z-Image-Turbo",
+        "request_id": "d23107f3-2d7d-458f-9728-03b975c4816e",
+        "task_id": "e14e1ba1427f4616a0e9a98ae035fa55",
+        "predicted_finish_ms": 1796366049987,
+        "service_class": "standard",
+        "routing_result": {
+          "executor": "cpu-probe-18311",
+          "outputs": [
+            {
+              "type": "routing_probe",
+              "request_id": "d23107f3-2d7d-458f-9728-03b975c4816e",
+              "task_type": "T2I",
+              "prompt": "A red sailboat on a clear blue lake"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kind": "T2I",
+      "group": "image-gpus",
+      "http": 202,
+      "record": {
+        "started_at_ms": 1796366041207,
+        "execution_profile": "A800x1",
+        "ingress_time_ms": 1796366041179,
+        "execution_pool": "image",
+        "task_id": "5480345a485b48ea956197561d7547e3",
+        "predicted_start_ms": 1796366041183,
+        "predicted_finish_ms": 1796366045583,
+        "deadline_ms": 1796366056179,
+        "task_type": "T2I",
+        "estimated_group_memory_mib": 26733,
+        "estimated_runtime_ms": 4000,
+        "last_started_ms": 1796366041207,
+        "service_class": "standard",
+        "enqueued_at_ms": 1796366041183,
+        "state": "completed",
+        "finished_at_ms": 1796366042251,
+        "attempt": 1,
+        "estimate_source": "warm A800 benchmark, rounded max, run-20261202-104029",
+        "queue_wait_ms": 24,
+        "urgency": "relaxed",
+        "resource_group": "image-gpus",
+        "latest_start_ms": 1796366051779,
+        "model": "Z-Image-Turbo",
+        "request_id": "b7729237-91fa-4b41-9070-fac71c699db1",
+        "approved_slo_ms": 15000,
+        "predicted_queue_ms": 0,
+        "safety_margin_ms": 400,
+        "routing_result": {
+          "executor": "cpu-probe-18311",
+          "outputs": [
+            {
+              "type": "routing_probe",
+              "request_id": "b7729237-91fa-4b41-9070-fac71c699db1",
+              "task_type": "T2I",
+              "prompt": "A red sailboat on a clear blue lake"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kind": "T2I",
+      "group": "image-gpus",
+      "http": 429,
+      "record": {
+        "error": "queue_deadline_infeasible"
+      }
+    },
+    {
+      "kind": "T2I",
+      "group": "image-gpus",
+      "http": 202,
+      "record": {
+        "started_at_ms": 1796366041208,
+        "execution_profile": "A800x1",
+        "ingress_time_ms": 1796366041181,
+        "execution_pool": "image",
+        "task_id": "733ac91d8d234006a74b00b897db6417",
+        "predicted_start_ms": 1796366041183,
+        "predicted_finish_ms": 1796366045583,
+        "deadline_ms": 1796366056181,
+        "task_type": "T2I",
+        "estimated_group_memory_mib": 26733,
+        "estimated_runtime_ms": 4000,
+        "last_started_ms": 1796366041208,
+        "service_class": "standard",
+        "enqueued_at_ms": 1796366041183,
+        "state": "completed",
+        "finished_at_ms": 1796366042250,
+        "attempt": 1,
+        "estimate_source": "warm A800 benchmark, rounded max, run-20261202-104029",
+        "queue_wait_ms": 25,
+        "urgency": "relaxed",
+        "resource_group": "image-gpus",
+        "latest_start_ms": 1796366051781,
+        "model": "Z-Image-Turbo",
+        "request_id": "71f49655-16cb-4dda-a1e0-c23b0757b6d6",
+        "approved_slo_ms": 15000,
+        "predicted_queue_ms": 0,
+        "safety_margin_ms": 400,
+        "routing_result": {
+          "executor": "cpu-probe-18312",
+          "outputs": [
+            {
+              "type": "routing_probe",
+              "request_id": "71f49655-16cb-4dda-a1e0-c23b0757b6d6",
+              "task_type": "T2I",
+              "prompt": "A red sailboat on a clear blue lake"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kind": "T2I",
+      "group": "image-gpus",
+      "http": 202,
+      "record": {
+        "started_at_ms": 1796366042264,
+        "execution_profile": "A800x1",
+        "ingress_time_ms": 1796366041181,
+        "execution_pool": "image",
+        "estimated_group_memory_mib": 26733,
+        "predicted_start_ms": 1796366045585,
+        "predicted_queue_ms": 4400,
+        "safety_margin_ms": 400,
+        "task_type": "T2I",
+        "approved_slo_ms": 15000,
+        "estimated_runtime_ms": 4000,
+        "last_started_ms": 1796366042264,
+        "enqueued_at_ms": 1796366041185,
+        "state": "completed",
+        "latest_start_ms": 1796366051781,
+        "finished_at_ms": 1796366043288,
+        "attempt": 1,
+        "estimate_source": "warm A800 benchmark, rounded max, run-20261202-104029",
+        "queue_wait_ms": 1079,
+        "urgency": "relaxed",
+        "resource_group": "image-gpus",
+        "deadline_ms": 1796366056181,
+        "model": "Z-Image-Turbo",
+        "request_id": "539983e7-ea4c-48e4-b236-7e2c235b22f6",
+        "task_id": "f74622832a49425ea37c08c6482f20d6",
+        "predicted_finish_ms": 1796366049985,
+        "service_class": "standard",
+        "routing_result": {
+          "executor": "cpu-probe-18312",
+          "outputs": [
+            {
+              "type": "routing_probe",
+              "request_id": "539983e7-ea4c-48e4-b236-7e2c235b22f6",
+              "task_type": "T2I",
+              "prompt": "A red sailboat on a clear blue lake"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kind": "T2I",
+      "group": "image-gpus",
+      "http": 202,
+      "record": {
+        "started_at_ms": 1796366043299,
+        "execution_profile": "A800x1",
+        "ingress_time_ms": 1796366041182,
+        "deadline_ms": 1796366056182,
+        "estimated_group_memory_mib": 26733,
+        "approved_slo_ms": 15000,
+        "safety_margin_ms": 400,
+        "service_class": "standard",
+        "predicted_queue_ms": 4400,
+        "task_id": "ecfc86f5c97d4cbd8fa134a4e0b4eb78",
+        "estimated_runtime_ms": 4000,
+        "last_started_ms": 1796366043299,
+        "execution_pool": "image",
+        "enqueued_at_ms": 1796366041186,
+        "resource_group": "image-gpus",
+        "finished_at_ms": 1796366044321,
+        "attempt": 1,
+        "estimate_source": "warm A800 benchmark, rounded max, run-20261202-104029",
+        "queue_wait_ms": 2113,
+        "urgency": "relaxed",
+        "state": "completed",
+        "latest_start_ms": 1796366051782,
+        "model": "Z-Image-Turbo",
+        "request_id": "120599ed-f715-4c79-8ee8-0e454c87b940",
+        "predicted_start_ms": 1796366045586,
+        "predicted_finish_ms": 1796366049986,
+        "task_type": "T2I",
+        "routing_result": {
+          "executor": "cpu-probe-18311",
+          "outputs": [
+            {
+              "type": "routing_probe",
+              "request_id": "120599ed-f715-4c79-8ee8-0e454c87b940",
+              "task_type": "T2I",
+              "prompt": "A red sailboat on a clear blue lake"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kind": "T2I",
+      "group": "image-gpus",
+      "http": 429,
+      "record": {
+        "error": "queue_deadline_infeasible"
+      }
+    },
+    {
+      "kind": "T2I",
+      "group": "image-gpus",
+      "http": 202,
+      "record": {
+        "started_at_ms": 1796366043296,
+        "execution_profile": "A800x1",
+        "ingress_time_ms": 1796366041182,
+        "deadline_ms": 1796366056182,
+        "estimated_group_memory_mib": 26733,
+        "approved_slo_ms": 15000,
+        "safety_margin_ms": 400,
+        "service_class": "standard",
+        "predicted_queue_ms": 8800,
+        "task_id": "1a84438428f94337ae5c511e1d2d2120",
+        "estimated_runtime_ms": 4000,
+        "last_started_ms": 1796366043296,
+        "execution_pool": "image",
+        "enqueued_at_ms": 1796366041187,
+        "resource_group": "image-gpus",
+        "finished_at_ms": 1796366044318,
+        "attempt": 1,
+        "estimate_source": "warm A800 benchmark, rounded max, run-20261202-104029",
+        "queue_wait_ms": 2109,
+        "urgency": "relaxed",
+        "state": "completed",
+        "latest_start_ms": 1796366051782,
+        "model": "Z-Image-Turbo",
+        "request_id": "73024467-4900-45e5-8012-fc8feecca2e5",
+        "predicted_start_ms": 1796366049987,
+        "predicted_finish_ms": 1796366054387,
+        "task_type": "T2I",
+        "routing_result": {
+          "executor": "cpu-probe-18312",
+          "outputs": [
+            {
+              "type": "routing_probe",
+              "request_id": "73024467-4900-45e5-8012-fc8feecca2e5",
+              "task_type": "T2I",
+              "prompt": "A red sailboat on a clear blue lake"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kind": "T2I",
+      "group": "image-gpus",
+      "http": 429,
+      "record": {
+        "error": "queue_deadline_infeasible"
+      }
+    },
+    {
+      "kind": "T2I",
+      "group": "image-gpus",
+      "http": 429,
+      "record": {
+        "error": "queue_deadline_infeasible"
+      }
+    },
+    {
+      "kind": "T2I",
+      "group": "image-gpus",
+      "http": 429,
+      "record": {
+        "error": "queue_deadline_infeasible"
+      }
+    },
+    {
+      "kind": "T2I",
+      "group": "image-gpus",
+      "http": 429,
+      "record": {
+        "error": "queue_deadline_infeasible"
+      }
+    },
+    {
+      "kind": "T2VA",
+      "group": "video-gpus",
+      "http": 202,
+      "record": {
+        "started_at_ms": 1796366045345,
+        "execution_profile": "A800x3",
+        "ingress_time_ms": 1796366041183,
+        "deadline_ms": 1796366641183,
+        "estimated_group_memory_mib": 72000,
+        "predicted_start_ms": 1796366349208,
+        "safety_margin_ms": 6000,
+        "predicted_queue_ms": 306963,
+        "predicted_finish_ms": 1796366415208,
+        "approved_slo_ms": 600000,
+        "estimated_runtime_ms": 60000,
+        "last_started_ms": 1796366045345,
+        "enqueued_at_ms": 1796366042245,
+        "state": "completed",
+        "latest_start_ms": 1796366575183,
+        "finished_at_ms": 1796366046368,
+        "attempt": 1,
+        "estimate_source": "bootstrap estimate",
+        "queue_wait_ms": 3100,
+        "urgency": "relaxed",
+        "resource_group": "video-gpus",
+        "service_class": "standard",
+        "model": "video-model-v1",
+        "request_id": "8f098e61-704b-4403-8654-adff3df666fa",
+        "task_id": "1716d1f40e5f49df91a766bbe0941008",
+        "task_type": "T2VA",
+        "execution_pool": "video",
+        "routing_result": {
+          "executor": "cpu-probe-18311",
+          "outputs": [
+            {
+              "type": "routing_probe",
+              "request_id": "8f098e61-704b-4403-8654-adff3df666fa",
+              "task_type": "T2VA",
+              "prompt": "A red sailboat on a clear blue lake"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kind": "FL2VA",
+      "group": "video-gpus",
+      "http": 202,
+      "record": {
+        "started_at_ms": 1796366044310,
+        "execution_profile": "A800x3",
+        "ingress_time_ms": 1796366041183,
+        "execution_pool": "first-last-video",
+        "task_id": "9c2227fcb7224589b264e0f576b505a4",
+        "approved_slo_ms": 600000,
+        "predicted_finish_ms": 1796366437208,
+        "task_type": "FL2VA",
+        "predicted_queue_ms": 306963,
+        "predicted_start_ms": 1796366349208,
+        "estimated_runtime_ms": 80000,
+        "last_started_ms": 1796366044310,
+        "enqueued_at_ms": 1796366042245,
+        "resource_group": "video-gpus",
+        "latest_start_ms": 1796366553183,
+        "finished_at_ms": 1796366045334,
+        "attempt": 1,
+        "estimate_source": "bootstrap estimate",
+        "queue_wait_ms": 2065,
+        "urgency": "relaxed",
+        "state": "completed",
+        "deadline_ms": 1796366641183,
+        "model": "fl2va-v1",
+        "request_id": "40716cb3-9304-4a65-8614-f27583a68806",
+        "estimated_group_memory_mib": 76000,
+        "safety_margin_ms": 8000,
+        "service_class": "standard",
+        "routing_result": {
+          "executor": "cpu-probe-18312",
+          "outputs": [
+            {
+              "type": "routing_probe",
+              "request_id": "40716cb3-9304-4a65-8614-f27583a68806",
+              "task_type": "FL2VA",
+              "prompt": "A red sailboat on a clear blue lake"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kind": "Ref2VA",
+      "group": "video-gpus",
+      "http": 202,
+      "record": {
+        "started_at_ms": 1796366042252,
+        "execution_profile": "A800x3",
+        "ingress_time_ms": 1796366041182,
+        "execution_pool": "reference-video",
+        "task_id": "eec3e0d28cc04175807c9b5a58ed70df",
+        "predicted_start_ms": 1796366151208,
+        "predicted_finish_ms": 1796366261208,
+        "deadline_ms": 1796366641182,
+        "task_type": "Ref2VA",
+        "estimated_group_memory_mib": 80000,
+        "estimated_runtime_ms": 100000,
+        "last_started_ms": 1796366042252,
+        "service_class": "standard",
+        "enqueued_at_ms": 1796366042243,
+        "state": "completed",
+        "finished_at_ms": 1796366043274,
+        "attempt": 1,
+        "estimate_source": "bootstrap estimate",
+        "queue_wait_ms": 9,
+        "urgency": "relaxed",
+        "resource_group": "video-gpus",
+        "latest_start_ms": 1796366531182,
+        "model": "ref2va-v1",
+        "request_id": "76c7d056-7a0d-4d34-b448-df09cd36ab76",
+        "approved_slo_ms": 600000,
+        "predicted_queue_ms": 108965,
+        "safety_margin_ms": 10000,
+        "routing_result": {
+          "executor": "cpu-probe-18312",
+          "outputs": [
+            {
+              "type": "routing_probe",
+              "request_id": "76c7d056-7a0d-4d34-b448-df09cd36ab76",
+              "task_type": "Ref2VA",
+              "prompt": "A red sailboat on a clear blue lake"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kind": "T2VA",
+      "group": "video-gpus",
+      "http": 202,
+      "record": {
+        "started_at_ms": 1796366046378,
+        "execution_profile": "A800x3",
+        "ingress_time_ms": 1796366041184,
+        "service_class": "standard",
+        "task_id": "c3fb16ebb3974aca8eea46b4095ebc72",
+        "approved_slo_ms": 600000,
+        "task_type": "T2VA",
+        "predicted_finish_ms": 1796366305190,
+        "safety_margin_ms": 6000,
+        "predicted_start_ms": 1796366239190,
+        "estimated_runtime_ms": 60000,
+        "last_started_ms": 1796366046378,
+        "enqueued_at_ms": 1796366041190,
+        "resource_group": "video-gpus",
+        "latest_start_ms": 1796366575184,
+        "finished_at_ms": 1796366047401,
+        "attempt": 1,
+        "estimate_source": "bootstrap estimate",
+        "queue_wait_ms": 5188,
+        "urgency": "relaxed",
+        "state": "completed",
+        "execution_pool": "video",
+        "model": "video-model-v1",
+        "request_id": "550cbd70-23f2-437d-8b48-2ced5ae85265",
+        "estimated_group_memory_mib": 72000,
+        "predicted_queue_ms": 198000,
+        "deadline_ms": 1796366641184,
+        "routing_result": {
+          "executor": "cpu-probe-18312",
+          "outputs": [
+            {
+              "type": "routing_probe",
+              "request_id": "550cbd70-23f2-437d-8b48-2ced5ae85265",
+              "task_type": "T2VA",
+              "prompt": "A red sailboat on a clear blue lake"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kind": "FL2VA",
+      "group": "video-gpus",
+      "http": 202,
+      "record": {
+        "started_at_ms": 1796366043275,
+        "execution_profile": "A800x3",
+        "ingress_time_ms": 1796366041182,
+        "service_class": "standard",
+        "estimated_group_memory_mib": 76000,
+        "predicted_start_ms": 1796366151189,
+        "predicted_queue_ms": 110000,
+        "safety_margin_ms": 8000,
+        "task_type": "FL2VA",
+        "approved_slo_ms": 600000,
+        "estimated_runtime_ms": 80000,
+        "last_started_ms": 1796366043275,
+        "enqueued_at_ms": 1796366041189,
+        "state": "completed",
+        "latest_start_ms": 1796366553182,
+        "finished_at_ms": 1796366044299,
+        "attempt": 1,
+        "estimate_source": "bootstrap estimate",
+        "queue_wait_ms": 2086,
+        "urgency": "relaxed",
+        "resource_group": "video-gpus",
+        "execution_pool": "first-last-video",
+        "model": "fl2va-v1",
+        "request_id": "a36c1ba1-0a1e-469c-8db8-847ee3e9158d",
+        "task_id": "247431a1c48840ebbde9cb055320228f",
+        "predicted_finish_ms": 1796366239189,
+        "deadline_ms": 1796366641182,
+        "routing_result": {
+          "executor": "cpu-probe-18311",
+          "outputs": [
+            {
+              "type": "routing_probe",
+              "request_id": "a36c1ba1-0a1e-469c-8db8-847ee3e9158d",
+              "task_type": "FL2VA",
+              "prompt": "A red sailboat on a clear blue lake"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kind": "Ref2VA",
+      "group": "video-gpus",
+      "http": 202,
+      "record": {
+        "started_at_ms": 1796366041208,
+        "execution_profile": "A800x3",
+        "ingress_time_ms": 1796366041179,
+        "execution_pool": "reference-video",
+        "task_id": "0d3adc96ed26422abd90672d7dd9dd12",
+        "predicted_start_ms": 1796366041184,
+        "predicted_finish_ms": 1796366151184,
+        "deadline_ms": 1796366641179,
+        "task_type": "Ref2VA",
+        "estimated_group_memory_mib": 80000,
+        "estimated_runtime_ms": 100000,
+        "last_started_ms": 1796366041208,
+        "service_class": "standard",
+        "enqueued_at_ms": 1796366041184,
+        "state": "completed",
+        "finished_at_ms": 1796366042251,
+        "attempt": 1,
+        "estimate_source": "bootstrap estimate",
+        "queue_wait_ms": 24,
+        "urgency": "relaxed",
+        "resource_group": "video-gpus",
+        "latest_start_ms": 1796366531179,
+        "model": "ref2va-v1",
+        "request_id": "1be66c3c-ce9e-45b0-a1b2-407406b72c6c",
+        "approved_slo_ms": 600000,
+        "predicted_queue_ms": 0,
+        "safety_margin_ms": 10000,
+        "routing_result": {
+          "executor": "cpu-probe-18311",
+          "outputs": [
+            {
+              "type": "routing_probe",
+              "request_id": "1be66c3c-ce9e-45b0-a1b2-407406b72c6c",
+              "task_type": "Ref2VA",
+              "prompt": "A red sailboat on a clear blue lake"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

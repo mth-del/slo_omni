@@ -1,0 +1,47 @@
+name: slo-omni
+services:
+  apisix:
+    image: ${APISIX_IMAGE:-apache/apisix:3.14.1-debian}
+    restart: unless-stopped
+    ports:
+      - "${GATEWAY_BIND:-127.0.0.1}:${GATEWAY_PORT:-9080}:9080"
+    volumes:
+      - ./gateway/config.yaml:/usr/local/apisix/conf/config.yaml:ro
+      - ./gateway/apisix.yaml:/usr/local/apisix/conf/apisix.yaml:ro
+    depends_on:
+      scheduler:
+        condition: service_healthy
+    cpus: 2
+    mem_limit: 1g
+  scheduler:
+    build:
+      context: ./scheduler
+      args:
+        PYTHON_IMAGE: ${PYTHON_IMAGE:-python:3.12-slim}
+    restart: unless-stopped
+    environment:
+      SERVICE_CLASS_CAP: ${SERVICE_CLASS_CAP:-standard}
+      POOL_LIMIT: ${POOL_LIMIT:-128}
+    depends_on:
+      redis:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8080/healthz', timeout=2)"]
+      interval: 5s
+      timeout: 3s
+      retries: 5
+    cpus: 0.5
+    mem_limit: 128m
+  redis:
+    image: ${REDIS_IMAGE:-redis:7.4-alpine}
+    restart: unless-stopped
+    command: ["redis-server", "--appendonly", "yes", "--appendfsync", "always", "--maxmemory-policy", "noeviction"]
+    volumes:
+      - queue-data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 3s
+      timeout: 2s
+      retries: 10
+volumes:
+  queue-data:

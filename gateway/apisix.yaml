@@ -1,0 +1,41 @@
+routes:
+  - id: gateway-health
+    uri: /healthz
+    methods: [GET]
+    plugins:
+      mocking:
+        response_status: 200
+        content_type: application/json
+        response_example: '{"status":"ok","component":"apisix"}'
+  - id: task-submit
+    uri: /v1/tasks
+    methods: [POST]
+    upstream_id: scheduler
+    plugins:
+      serverless-pre-function:
+        phase: rewrite
+        functions:
+          - 'return function() ngx.req.set_header("X-SLO-Ingress-Ms", string.format("%.0f", ngx.req.start_time() * 1000)) end'
+      request-id:
+        header_name: X-Request-Id
+        include_in_response: true
+  - id: task-status-cancel
+    uri: /v1/tasks/*
+    methods: [GET, DELETE]
+    upstream_id: scheduler
+    plugins:
+      request-id:
+        header_name: X-Request-Id
+        include_in_response: true
+upstreams:
+  - id: scheduler
+    type: roundrobin
+    scheme: http
+    nodes:
+      "scheduler:8080": 1
+    retries: 0
+    timeout:
+      connect: 3
+      send: 10
+      read: 30
+#END

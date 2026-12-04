@@ -1,0 +1,177 @@
+{
+  "batch_input_sha256": "392bc8912b4bc1a0f6c75e99ff45ecf7299497f422d239095fd5ea64d9a9fa85",
+  "workload": "A800 Z-Image / Wan TI2V video-only",
+  "dispatchers": 2,
+  "calibration": {
+    "model": "Wan2.2-TI2V-5B-Diffusers",
+    "gpu_per_replica": 3,
+    "width": 640,
+    "height": 640,
+    "num_frames": 25,
+    "steps": 12,
+    "fps": 24,
+    "references": 0,
+    "batch_size": 1,
+    "warm": true,
+    "count": 20,
+    "rank": 19,
+    "min_ms": 23361.066284996923,
+    "median_ms": 23573.365923497477,
+    "p95_ms": 23823.114166007144,
+    "calibrated_ms": 23824,
+    "max_ms": 23853.31206599949
+  },
+  "groups": {
+    "all": {
+      "before": {
+        "submitted": 17,
+        "accepted": 8,
+        "completed": 6,
+        "on_time": 6,
+        "all_rate": 0.35294117647058826,
+        "accepted_rate": 0.75,
+        "rejection_reasons": {
+          "queue_deadline_infeasible": 9
+        },
+        "waits": 6,
+        "queue_p50_ms": 4452.0,
+        "queue_p95_ms": 28624,
+        "max_queue_ms": 28624,
+        "terminal_states": {
+          "completed": 6,
+          "expired": 2
+        },
+        "queue_exit_p50_ms": 8841.5,
+        "queue_exit_p95_ms": 28624,
+        "admission_rate": 0.47058823529411764
+      },
+      "after": {
+        "submitted": 17,
+        "accepted": 11,
+        "completed": 11,
+        "on_time": 11,
+        "all_rate": 0.6470588235294118,
+        "accepted_rate": 1.0,
+        "rejection_reasons": {
+          "queue_deadline_infeasible": 6
+        },
+        "waits": 11,
+        "queue_p50_ms": 7659,
+        "queue_p95_ms": 93467,
+        "max_queue_ms": 93467,
+        "terminal_states": {
+          "completed": 11
+        },
+        "queue_exit_p50_ms": 7659,
+        "queue_exit_p95_ms": 93467,
+        "admission_rate": 0.6470588235294118
+      },
+      "acceptance_delta_pp": 17.647058823529417,
+      "submitted_on_time_delta_pp": 29.411764705882355,
+      "admitted_on_time_delta_pp": 25.0,
+      "queue_p50_delta_ms": 3207.0,
+      "queue_p95_delta_ms": 64843
+    },
+    "video-gpus": {
+      "before": {
+        "submitted": 5,
+        "accepted": 2,
+        "completed": 2,
+        "on_time": 2,
+        "all_rate": 0.4,
+        "accepted_rate": 1.0,
+        "rejection_reasons": {
+          "queue_deadline_infeasible": 3
+        },
+        "waits": 2,
+        "queue_p50_ms": 14351.0,
+        "queue_p95_ms": 28624,
+        "max_queue_ms": 28624,
+        "peak_leases": 1,
+        "terminal_states": {
+          "completed": 2
+        },
+        "queue_exit_p50_ms": 14351.0,
+        "queue_exit_p95_ms": 28624,
+        "admission_rate": 0.4
+      },
+      "after": {
+        "submitted": 5,
+        "accepted": 5,
+        "completed": 5,
+        "on_time": 5,
+        "all_rate": 1.0,
+        "accepted_rate": 1.0,
+        "rejection_reasons": {},
+        "waits": 5,
+        "queue_p50_ms": 46363,
+        "queue_p95_ms": 93467,
+        "max_queue_ms": 93467,
+        "peak_leases": 1,
+        "terminal_states": {
+          "completed": 5
+        },
+        "queue_exit_p50_ms": 46363,
+        "queue_exit_p95_ms": 93467,
+        "admission_rate": 1.0
+      },
+      "acceptance_delta_pp": 60.0,
+      "submitted_on_time_delta_pp": 60.0,
+      "admitted_on_time_delta_pp": 0.0,
+      "queue_p50_delta_ms": 32012.0,
+      "queue_p95_delta_ms": 64843
+    },
+    "image-gpus": {
+      "before": {
+        "submitted": 12,
+        "accepted": 6,
+        "completed": 4,
+        "on_time": 4,
+        "all_rate": 0.3333333333333333,
+        "accepted_rate": 0.6666666666666666,
+        "rejection_reasons": {
+          "queue_deadline_infeasible": 6
+        },
+        "waits": 4,
+        "queue_p50_ms": 4448.0,
+        "queue_p95_ms": 8857,
+        "max_queue_ms": 8857,
+        "peak_leases": 2,
+        "terminal_states": {
+          "completed": 4,
+          "expired": 2
+        },
+        "queue_exit_p50_ms": 8841.5,
+        "queue_exit_p95_ms": 10688,
+        "admission_rate": 0.5
+      },
+      "after": {
+        "submitted": 12,
+        "accepted": 6,
+        "completed": 6,
+        "on_time": 6,
+        "all_rate": 0.5,
+        "accepted_rate": 1.0,
+        "rejection_reasons": {
+          "queue_deadline_infeasible": 6
+        },
+        "waits": 6,
+        "queue_p50_ms": 3844.5,
+        "queue_p95_ms": 7665,
+        "max_queue_ms": 7665,
+        "peak_leases": 2,
+        "terminal_states": {
+          "completed": 6
+        },
+        "queue_exit_p50_ms": 3844.5,
+        "queue_exit_p95_ms": 7665,
+        "admission_rate": 0.5
+      },
+      "acceptance_delta_pp": 0.0,
+      "submitted_on_time_delta_pp": 16.666666666666668,
+      "admitted_on_time_delta_pp": 33.333333333333336,
+      "queue_p50_delta_ms": -603.5,
+      "queue_p95_delta_ms": -1192
+    }
+  }
+}

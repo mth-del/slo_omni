@@ -1,0 +1,13 @@
+apisix:
+  node_listen: 9080
+  enable_ipv6: false
+deployment:
+  role: data_plane
+  role_data_plane:
+    config_provider: yaml
+nginx_config:
+  worker_processes: 2
+  error_log: /dev/stderr
+  http:
+    access_log: /dev/stdout
+    client_max_body_size: 1m

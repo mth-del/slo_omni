@@ -1,0 +1,20 @@
+ Container slo-omni-scheduler-1  Recreate
+ Container slo-omni-scheduler-1  Recreated
+ Container slo-omni-scheduler-1  Starting
+ Container slo-omni-scheduler-1  Started
+ Container slo-omni-scheduler-1  Waiting
+ Container slo-omni-scheduler-1  Healthy
+PASS gateway: four types, budgets/bands, concurrent idempotency, conflict, query/cancel, validation, internal route isolation
+case       type    budget_ms runtime_ms pool              class     urgency  task_id
+portrait   T2I          7200       4000 image             standard  normal   6d20c19e06f1451ba58ba263807ca286
+poster     T2I         45000       8000 image             batch     relaxed  d2c5a53858d247cba96b278d9f468411
+thumbnail  T2I         30000       4000 image             standard  relaxed  33c47a6b45b34d609f03f636b0b2aa50
+ocean      T2VA        29780      23824 video             standard  urgent   67a34030db0f4ee7aad94bd196804d34
+sky        T2VA       800000     117600 video             batch     relaxed  402f00972c6640c982cbb6030c193ac9
+sunrise    FL2VA      475000      88000 first-last-video  standard  relaxed  2c924c7fc6444f18a426cd6cadac2752
+sailboat   Ref2VA     510000     105000 reference-video   standard  relaxed  ae7862463cd14be6996fde3f3cf00af7
+Redis membership and score verified for 7 tasks
+{"submitted": 7, "accepted_202": 7, "verified": 7, "cancelled": 7, "redis_verified": true, "verified_by_type": {"T2I": 3, "T2VA": 2, "FL2VA": 1, "Ref2VA": 1}, "verified_by_urgency": {"normal": 1, "relaxed": 5, "urgent": 1}, "verified_by_service_class": {"standard": 5, "batch": 2}, "accepted_submit_latency_ms": {"min": 3.69, "median": 4.05, "max": 5.62}}
+Report: /root/mingtinghai/code/slo_omni/results/mixed/20261204T094454Z-a3db1613.json
+PASS 7 tasks
+Verified deployed warm T2VA estimate: 23824

@@ -1,0 +1,487 @@
+{
+  "backend": "A800 Z-Image / Wan TI2V video-only",
+  "dispatchers": 2,
+  "summary": {
+    "all": {
+      "submitted": 17,
+      "accepted": 8,
+      "completed": 8,
+      "on_time": 8,
+      "all_rate": 0.47058823529411764,
+      "accepted_rate": 1.0,
+      "rejection_reasons": {
+        "queue_deadline_infeasible": 9
+      },
+      "waits": 8,
+      "queue_p50_ms": 3880.5,
+      "queue_p95_ms": 24327,
+      "max_queue_ms": 24327
+    },
+    "image-gpus": {
+      "submitted": 12,
+      "accepted": 6,
+      "completed": 6,
+      "on_time": 6,
+      "all_rate": 0.5,
+      "accepted_rate": 1.0,
+      "rejection_reasons": {
+        "queue_deadline_infeasible": 6
+      },
+      "waits": 6,
+      "queue_p50_ms": 3880.5,
+      "queue_p95_ms": 7734,
+      "max_queue_ms": 7734,
+      "peak_leases": 2
+    },
+    "video-gpus": {
+      "submitted": 5,
+      "accepted": 2,
+      "completed": 2,
+      "on_time": 2,
+      "all_rate": 0.4,
+      "accepted_rate": 1.0,
+      "rejection_reasons": {
+        "queue_deadline_infeasible": 3
+      },
+      "waits": 2,
+      "queue_p50_ms": 12196.5,
+      "queue_p95_ms": 24327,
+      "max_queue_ms": 24327,
+      "peak_leases": 1
+    }
+  },
+  "tasks": [
+    {
+      "kind": "T2I",
+      "group": "image-gpus",
+      "http": 202,
+      "record": {
+        "started_at_ms": 1796366118603,
+        "execution_profile": "A800x1",
+        "ingress_time_ms": 1796366114712,
+        "service_class": "standard",
+        "estimated_group_memory_mib": 26733,
+        "approved_slo_ms": 15000,
+        "safety_margin_ms": 400,
+        "execution_pool": "image",
+        "predicted_queue_ms": 4400,
+        "task_id": "b8dc4d2849f94682bb34c6285184f0ec",
+        "estimated_runtime_ms": 4000,
+        "last_started_ms": 1796366118603,
+        "deadline_ms": 1796366129712,
+        "enqueued_at_ms": 1796366114718,
+        "resource_group": "image-gpus",
+        "finished_at_ms": 1796366122440,
+        "attempt": 1,
+        "estimate_source": "warm A800 benchmark, rounded max, run-20261202-104029",
+        "queue_wait_ms": 3885,
+        "urgency": "relaxed",
+        "state": "completed",
+        "latest_start_ms": 1796366125312,
+        "model": "Z-Image-Turbo",
+        "request_id": "4f220179-5f29-4d78-a24f-f541692e57c6",
+        "predicted_start_ms": 1796366119118,
+        "predicted_finish_ms": 1796366123518,
+        "task_type": "T2I",
+        "routing_result": {
+          "executor": "I1",
+          "outputs": [
+            {
+              "path": "/root/mingtinghai/code/slo_omni/results/gpu-slots-2nLf6H/media/b8dc4d2849f94682bb34c6285184f0ec/A_red_sailboat_on_a_clear_blue_lake_20261204-143518_a2c18902.png",
+              "bytes": 1228107,
+              "start": 154282.438741677,
+              "end": 154286.224485745
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kind": "T2I",
+      "group": "image-gpus",
+      "http": 202,
+      "record": {
+        "started_at_ms": 1796366114753,
+        "execution_profile": "A800x1",
+        "ingress_time_ms": 1796366114710,
+        "execution_pool": "image",
+        "task_id": "f847715867114fa589b6137e9267585a",
+        "predicted_start_ms": 1796366114714,
+        "predicted_finish_ms": 1796366119114,
+        "deadline_ms": 1796366129710,
+        "task_type": "T2I",
+        "estimated_group_memory_mib": 26733,
+        "estimated_runtime_ms": 4000,
+        "last_started_ms": 1796366114753,
+        "service_class": "standard",
+        "enqueued_at_ms": 1796366114714,
+        "state": "completed",
+        "finished_at_ms": 1796366118580,
+        "attempt": 1,
+        "estimate_source": "warm A800 benchmark, rounded max, run-20261202-104029",
+        "queue_wait_ms": 39,
+        "urgency": "relaxed",
+        "resource_group": "image-gpus",
+        "latest_start_ms": 1796366125310,
+        "model": "Z-Image-Turbo",
+        "request_id": "8070f60d-21f6-4f85-9edf-aa997f71804f",
+        "approved_slo_ms": 15000,
+        "predicted_queue_ms": 0,
+        "safety_margin_ms": 400,
+        "routing_result": {
+          "executor": "I0",
+          "outputs": [
+            {
+              "path": "/root/mingtinghai/code/slo_omni/results/gpu-slots-2nLf6H/media/f847715867114fa589b6137e9267585a/A_red_sailboat_on_a_clear_blue_lake_20261204-143514_7f5fd8ec.png",
+              "bytes": 1295519,
+              "start": 154278.606531379,
+              "end": 154282.337870795
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kind": "T2I",
+      "group": "image-gpus",
+      "http": 202,
+      "record": {
+        "started_at_ms": 1796366122428,
+        "execution_profile": "A800x1",
+        "ingress_time_ms": 1796366114712,
+        "execution_pool": "image",
+        "estimated_group_memory_mib": 26733,
+        "predicted_start_ms": 1796366123519,
+        "safety_margin_ms": 400,
+        "predicted_queue_ms": 8800,
+        "predicted_finish_ms": 1796366127919,
+        "approved_slo_ms": 15000,
+        "estimated_runtime_ms": 4000,
+        "last_started_ms": 1796366122428,
+        "enqueued_at_ms": 1796366114719,
+        "state": "completed",
+        "latest_start_ms": 1796366125312,
+        "finished_at_ms": 1796366126345,
+        "attempt": 1,
+        "estimate_source": "warm A800 benchmark, rounded max, run-20261202-104029",
+        "queue_wait_ms": 7709,
+        "urgency": "normal",
+        "resource_group": "image-gpus",
+        "deadline_ms": 1796366129712,
+        "model": "Z-Image-Turbo",
+        "request_id": "fe7b552b-fd4e-4fbb-8708-0fce7462ef5b",
+        "task_id": "d0931c9332ff4a24b6c99909761e6df5",
+        "task_type": "T2I",
+        "service_class": "standard",
+        "routing_result": {
+          "executor": "I0",
+          "outputs": [
+            {
+              "path": "/root/mingtinghai/code/slo_omni/results/gpu-slots-2nLf6H/media/d0931c9332ff4a24b6c99909761e6df5/A_red_sailboat_on_a_clear_blue_lake_20261204-143522_a7a32764.png",
+              "bytes": 1261608,
+              "start": 154286.261381106,
+              "end": 154290.099652858
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kind": "T2I",
+      "group": "image-gpus",
+      "http": 202,
+      "record": {
+        "started_at_ms": 1796366118591,
+        "execution_profile": "A800x1",
+        "ingress_time_ms": 1796366114712,
+        "service_class": "standard",
+        "estimated_group_memory_mib": 26733,
+        "approved_slo_ms": 15000,
+        "safety_margin_ms": 400,
+        "execution_pool": "image",
+        "predicted_queue_ms": 0,
+        "task_id": "6843018eb195494aa0fa370aa4c2f361",
+        "estimated_runtime_ms": 4000,
+        "last_started_ms": 1796366118591,
+        "deadline_ms": 1796366129712,
+        "enqueued_at_ms": 1796366114715,
+        "resource_group": "image-gpus",
+        "finished_at_ms": 1796366122428,
+        "attempt": 1,
+        "estimate_source": "warm A800 benchmark, rounded max, run-20261202-104029",
+        "queue_wait_ms": 3876,
+        "urgency": "relaxed",
+        "state": "completed",
+        "latest_start_ms": 1796366125312,
+        "model": "Z-Image-Turbo",
+        "request_id": "3e4103a8-9d20-4b9e-b2db-b5664888c7ad",
+        "predicted_start_ms": 1796366114715,
+        "predicted_finish_ms": 1796366119115,
+        "task_type": "T2I",
+        "routing_result": {
+          "executor": "I0",
+          "outputs": [
+            {
+              "path": "/root/mingtinghai/code/slo_omni/results/gpu-slots-2nLf6H/media/6843018eb195494aa0fa370aa4c2f361/A_red_sailboat_on_a_clear_blue_lake_20261204-143518_145be015.png",
+              "bytes": 1151979,
+              "start": 154282.418900897,
+              "end": 154286.22074721
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kind": "T2I",
+      "group": "image-gpus",
+      "http": 202,
+      "record": {
+        "started_at_ms": 1796366114783,
+        "execution_profile": "A800x1",
+        "ingress_time_ms": 1796366114712,
+        "execution_pool": "image",
+        "task_id": "55b4f8089db14184b7737f53666d8d07",
+        "predicted_start_ms": 1796366114717,
+        "predicted_finish_ms": 1796366119117,
+        "deadline_ms": 1796366129712,
+        "task_type": "T2I",
+        "estimated_group_memory_mib": 26733,
+        "estimated_runtime_ms": 4000,
+        "last_started_ms": 1796366114783,
+        "service_class": "standard",
+        "enqueued_at_ms": 1796366114717,
+        "state": "completed",
+        "finished_at_ms": 1796366118593,
+        "attempt": 1,
+        "estimate_source": "warm A800 benchmark, rounded max, run-20261202-104029",
+        "queue_wait_ms": 66,
+        "urgency": "relaxed",
+        "resource_group": "image-gpus",
+        "latest_start_ms": 1796366125312,
+        "model": "Z-Image-Turbo",
+        "request_id": "e67bc82a-6139-47e7-a965-88518216b809",
+        "approved_slo_ms": 15000,
+        "predicted_queue_ms": 0,
+        "safety_margin_ms": 400,
+        "routing_result": {
+          "executor": "I1",
+          "outputs": [
+            {
+              "path": "/root/mingtinghai/code/slo_omni/results/gpu-slots-2nLf6H/media/55b4f8089db14184b7737f53666d8d07/A_red_sailboat_on_a_clear_blue_lake_20261204-143514_844e15ad.png",
+              "bytes": 1215849,
+              "start": 154278.618400146,
+              "end": 154282.357789301
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kind": "T2I",
+      "group": "image-gpus",
+      "http": 429,
+      "record": {
+        "error": "queue_deadline_infeasible"
+      }
+    },
+    {
+      "kind": "T2I",
+      "group": "image-gpus",
+      "http": 202,
+      "record": {
+        "started_at_ms": 1796366122450,
+        "execution_profile": "A800x1",
+        "ingress_time_ms": 1796366114713,
+        "service_class": "standard",
+        "estimated_group_memory_mib": 26733,
+        "approved_slo_ms": 15000,
+        "predicted_queue_ms": 4400,
+        "execution_pool": "image",
+        "safety_margin_ms": 400,
+        "task_id": "f85bb595194241399b7de91500a5518b",
+        "estimated_runtime_ms": 4000,
+        "last_started_ms": 1796366122450,
+        "deadline_ms": 1796366129713,
+        "enqueued_at_ms": 1796366114716,
+        "resource_group": "image-gpus",
+        "finished_at_ms": 1796366126328,
+        "attempt": 1,
+        "estimate_source": "warm A800 benchmark, rounded max, run-20261202-104029",
+        "queue_wait_ms": 7734,
+        "urgency": "normal",
+        "state": "completed",
+        "latest_start_ms": 1796366125313,
+        "model": "Z-Image-Turbo",
+        "request_id": "fe9bc4c6-4c1c-4ab8-8fba-1bb762c2c806",
+        "predicted_start_ms": 1796366119116,
+        "task_type": "T2I",
+        "predicted_finish_ms": 1796366123516,
+        "routing_result": {
+          "executor": "I1",
+          "outputs": [
+            {
+              "path": "/root/mingtinghai/code/slo_omni/results/gpu-slots-2nLf6H/media/f85bb595194241399b7de91500a5518b/A_red_sailboat_on_a_clear_blue_lake_20261204-143522_87c6946a.png",
+              "bytes": 1207352,
+              "start": 154286.285262899,
+              "end": 154290.112111893
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kind": "T2I",
+      "group": "image-gpus",
+      "http": 429,
+      "record": {
+        "error": "queue_deadline_infeasible"
+      }
+    },
+    {
+      "kind": "T2I",
+      "group": "image-gpus",
+      "http": 429,
+      "record": {
+        "error": "queue_deadline_infeasible"
+      }
+    },
+    {
+      "kind": "T2I",
+      "group": "image-gpus",
+      "http": 429,
+      "record": {
+        "error": "queue_deadline_infeasible"
+      }
+    },
+    {
+      "kind": "T2I",
+      "group": "image-gpus",
+      "http": 429,
+      "record": {
+        "error": "queue_deadline_infeasible"
+      }
+    },
+    {
+      "kind": "T2I",
+      "group": "image-gpus",
+      "http": 429,
+      "record": {
+        "error": "queue_deadline_infeasible"
+      }
+    },
+    {
+      "kind": "T2VA",
+      "group": "video-gpus",
+      "http": 429,
+      "record": {
+        "error": "queue_deadline_infeasible"
+      }
+    },
+    {
+      "kind": "T2VA",
+      "group": "video-gpus",
+      "http": 429,
+      "record": {
+        "error": "queue_deadline_infeasible"
+      }
+    },
+    {
+      "kind": "T2VA",
+      "group": "video-gpus",
+      "http": 429,
+      "record": {
+        "error": "queue_deadline_infeasible"
+      }
+    },
+    {
+      "kind": "T2VA",
+      "group": "video-gpus",
+      "http": 202,
+      "record": {
+        "started_at_ms": 1796366139046,
+        "execution_profile": "A800x3",
+        "ingress_time_ms": 1796366114713,
+        "deadline_ms": 1796366259713,
+        "task_id": "89fde23befd5457892dd0adba81270cc",
+        "approved_slo_ms": 145000,
+        "task_type": "T2VA",
+        "predicted_finish_ms": 1796366246719,
+        "request_id": "d263a88e-52d9-4b7a-8ef0-91878762d2f7",
+        "predicted_start_ms": 1796366180719,
+        "estimated_runtime_ms": 60000,
+        "model": "video-model-v1",
+        "resource_group": "video-gpus",
+        "queue_wait_ms": 24327,
+        "finished_at_ms": 1796366163279,
+        "attempt": 1,
+        "estimate_source": "bootstrap estimate",
+        "enqueued_at_ms": 1796366114719,
+        "urgency": "normal",
+        "state": "completed",
+        "latest_start_ms": 1796366193713,
+        "execution_pool": "video",
+        "last_started_ms": 1796366139046,
+        "service_class": "standard",
+        "estimated_group_memory_mib": 72000,
+        "predicted_queue_ms": 66000,
+        "safety_margin_ms": 6000,
+        "routing_result": {
+          "executor": "V0",
+          "outputs": [
+            {
+              "path": "/root/mingtinghai/code/slo_omni/results/gpu-slots-2nLf6H/media/89fde23befd5457892dd0adba81270cc/A_red_sailboat_on_a_clear_blue_lake_20261204-143539_405f6d05.mp4",
+              "bytes": 60739,
+              "start": 154302.870030409,
+              "end": 154327.060251856
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kind": "T2VA",
+      "group": "video-gpus",
+      "http": 202,
+      "record": {
+        "started_at_ms": 1796366114783,
+        "execution_profile": "A800x3",
+        "ingress_time_ms": 1796366114711,
+        "deadline_ms": 1796366259711,
+        "estimated_group_memory_mib": 72000,
+        "predicted_start_ms": 1796366114717,
+        "predicted_queue_ms": 0,
+        "safety_margin_ms": 6000,
+        "request_id": "e0811f57-98f6-4fa1-b23d-557f0f847d39",
+        "approved_slo_ms": 145000,
+        "estimated_runtime_ms": 60000,
+        "model": "video-model-v1",
+        "state": "completed",
+        "queue_wait_ms": 66,
+        "finished_at_ms": 1796366139035,
+        "attempt": 1,
+        "estimate_source": "bootstrap estimate",
+        "enqueued_at_ms": 1796366114717,
+        "urgency": "relaxed",
+        "resource_group": "video-gpus",
+        "latest_start_ms": 1796366193711,
+        "execution_pool": "video",
+        "last_started_ms": 1796366114783,
+        "service_class": "standard",
+        "task_id": "c71f673b70104518a66c6579d313e685",
+        "predicted_finish_ms": 1796366180717,
+        "task_type": "T2VA",
+        "routing_result": {
+          "executor": "V0",
+          "outputs": [
+            {
+              "path": "/root/mingtinghai/code/slo_omni/results/gpu-slots-2nLf6H/media/c71f673b70104518a66c6579d313e685/A_red_sailboat_on_a_clear_blue_lake_20261204-143514_87ecb842.mp4",
+              "bytes": 90138,
+              "start": 154278.626021722,
+              "end": 154302.809307527
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

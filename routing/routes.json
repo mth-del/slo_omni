@@ -1,0 +1,6 @@
+{
+  "image": "http://llmd:8081/v1/slo/execute",
+  "video": "http://llmd:8081/v1/slo/execute",
+  "first-last-video": "http://llmd:8081/v1/slo/execute",
+  "reference-video": "http://llmd:8081/v1/slo/execute"
+}

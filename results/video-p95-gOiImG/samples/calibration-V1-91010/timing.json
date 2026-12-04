@@ -1,0 +1,10 @@
+{
+  "status": "done",
+  "media": "/root/mingtinghai/code/slo_omni/results/video-p95-gOiImG/samples/calibration-V1-91010/A_red_sailboat_on_a_clear_blue_lake_20261204-173637_8af39797.mp4",
+  "id": "calibration-V1-91010",
+  "start": 165161.025903168,
+  "end": 165184.776899001,
+  "seed": 91010,
+  "replica": "V1",
+  "elapsed_ms": 23750.99583301926
+}

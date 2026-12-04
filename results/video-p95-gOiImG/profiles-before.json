@@ -1,0 +1,50 @@
+{
+  "T2I": {
+    "model": "Z-Image-Turbo",
+    "pool": "image",
+    "gpu": "A800x1",
+    "width": 1024,
+    "height": 1024,
+    "frames": 1,
+    "steps": 9,
+    "ms": 4000,
+    "mib": 26733,
+    "source": "warm A800 benchmark, rounded max, run-20261202-104029"
+  },
+  "T2VA": {
+    "model": "video-model-v1",
+    "pool": "video",
+    "gpu": "A800x3",
+    "width": 640,
+    "height": 640,
+    "frames": 25,
+    "steps": 12,
+    "ms": 60000,
+    "mib": 72000,
+    "source": "bootstrap estimate"
+  },
+  "FL2VA": {
+    "model": "fl2va-v1",
+    "pool": "first-last-video",
+    "gpu": "A800x3",
+    "width": 640,
+    "height": 640,
+    "frames": 25,
+    "steps": 12,
+    "ms": 80000,
+    "mib": 76000,
+    "source": "bootstrap estimate"
+  },
+  "Ref2VA": {
+    "model": "ref2va-v1",
+    "pool": "reference-video",
+    "gpu": "A800x3",
+    "width": 640,
+    "height": 640,
+    "frames": 25,
+    "steps": 12,
+    "ms": 100000,
+    "mib": 80000,
+    "source": "bootstrap estimate"
+  }
+}

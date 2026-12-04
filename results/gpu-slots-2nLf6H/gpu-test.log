@@ -1,0 +1,135 @@
+ Network slo-routing-test-863937_default  Creating
+ Network slo-routing-test-863937_default  Created
+ Volume "slo-routing-test-863937_queue-data"  Creating
+ Volume "slo-routing-test-863937_queue-data"  Created
+ Container slo-routing-test-863937-redis-1  Creating
+ Container slo-routing-test-863937-llmd-1  Creating
+ Container slo-routing-test-863937-llmd-1  Created
+ Container slo-routing-test-863937-redis-1  Created
+ Container slo-routing-test-863937-scheduler-1  Creating
+ Container slo-routing-test-863937-epp-1  Creating
+ Container slo-routing-test-863937-probe-b-1  Creating
+ Container slo-routing-test-863937-probe-a-1  Creating
+ Container slo-routing-test-863937-probe-b-1  Created
+ Container slo-routing-test-863937-probe-a-1  Created
+ Container slo-routing-test-863937-epp-1  Created
+ Container slo-routing-test-863937-scheduler-1  Created
+ Container slo-routing-test-863937-apisix-1  Creating
+ Container slo-routing-test-863937-dispatcher-2  Creating
+ Container slo-routing-test-863937-dispatcher-1  Creating
+ Container slo-routing-test-863937-dispatcher-2  Created
+ Container slo-routing-test-863937-dispatcher-1  Created
+ Container slo-routing-test-863937-apisix-1  Created
+ Container slo-routing-test-863937-llmd-1  Starting
+ Container slo-routing-test-863937-redis-1  Starting
+ Container slo-routing-test-863937-redis-1  Started
+ Container slo-routing-test-863937-redis-1  Waiting
+ Container slo-routing-test-863937-llmd-1  Started
+ Container slo-routing-test-863937-epp-1  Starting
+ Container slo-routing-test-863937-probe-b-1  Starting
+ Container slo-routing-test-863937-probe-a-1  Starting
+ Container slo-routing-test-863937-probe-a-1  Started
+ Container slo-routing-test-863937-probe-b-1  Started
+ Container slo-routing-test-863937-epp-1  Started
+ Container slo-routing-test-863937-redis-1  Healthy
+ Container slo-routing-test-863937-scheduler-1  Starting
+ Container slo-routing-test-863937-scheduler-1  Started
+ Container slo-routing-test-863937-scheduler-1  Waiting
+ Container slo-routing-test-863937-scheduler-1  Waiting
+ Container slo-routing-test-863937-scheduler-1  Healthy
+ Container slo-routing-test-863937-dispatcher-1  Starting
+ Container slo-routing-test-863937-scheduler-1  Healthy
+ Container slo-routing-test-863937-apisix-1  Starting
+ Container slo-routing-test-863937-dispatcher-1  Started
+ Container slo-routing-test-863937-dispatcher-2  Starting
+ Container slo-routing-test-863937-apisix-1  Started
+ Container slo-routing-test-863937-dispatcher-2  Started
+{
+  "all": {
+    "submitted": 17,
+    "accepted": 8,
+    "completed": 8,
+    "on_time": 8,
+    "all_rate": 0.47058823529411764,
+    "accepted_rate": 1.0,
+    "rejection_reasons": {
+      "queue_deadline_infeasible": 9
+    },
+    "waits": 8,
+    "queue_p50_ms": 3880.5,
+    "queue_p95_ms": 24327,
+    "max_queue_ms": 24327
+  },
+  "image-gpus": {
+    "submitted": 12,
+    "accepted": 6,
+    "completed": 6,
+    "on_time": 6,
+    "all_rate": 0.5,
+    "accepted_rate": 1.0,
+    "rejection_reasons": {
+      "queue_deadline_infeasible": 6
+    },
+    "waits": 6,
+    "queue_p50_ms": 3880.5,
+    "queue_p95_ms": 7734,
+    "max_queue_ms": 7734,
+    "peak_leases": 2
+  },
+  "video-gpus": {
+    "submitted": 5,
+    "accepted": 2,
+    "completed": 2,
+    "on_time": 2,
+    "all_rate": 0.4,
+    "accepted_rate": 1.0,
+    "rejection_reasons": {
+      "queue_deadline_infeasible": 3
+    },
+    "waits": 2,
+    "queue_p50_ms": 12196.5,
+    "queue_p95_ms": 24327,
+    "max_queue_ms": 24327,
+    "peak_leases": 1
+  }
+}
+ Container slo-routing-test-863937-apisix-1  Stopping
+ Container slo-routing-test-863937-probe-a-1  Stopping
+ Container slo-routing-test-863937-dispatcher-2  Stopping
+ Container slo-routing-test-863937-dispatcher-1  Stopping
+ Container slo-routing-test-863937-probe-b-1  Stopping
+ Container slo-routing-test-863937-apisix-1  Stopped
+ Container slo-routing-test-863937-apisix-1  Removing
+ Container slo-routing-test-863937-apisix-1  Removed
+ Container slo-routing-test-863937-probe-b-1  Stopped
+ Container slo-routing-test-863937-probe-b-1  Removing
+ Container slo-routing-test-863937-probe-b-1  Removed
+ Container slo-routing-test-863937-probe-a-1  Stopped
+ Container slo-routing-test-863937-probe-a-1  Removing
+ Container slo-routing-test-863937-probe-a-1  Removed
+ Container slo-routing-test-863937-dispatcher-1  Stopped
+ Container slo-routing-test-863937-dispatcher-1  Removing
+ Container slo-routing-test-863937-dispatcher-1  Removed
+ Container slo-routing-test-863937-dispatcher-2  Stopped
+ Container slo-routing-test-863937-dispatcher-2  Removing
+ Container slo-routing-test-863937-dispatcher-2  Removed
+ Container slo-routing-test-863937-epp-1  Stopping
+ Container slo-routing-test-863937-scheduler-1  Stopping
+ Container slo-routing-test-863937-epp-1  Stopped
+ Container slo-routing-test-863937-epp-1  Removing
+ Container slo-routing-test-863937-epp-1  Removed
+ Container slo-routing-test-863937-llmd-1  Stopping
+ Container slo-routing-test-863937-llmd-1  Stopped
+ Container slo-routing-test-863937-llmd-1  Removing
+ Container slo-routing-test-863937-llmd-1  Removed
+ Container slo-routing-test-863937-scheduler-1  Stopped
+ Container slo-routing-test-863937-scheduler-1  Removing
+ Container slo-routing-test-863937-scheduler-1  Removed
+ Container slo-routing-test-863937-redis-1  Stopping
+ Container slo-routing-test-863937-redis-1  Stopped
+ Container slo-routing-test-863937-redis-1  Removing
+ Container slo-routing-test-863937-redis-1  Removed
+ Volume slo-routing-test-863937_queue-data  Removing
+ Network slo-routing-test-863937_default  Removing
+ Volume slo-routing-test-863937_queue-data  Removed
+ Network slo-routing-test-863937_default  Removed

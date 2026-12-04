@@ -1,0 +1,37 @@
+services:
+  llmd:
+    image: ${ENVOY_IMAGE:-docker.m.daocloud.io/envoyproxy/envoy:distroless-v1.33.2}
+    command: ["-c", "/etc/envoy/envoy.yaml", "--concurrency", "2", "--log-level", "warn"]
+    restart: unless-stopped
+    volumes:
+      - ./routing/envoy.yaml:/etc/envoy/envoy.yaml:ro
+  epp:
+    image: ${EPP_IMAGE:-ghcr.io/llm-d/llm-d-router-endpoint-picker:v1.0.0}
+    network_mode: service:llmd
+    restart: unless-stopped
+    volumes:
+      - ./routing/epp:/etc/epp:ro
+    command:
+      - --config-file=/etc/epp/config.yaml
+      - --pool-name=slo-omni
+      - --pool-namespace=default
+      - --secure-serving=false
+      - --health-checking=true
+      - --allow-experimental-plugins
+      - --grpc-port=9002
+      - --grpc-health-port=9003
+      - --metrics-port=9090
+      - --metrics-endpoint-auth=false
+  dispatcher:
+    image: ${PYTHON_IMAGE:-python:3.12-slim}
+    command: ["python", "-u", "/app/dispatch.py"]
+    restart: unless-stopped
+    depends_on:
+      scheduler:
+        condition: service_healthy
+      epp:
+        condition: service_started
+    volumes:
+      - ./scheduler/resource_groups.json:/app/resource_groups.json:ro
+      - ./routing/dispatch.py:/app/dispatch.py:ro
+      - ./routing:/config:ro

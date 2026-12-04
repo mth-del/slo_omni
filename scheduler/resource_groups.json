@@ -1,0 +1,4 @@
+{
+  "image-gpus": {"slots": 2, "pools": ["image"]},
+  "video-gpus": {"slots": 1, "pools": ["video", "first-last-video", "reference-video"]}
+}

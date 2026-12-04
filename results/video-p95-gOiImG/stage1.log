@@ -1,0 +1,213 @@
+calibration-V0-91000 23563.0 ms
+calibration-V1-91010 23751.0 ms
+calibration-V0-91001 23592.6 ms
+calibration-V1-91011 23402.7 ms
+calibration-V0-91002 23588.1 ms
+calibration-V1-91012 23853.3 ms
+calibration-V0-91003 23511.3 ms
+calibration-V1-91013 23575.0 ms
+calibration-V0-91004 23571.4 ms
+calibration-V1-91014 23361.1 ms
+calibration-V1-91015 23374.2 ms
+calibration-V0-91005 23608.5 ms
+calibration-V1-91016 23582.1 ms
+calibration-V0-91006 23558.3 ms
+calibration-V0-91007 23571.7 ms
+calibration-V1-91017 23823.1 ms
+calibration-V0-91008 23553.5 ms
+calibration-V1-91018 23714.2 ms
+calibration-V0-91009 23594.3 ms
+calibration-V1-91019 23444.0 ms
+ Network slo-routing-test-984018_default  Creating
+ Network slo-routing-test-984018_default  Created
+ Volume "slo-routing-test-984018_queue-data"  Creating
+ Volume "slo-routing-test-984018_queue-data"  Created
+ Container slo-routing-test-984018-llmd-1  Creating
+ Container slo-routing-test-984018-redis-1  Creating
+ Container slo-routing-test-984018-llmd-1  Created
+ Container slo-routing-test-984018-probe-a-1  Creating
+ Container slo-routing-test-984018-redis-1  Created
+ Container slo-routing-test-984018-probe-b-1  Creating
+ Container slo-routing-test-984018-scheduler-1  Creating
+ Container slo-routing-test-984018-epp-1  Creating
+ Container slo-routing-test-984018-probe-b-1  Created
+ Container slo-routing-test-984018-scheduler-1  Created
+ Container slo-routing-test-984018-apisix-1  Creating
+ Container slo-routing-test-984018-probe-a-1  Created
+ Container slo-routing-test-984018-epp-1  Created
+ Container slo-routing-test-984018-dispatcher-2  Creating
+ Container slo-routing-test-984018-dispatcher-1  Creating
+ Container slo-routing-test-984018-apisix-1  Created
+ Container slo-routing-test-984018-dispatcher-2  Created
+ Container slo-routing-test-984018-dispatcher-1  Created
+ Container slo-routing-test-984018-redis-1  Starting
+ Container slo-routing-test-984018-llmd-1  Starting
+ Container slo-routing-test-984018-redis-1  Started
+ Container slo-routing-test-984018-redis-1  Waiting
+ Container slo-routing-test-984018-llmd-1  Started
+ Container slo-routing-test-984018-epp-1  Starting
+ Container slo-routing-test-984018-probe-b-1  Starting
+ Container slo-routing-test-984018-probe-a-1  Starting
+ Container slo-routing-test-984018-probe-a-1  Started
+ Container slo-routing-test-984018-probe-b-1  Started
+ Container slo-routing-test-984018-epp-1  Started
+ Container slo-routing-test-984018-redis-1  Healthy
+ Container slo-routing-test-984018-scheduler-1  Starting
+ Container slo-routing-test-984018-scheduler-1  Started
+ Container slo-routing-test-984018-scheduler-1  Waiting
+ Container slo-routing-test-984018-scheduler-1  Waiting
+ Container slo-routing-test-984018-scheduler-1  Healthy
+ Container slo-routing-test-984018-dispatcher-1  Starting
+ Container slo-routing-test-984018-scheduler-1  Healthy
+ Container slo-routing-test-984018-apisix-1  Starting
+ Container slo-routing-test-984018-dispatcher-1  Started
+ Container slo-routing-test-984018-dispatcher-2  Starting
+ Container slo-routing-test-984018-apisix-1  Started
+ Container slo-routing-test-984018-dispatcher-2  Started
+{
+  "all": {
+    "submitted": 17,
+    "accepted": 8,
+    "completed": 6,
+    "on_time": 6,
+    "all_rate": 0.35294117647058826,
+    "accepted_rate": 0.75,
+    "rejection_reasons": {
+      "queue_deadline_infeasible": 9
+    },
+    "waits": 6,
+    "queue_p50_ms": 4452.0,
+    "queue_p95_ms": 28624,
+    "max_queue_ms": 28624
+  },
+  "image-gpus": {
+    "submitted": 12,
+    "accepted": 6,
+    "completed": 4,
+    "on_time": 4,
+    "all_rate": 0.3333333333333333,
+    "accepted_rate": 0.6666666666666666,
+    "rejection_reasons": {
+      "queue_deadline_infeasible": 6
+    },
+    "waits": 4,
+    "queue_p50_ms": 4448.0,
+    "queue_p95_ms": 8857,
+    "max_queue_ms": 8857,
+    "peak_leases": 2
+  },
+  "video-gpus": {
+    "submitted": 5,
+    "accepted": 2,
+    "completed": 2,
+    "on_time": 2,
+    "all_rate": 0.4,
+    "accepted_rate": 1.0,
+    "rejection_reasons": {
+      "queue_deadline_infeasible": 3
+    },
+    "waits": 2,
+    "queue_p50_ms": 14351.0,
+    "queue_p95_ms": 28624,
+    "max_queue_ms": 28624,
+    "peak_leases": 1
+  }
+}
+Traceback (most recent call last):
+  File "scripts/routing/slot_bench.py", line 82, in <module>
+    assert summaries["all"]["completed"]==summaries["all"]["accepted"] and summaries["all"]["rejection_reasons"]
+AssertionError
+llmd-1        | [2026-12-04 09:40:34.796][1][warning][main] [source/server/server.cc:959] There is no configured limit to the number of allowed active downstream connections. Configure a limit in `envoy.resource_monitors.global_downstream_max_connections` resource monitor.
+probe-a-1     | 127.0.0.1 - - [04/Dec/2026 09:41:39] "GET /metrics HTTP/1.1" 200 -
+probe-b-1     | 127.0.0.1 - - [04/Dec/2026 09:41:39] "GET /metrics HTTP/1.1" 200 -
+probe-b-1     | 127.0.0.1 - - [04/Dec/2026 09:41:39] "GET /metrics HTTP/1.1" 200 -
+probe-b-1     | 127.0.0.1 - - [04/Dec/2026 09:41:39] "GET /metrics HTTP/1.1" 200 -
+dispatcher-1  | 2026-12-04 09:40:44,799 configured llm-d pools: ['first-last-video', 'image', 'reference-video', 'video']
+dispatcher-1  | 2026-12-04 09:40:56,075 llm-d dispatch task=68bc6247a1ab48429d1f9d55fb98277a pool=image state=completed
+dispatcher-1  | 2026-12-04 09:40:59,822 llm-d dispatch task=8587f8737d934d70b14c5580ad9a50bb pool=image state=completed
+dispatcher-1  | 2026-12-04 09:41:15,844 llm-d dispatch task=f8f87cffae9141b393ea5794416eb74f pool=video state=completed
+dispatcher-1  | 2026-12-04 09:41:39,447 llm-d dispatch task=fade355c1fc34622a5a2f6f691d55382 pool=video state=completed
+probe-b-1     | 127.0.0.1 - - [04/Dec/2026 09:41:39] "GET /metrics HTTP/1.1" 200 -
+probe-b-1     | 127.0.0.1 - - [04/Dec/2026 09:41:39] "GET /metrics HTTP/1.1" 200 -
+epp-1         | {"severity_text":"DEBUG","timestamp":"2026-12-04T09:40:56.108148108Z","caller":"handlers/server.go:551","body":"EPP received request","service.name":"llm-d-epp","x-request-id":"9f5ef907-b9f7-41b7-abc7-363b9d5a34a1","eppRequestID":"84b2a2bb-a268-46d9-8492-83c83d32ca47","trace_id":"4952a18dcd56a3b58882d34e17c06a53","span_id":"c41baa730d542c7a","severity_number":5}
+epp-1         | {"severity_text":"INFO","timestamp":"2026-12-04T09:40:56.108207521Z","caller":"requestcontrol/director.go:359","body":"Warning: parser does not implement ModelNameRewriter, skipping model rewrite","service.name":"llm-d-epp","x-request-id":"9f5ef907-b9f7-41b7-abc7-363b9d5a34a1","eppRequestID":"84b2a2bb-a268-46d9-8492-83c83d32ca47","trace_id":"4952a18dcd56a3b58882d34e17c06a53","span_id":"c41baa730d542c7a","severity_number":9}
+epp-1         | {"severity_text":"DEBUG","timestamp":"2026-12-04T09:40:56.108344941Z","caller":"handlers/server.go:882","body":"EPP sent request body response(s) to proxy","service.name":"llm-d-epp","x-request-id":"9f5ef907-b9f7-41b7-abc7-363b9d5a34a1","eppRequestID":"84b2a2bb-a268-46d9-8492-83c83d32ca47","trace_id":"4952a18dcd56a3b58882d34e17c06a53","span_id":"c41baa730d542c7a","modelName":"","targetModelName":"","severity_number":5}
+epp-1         | {"severity_text":"DEBUG","timestamp":"2026-12-04T09:40:56.115590982Z","caller":"handlers/server.go:551","body":"EPP received request","service.name":"llm-d-epp","x-request-id":"6e0ec86d-fe94-4c88-988d-3d70b660dd2e","eppRequestID":"a8e20566-1680-405f-abd8-385dc33745ef","trace_id":"7ac510cd3d2ad9ec74aedf30a1b66c17","span_id":"0e376c0b0971c392","severity_number":5}
+epp-1         | {"severity_text":"INFO","timestamp":"2026-12-04T09:40:56.115638582Z","caller":"requestcontrol/director.go:359","body":"Warning: parser does not implement ModelNameRewriter, skipping model rewrite","service.name":"llm-d-epp","x-request-id":"6e0ec86d-fe94-4c88-988d-3d70b660dd2e","eppRequestID":"a8e20566-1680-405f-abd8-385dc33745ef","trace_id":"7ac510cd3d2ad9ec74aedf30a1b66c17","span_id":"0e376c0b0971c392","severity_number":9}
+epp-1         | {"severity_text":"DEBUG","timestamp":"2026-12-04T09:40:56.115767347Z","caller":"handlers/server.go:882","body":"EPP sent request body response(s) to proxy","service.name":"llm-d-epp","x-request-id":"6e0ec86d-fe94-4c88-988d-3d70b660dd2e","eppRequestID":"a8e20566-1680-405f-abd8-385dc33745ef","trace_id":"7ac510cd3d2ad9ec74aedf30a1b66c17","span_id":"0e376c0b0971c392","modelName":"","targetModelName":"","severity_number":5}
+dispatcher-2  | 2026-12-04 09:40:45,372 configured llm-d pools: ['first-last-video', 'image', 'reference-video', 'video']
+dispatcher-2  | 2026-12-04 09:40:56,040 llm-d dispatch task=18938844a83e49c9af3266929e4ab332 pool=image state=completed
+epp-1         | {"severity_text":"DEBUG","timestamp":"2026-12-04T09:40:59.812227627Z","caller":"handlers/server.go:905","body":"EPP sent response body back to proxy","service.name":"llm-d-epp","x-request-id":"6e0ec86d-fe94-4c88-988d-3d70b660dd2e","eppRequestID":"a8e20566-1680-405f-abd8-385dc33745ef","trace_id":"7ac510cd3d2ad9ec74aedf30a1b66c17","span_id":"0e376c0b0971c392","severity_number":5}
+epp-1         | {"severity_text":"ERROR","timestamp":"2026-12-04T09:40:59.869446882Z","logger":"setup.trace","caller":"tracing/telemetry.go:49","body":"trace error occurred","service.name":"llm-d-epp","error":"traces export: exporter export timeout: rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial tcp [::1]:4317: connect: connection refused\"","severity_number":17,"stacktrace":"github.com/llm-d/llm-d-router/pkg/common/observability/tracing.(*errorHandler).Handle\n\t/workspace/pkg/common/observability/tracing/telemetry.go:49\ngo.opentelemetry.io/otel.Handle\n\t/go/pkg/mod/go.opentelemetry.io/otel@v1.46.0/handler.go:33\ngo.opentelemetry.io/otel/sdk/trace.(*batchSpanProcessor).processQueue\n\t/go/pkg/mod/go.opentelemetry.io/otel/sdk@v1.46.0/trace/batch_span_processor.go:333\ngo.opentelemetry.io/otel/sdk/trace.NewBatchSpanProcessor.func2\n\t/go/pkg/mod/go.opentelemetry.io/otel/sdk@v1.46.0/trace/batch_span_processor.go:128\nsync.(*WaitGroup).Go.func1\n\t/usr/local/go/src/sync/waitgroup.go:258"}
+epp-1         | {"severity_text":"DEBUG","timestamp":"2026-12-04T09:40:59.88316244Z","caller":"handlers/server.go:905","body":"EPP sent response body back to proxy","service.name":"llm-d-epp","x-request-id":"9f5ef907-b9f7-41b7-abc7-363b9d5a34a1","eppRequestID":"84b2a2bb-a268-46d9-8492-83c83d32ca47","trace_id":"4952a18dcd56a3b58882d34e17c06a53","span_id":"c41baa730d542c7a","severity_number":5}
+epp-1         | {"severity_text":"DEBUG","timestamp":"2026-12-04T09:41:15.832931187Z","caller":"handlers/server.go:905","body":"EPP sent response body back to proxy","service.name":"llm-d-epp","x-request-id":"87849c8e-6f18-4ad2-afaf-bc7932353d83","eppRequestID":"613e6016-e3aa-47d8-a195-c42ab2962c73","trace_id":"a2b91aafd4ff6c0f0c7c279a4ce0392b","span_id":"ccc4fdb8a0e073f1","severity_number":5}
+epp-1         | {"severity_text":"DEBUG","timestamp":"2026-12-04T09:41:15.864634372Z","caller":"handlers/server.go:551","body":"EPP received request","service.name":"llm-d-epp","x-request-id":"09d12296-98b9-4bae-b638-012bd516fe3e","eppRequestID":"358b49bd-6eb1-4bb8-8d7f-e9f7457c5569","trace_id":"71520943e336c29b0c99dfac2a48eaa4","span_id":"37291ec847e43398","severity_number":5}
+epp-1         | {"severity_text":"INFO","timestamp":"2026-12-04T09:41:15.864693784Z","caller":"requestcontrol/director.go:359","body":"Warning: parser does not implement ModelNameRewriter, skipping model rewrite","service.name":"llm-d-epp","x-request-id":"09d12296-98b9-4bae-b638-012bd516fe3e","eppRequestID":"358b49bd-6eb1-4bb8-8d7f-e9f7457c5569","trace_id":"71520943e336c29b0c99dfac2a48eaa4","span_id":"37291ec847e43398","severity_number":9}
+epp-1         | {"severity_text":"DEBUG","timestamp":"2026-12-04T09:41:15.864881611Z","caller":"handlers/server.go:882","body":"EPP sent request body response(s) to proxy","service.name":"llm-d-epp","x-request-id":"09d12296-98b9-4bae-b638-012bd516fe3e","eppRequestID":"358b49bd-6eb1-4bb8-8d7f-e9f7457c5569","trace_id":"71520943e336c29b0c99dfac2a48eaa4","span_id":"37291ec847e43398","modelName":"","targetModelName":"","severity_number":5}
+epp-1         | {"severity_text":"ERROR","timestamp":"2026-12-04T09:41:29.873883853Z","logger":"setup.trace","caller":"tracing/telemetry.go:49","body":"trace error occurred","service.name":"llm-d-epp","error":"traces export: exporter export timeout: rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial tcp [::1]:4317: connect: connection refused\"","severity_number":17,"stacktrace":"github.com/llm-d/llm-d-router/pkg/common/observability/tracing.(*errorHandler).Handle\n\t/workspace/pkg/common/observability/tracing/telemetry.go:49\ngo.opentelemetry.io/otel.Handle\n\t/go/pkg/mod/go.opentelemetry.io/otel@v1.46.0/handler.go:33\ngo.opentelemetry.io/otel/sdk/trace.(*batchSpanProcessor).processQueue\n\t/go/pkg/mod/go.opentelemetry.io/otel/sdk@v1.46.0/trace/batch_span_processor.go:333\ngo.opentelemetry.io/otel/sdk/trace.NewBatchSpanProcessor.func2\n\t/go/pkg/mod/go.opentelemetry.io/otel/sdk@v1.46.0/trace/batch_span_processor.go:128\nsync.(*WaitGroup).Go.func1\n\t/usr/local/go/src/sync/waitgroup.go:258"}
+epp-1         | {"severity_text":"DEBUG","timestamp":"2026-12-04T09:41:39.435705577Z","caller":"handlers/server.go:905","body":"EPP sent response body back to proxy","service.name":"llm-d-epp","x-request-id":"09d12296-98b9-4bae-b638-012bd516fe3e","eppRequestID":"358b49bd-6eb1-4bb8-8d7f-e9f7457c5569","trace_id":"71520943e336c29b0c99dfac2a48eaa4","span_id":"37291ec847e43398","severity_number":5}
+probe-b-1     | 127.0.0.1 - - [04/Dec/2026 09:41:39] "GET /metrics HTTP/1.1" 200 -
+probe-a-1     | 127.0.0.1 - - [04/Dec/2026 09:41:39] "GET /metrics HTTP/1.1" 200 -
+probe-a-1     | 127.0.0.1 - - [04/Dec/2026 09:41:39] "GET /metrics HTTP/1.1" 200 -
+probe-a-1     | 127.0.0.1 - - [04/Dec/2026 09:41:39] "GET /metrics HTTP/1.1" 200 -
+probe-a-1     | 127.0.0.1 - - [04/Dec/2026 09:41:39] "GET /metrics HTTP/1.1" 200 -
+probe-a-1     | 127.0.0.1 - - [04/Dec/2026 09:41:39] "GET /metrics HTTP/1.1" 200 -
+probe-a-1     | 127.0.0.1 - - [04/Dec/2026 09:41:39] "GET /metrics HTTP/1.1" 200 -
+probe-a-1     | 127.0.0.1 - - [04/Dec/2026 09:41:39] "GET /metrics HTTP/1.1" 200 -
+probe-a-1     | 127.0.0.1 - - [04/Dec/2026 09:41:39] "POST /v1/slo/execute HTTP/1.1" 200 -
+probe-b-1     | 127.0.0.1 - - [04/Dec/2026 09:41:39] "GET /metrics HTTP/1.1" 200 -
+dispatcher-2  | 2026-12-04 09:40:59,894 llm-d dispatch task=67c79f7baf9e494e88c7d9e5ea76c2a4 pool=image state=completed
+probe-a-1     | 127.0.0.1 - - [04/Dec/2026 09:41:39] "GET /metrics HTTP/1.1" 200 -
+probe-a-1     | 127.0.0.1 - - [04/Dec/2026 09:41:39] "GET /metrics HTTP/1.1" 200 -
+probe-b-1     | 127.0.0.1 - - [04/Dec/2026 09:41:39] "GET /metrics HTTP/1.1" 200 -
+probe-b-1     | 127.0.0.1 - - [04/Dec/2026 09:41:39] "GET /metrics HTTP/1.1" 200 -
+probe-b-1     | 127.0.0.1 - - [04/Dec/2026 09:41:39] "GET /metrics HTTP/1.1" 200 -
+probe-b-1     | 127.0.0.1 - - [04/Dec/2026 09:41:39] "GET /metrics HTTP/1.1" 200 -
+probe-b-1     | 127.0.0.1 - - [04/Dec/2026 09:41:39] "GET /metrics HTTP/1.1" 200 -
+probe-b-1     | 127.0.0.1 - - [04/Dec/2026 09:41:39] "GET /metrics HTTP/1.1" 200 -
+probe-b-1     | 127.0.0.1 - - [04/Dec/2026 09:41:39] "GET /metrics HTTP/1.1" 200 -
+probe-b-1     | 127.0.0.1 - - [04/Dec/2026 09:41:39] "GET /metrics HTTP/1.1" 200 -
+probe-a-1     | 127.0.0.1 - - [04/Dec/2026 09:41:39] "GET /metrics HTTP/1.1" 200 -
+probe-a-1     | 127.0.0.1 - - [04/Dec/2026 09:41:39] "GET /metrics HTTP/1.1" 200 -
+probe-a-1     | 127.0.0.1 - - [04/Dec/2026 09:41:39] "GET /metrics HTTP/1.1" 200 -
+probe-a-1     | 127.0.0.1 - - [04/Dec/2026 09:41:39] "GET /metrics HTTP/1.1" 200 -
+ Container slo-routing-test-984018-apisix-1  Stopping
+ Container slo-routing-test-984018-probe-a-1  Stopping
+ Container slo-routing-test-984018-probe-b-1  Stopping
+ Container slo-routing-test-984018-dispatcher-1  Stopping
+ Container slo-routing-test-984018-dispatcher-2  Stopping
+ Container slo-routing-test-984018-apisix-1  Stopped
+ Container slo-routing-test-984018-apisix-1  Removing
+ Container slo-routing-test-984018-apisix-1  Removed
+ Container slo-routing-test-984018-probe-a-1  Stopped
+ Container slo-routing-test-984018-probe-a-1  Removing
+ Container slo-routing-test-984018-probe-a-1  Removed
+ Container slo-routing-test-984018-probe-b-1  Stopped
+ Container slo-routing-test-984018-probe-b-1  Removing
+ Container slo-routing-test-984018-probe-b-1  Removed
+ Container slo-routing-test-984018-dispatcher-1  Stopped
+ Container slo-routing-test-984018-dispatcher-1  Removing
+ Container slo-routing-test-984018-dispatcher-1  Removed
+ Container slo-routing-test-984018-dispatcher-2  Stopped
+ Container slo-routing-test-984018-dispatcher-2  Removing
+ Container slo-routing-test-984018-dispatcher-2  Removed
+ Container slo-routing-test-984018-scheduler-1  Stopping
+ Container slo-routing-test-984018-epp-1  Stopping
+ Container slo-routing-test-984018-epp-1  Stopped
+ Container slo-routing-test-984018-epp-1  Removing
+ Container slo-routing-test-984018-epp-1  Removed
+ Container slo-routing-test-984018-llmd-1  Stopping
+ Container slo-routing-test-984018-llmd-1  Stopped
+ Container slo-routing-test-984018-llmd-1  Removing
+ Container slo-routing-test-984018-llmd-1  Removed
+ Container slo-routing-test-984018-scheduler-1  Stopped
+ Container slo-routing-test-984018-scheduler-1  Removing
+ Container slo-routing-test-984018-scheduler-1  Removed
+ Container slo-routing-test-984018-redis-1  Stopping
+ Container slo-routing-test-984018-redis-1  Stopped
+ Container slo-routing-test-984018-redis-1  Removing
+ Container slo-routing-test-984018-redis-1  Removed
+ Volume slo-routing-test-984018_queue-data  Removing
+ Network slo-routing-test-984018_default  Removing
+ Volume slo-routing-test-984018_queue-data  Removed
+ Network slo-routing-test-984018_default  Removed
